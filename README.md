@@ -7,7 +7,7 @@ Panel estático para técnicos de sistemas de pymes en España: **alertas de seg
 - **Cero mantenimiento**: si una fuente cambia o se cae, el panel lo marca en rojo y el resto sigue funcionando.
 
 ```text
- GitHub Actions (cada 15 min)                      Hosting estático
+ GitHub Actions (cada 30 min)                      Hosting estático
 ┌───────────────────────────────┐   commit   ┌──────────────────────────┐
 │ scripts/update_data.py        │──────────▶ │ public/index.html        │
 │  · RSS INCIBE / CCN-CERT      │  (solo si  │ public/app.js            │──▶ navegador
@@ -21,7 +21,7 @@ Panel estático para técnicos de sistemas de pymes en España: **alertas de seg
 
 ```text
 /
-├── .github/workflows/update.yml   # cron cada 15 min + commit + despliegue opcional
+├── .github/workflows/update.yml   # cron cada 30 min + commit + despliegue opcional
 ├── scripts/
 │   ├── update_data.py             # motor de datos (configuración al principio del fichero)
 │   └── requirements.txt           # única dependencia: requests
@@ -47,9 +47,9 @@ Cada alerta se clasifica por severidad (leyendo la "Importancia" de INCIBE, la p
 
 ## Despliegue paso a paso
 
-### Paso 0 · Requisito importante: repositorio **público**
+### Paso 0 · Frecuencia y minutos de GitHub Actions
 
-Un cron cada 15 minutos son unas 2.900 ejecuciones al mes. En repositorios **públicos** los minutos de GitHub Actions son gratuitos e ilimitados. En uno **privado** el plan gratuito incluye 2.000 min/mes y cada ejecución se factura como mínimo 1 minuto, así que te pasarías. Si necesitas que sea privado, cambia el cron a cada 30 min (`7,37 * * * *`).
+El cron viene configurado **cada 30 minutos** (unas 1.440 ejecuciones al mes). Cada ejecución se factura como mínimo 1 minuto, así que en un repo **privado** del plan gratuito (2.000 min/mes) cabe con margen. En un repo **público** los minutos son ilimitados y puedes subirlo a cada 15 min (`7,22,37,52 * * * *`); en privado eso serían unos 2.880 min/mes y te pasarías.
 
 > Ten en cuenta que `data.json` es público: no metas URLs internas en las comprobaciones si no quieres que se vean.
 

@@ -2,8 +2,10 @@ name: Actualizar datos del panel
 
 on:
   schedule:
-    # Cada 15 min, desfasado de :00 (en punto los runners de GitHub van saturados).
-    - cron: "7,22,37,52 * * * *"
+    # Cada 30 min, desfasado de :00 (en punto los runners de GitHub van saturados).
+    # Repo privado: ~1.440 min/mes, dentro de los 2.000 gratuitos. Si el repo es
+    # público (minutos ilimitados) puedes volver a cada 15 min: "7,22,37,52 * * * *".
+    - cron: "7,37 * * * *"
   workflow_dispatch: {}
   # Al subir cambios del frontend o del script, se regenera (y despliega si procede).
   push:
