@@ -1,6 +1,6 @@
 # Panel SysAdmin · Alertas y estado de servicios
 
-Panel estático para técnicos de sistemas de pymes en España: **alertas de seguridad críticas** (INCIBE, CCN-CERT, CISA KEV) y **estado de servicios** (proveedores cloud, sedes de la Administración y accesos de uso diario) en una sola pantalla, en modo oscuro y pensada para leerse de un vistazo.
+Panel estático para técnicos de sistemas de pymes en España: **alertas de seguridad críticas** (INCIBE, CISA KEV) y **estado de servicios** (proveedores cloud, sedes de la Administración y accesos de uso diario) en una sola pantalla, en modo oscuro y pensada para leerse de un vistazo.
 
 - **Coste 0 €**: GitHub Actions + Cloudflare Pages (o GitHub Pages), ambos en su plan gratuito.
 - **Sin base de datos ni servidor**: un script de Python genera `public/data.json` y la web lo lee.
@@ -37,11 +37,11 @@ Panel estático para técnicos de sistemas de pymes en España: **alertas de seg
 
 | Bloque | Fuentes |
 |---|---|
-| Alertas de seguridad | INCIBE-CERT (avisos técnicos), INCIBE (avisos para empresas), CCN-CERT (alertas), CISA KEV (vulnerabilidades explotadas activamente, últimos 30 días) |
+| Alertas de seguridad | INCIBE-CERT (avisos técnicos), INCIBE (avisos para empresas), CISA KEV (vulnerabilidades explotadas activamente, últimos 30 días). CCN-CERT viene desactivado: bloquea con 403 las IPs de GitHub Actions |
 | Servicios cloud | GitHub, Cloudflare, Atlassian, Zoom, Dropbox, DigitalOcean, Docker Hub, Google Workspace, Slack, Azure, AWS (solo regiones UE) y, opcionalmente, Microsoft 365 de tu tenant |
 | Comprobaciones HTTP | AEAT, Seguridad Social, SEPE, Cl@ve, FNMT, DEHú, FACe, BOE, DGT, login de Microsoft, Outlook Web, login de Google y las que añadas tú |
 
-Cada alerta se clasifica por severidad (leyendo la "Importancia" de INCIBE, la puntuación CVSS o palabras clave) y se etiqueta si menciona fabricantes habituales en pymes (Fortinet, Microsoft, Veeam, Synology, QNAP, VMware, SonicWall, MikroTik, ERP…). El filtro **"Solo relevantes para pyme"** usa esas etiquetas.
+Cada alerta se clasifica por severidad (leyendo la "Importancia" de INCIBE, la puntuación CVSS o palabras clave) y se etiqueta si menciona fabricantes habituales en pymes (Fortinet, Microsoft, Veeam, Synology, QNAP, VMware, SonicWall, MikroTik, ERP…). El filtro **"Solo relevantes para pyme"** usa esas etiquetas. Las entradas de CISA KEV salen como **críticas** solo si afectan a uno de esos fabricantes o se usan en campañas de ransomware; el resto aparece como **altas**, para que los productos que no usas no inflen el contador.
 
 ---
 

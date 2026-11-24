@@ -48,6 +48,7 @@ DEFAULT_OUTPUT = ROOT / "public" / "data.json"
 
 SCHEMA_VERSION = 1
 HTTP_TIMEOUT = 15            # segundos por petición
+FEED_TIMEOUT = 45            # los RSS de INCIBE-CERT pueden tardar bastante en generarse
 SLOW_MS = 3000               # por encima -> "degradado"
 HEARTBEAT_HOURS = 6          # reescribir aunque no haya cambios cada N horas
 ALERT_MAX_AGE_DAYS = 30      # antigüedad máxima de alertas mostradas
@@ -70,12 +71,14 @@ SECURITY_FEEDS: list[dict[str, str]] = [
         "url": "https://www.incibe.es/empresas/avisos/feed",
         "default_severity": "high",
     },
-    {
-        "id": "ccn-cert",
-        "name": "CCN-CERT · Alertas",
-        "url": "https://www.ccn-cert.cni.es/es/seguridad-al-dia/alertas-ccn-cert.feed?type=rss",
-        "default_severity": "high",
-    },
+    # CCN-CERT bloquea (HTTP 403) las IPs de GitHub Actions. Descoméntalo si
+    # ejecutas el script desde una IP española (p. ej. un runner self-hosted).
+    # {
+    #     "id": "ccn-cert",
+    #     "name": "CCN-CERT · Alertas",
+    #     "url": "https://www.ccn-cert.cni.es/es/seguridad-al-dia/alertas-ccn-cert.feed?type=rss",
+    #     "default_severity": "high",
+    # },
 ]
 
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
@@ -227,6 +230,22 @@ def clean_text(raw: str | None, limit: int = 400) -> str:
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
+_INCIBE_DATE_RE = re.compile(
+    r"^(?:lun|mar|mi[eé]|jue|vie|s[aá]b|dom)\w*,?\s+\d{1,2}/\d{1,2}/\d{4}\s*-\s*\d{1,2}:\d{2}\s*(?:aviso\s*)?",
+    re.IGNORECASE)
+
+
+def tidy_summary(text: str, title: str, limit: int = 400) -> str:
+    """Quita el título repetido, la fecha y las etiquetas de sección de INCIBE."""
+    if title and text.lower().startswith(title.lower()):
+        text = text[len(title):].lstrip(" .:-")
+    text = _INCIBE_DATE_RE.sub("", text)
+    text = re.sub(r"^Recursos? [Aa]fectados?\s*", "Afecta a: ", text)
+    text = re.sub(r"\s+Descripci[oó]n\s+", " — ", text)
+    text = re.sub(r"\s+Soluci[oó]n\s+", " Solución: ", text)
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
+
+
 def short_id(*parts: str) -> str:
     return hashlib.sha1("|".join(parts).encode("utf-8")).hexdigest()[:16]
 
@@ -238,8 +257,8 @@ def safe_url(url: str | None) -> str | None:
     return None
 
 
-def http_get(url: str, **kwargs: Any) -> requests.Response:
-    resp = SESSION.get(url, timeout=HTTP_TIMEOUT, **kwargs)
+def http_get(url: str, timeout: int = HTTP_TIMEOUT, **kwargs: Any) -> requests.Response:
+    resp = SESSION.get(url, timeout=timeout, **kwargs)
     resp.raise_for_status()
     return resp
 
@@ -321,7 +340,8 @@ def detect_severity(text: str, default: str) -> str:
     if scores:
         top = max(scores)
         return "critical" if top >= 9 else "high" if top >= 7 else "medium" if top >= 4 else "low"
-    if re.search(r"\b(cr[ií]tic[ao]s?|critical|0-?day|d[ií]a cero|explotad[ao]s? activamente)\b", text, re.I):
+    if re.search(r"\b(vulnerabilidad(?:es)? cr[ií]ticas?|severidad cr[ií]tica|critical (?:severity|vulnerabilit(?:y|ies))"
+                 r"|0-?day|zero-day|d[ií]a cero|explotad[ao]s? activamente|actively exploited)\b", text, re.I):
         return "critical"
     return default
 
@@ -336,7 +356,8 @@ def build_alert(source: dict[str, str], *, title: str, url: str | None, publishe
                 cves: list[str] | None = None, kev: bool = False, ransomware: bool = False,
                 uid: str | None = None) -> dict[str, Any]:
     text = f"{title} {summary}"
-    tags = sorted(set(detect_tags(text)) | set(extra_tags or []))
+    vendor_tags = detect_tags(text)
+    tags = sorted(set(vendor_tags) | set(extra_tags or []))
     found_cves = cves if cves is not None else sorted({c.upper() for c in CVE_RE.findall(text)})
     return {
         "id": f"{source['id']}:{uid or short_id(url or '', title)}",
@@ -349,7 +370,7 @@ def build_alert(source: dict[str, str], *, title: str, url: str | None, publishe
         "summary": summary,
         "cves": found_cves[:10],
         "tags": tags,
-        "pyme": bool(tags) or kev,
+        "pyme": bool(vendor_tags),
         "kev": kev,
         "ransomware": ransomware,
     }
@@ -360,10 +381,15 @@ def build_alert(source: dict[str, str], *, title: str, url: str | None, publishe
 # ═════════════════════════════════════════════════════════════════════════════
 
 def collect_feed(source: dict[str, str]) -> list[dict[str, Any]]:
-    resp = http_get(source["url"], headers={"Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
+    headers = {"Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"}
+    try:
+        resp = http_get(source["url"], headers=headers, timeout=FEED_TIMEOUT)
+    except requests.exceptions.Timeout:
+        time.sleep(5)
+        resp = http_get(source["url"], headers=headers, timeout=FEED_TIMEOUT)
     alerts = []
     for it in parse_feed(resp.content):
-        summary = clean_text(it["summary_raw"])
+        summary = tidy_summary(clean_text(it["summary_raw"], 1200), it["title"])
         full = f"{it['title']} {clean_text(it['summary_raw'], 5000)}"
         alerts.append(build_alert(
             source,
@@ -392,13 +418,15 @@ def collect_kev() -> list[dict[str, Any]]:
         summary = clean_text(v.get("shortDescription"))
         if v.get("requiredAction"):
             summary = clean_text(f"{summary} Acción requerida: {v['requiredAction']}")
+        title = f"{vendor} {product}: {v.get('vulnerabilityName', cve)}".strip()
+        relevant = ransomware or bool(detect_tags(f"{vendor} {product} {title}"))
         alerts.append(build_alert(
             source,
-            title=f"{vendor} {product}: {v.get('vulnerabilityName', cve)}".strip(),
+            title=title,
             url=f"https://nvd.nist.gov/vuln/detail/{cve}" if cve else None,
             published=added,
             summary=summary,
-            severity="critical",
+            severity="critical" if relevant else "high",
             extra_tags=["Explotada"] + (["Ransomware"] if ransomware else []),
             cves=[cve] if cve else [],
             kev=True,
