@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-24T21:02:31Z",
+ "generated_at": "2026-11-24T21:04:02Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -1054,7 +1054,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 578,
+   "latency_ms": 677,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1065,7 +1065,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 822,
+   "latency_ms": 328,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1076,7 +1076,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 956,
+   "latency_ms": 1114,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1087,7 +1087,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 231,
+   "latency_ms": 53,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1098,7 +1098,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 643,
+   "latency_ms": 732,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1109,7 +1109,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 526,
+   "latency_ms": 589,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1120,7 +1120,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1178,
+   "latency_ms": 1395,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1131,7 +1131,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 696,
+   "latency_ms": 813,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1142,7 +1142,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 673,
+   "latency_ms": 731,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1153,7 +1153,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 211,
+   "latency_ms": 230,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1164,7 +1164,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 106,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1175,7 +1175,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 199,
+   "latency_ms": 260,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1185,7 +1185,7 @@
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
    "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos/feed (Caused by ConnectTimeoutError(<HTT"
   },
   {
    "id": "incibe-empresas",
@@ -1272,5 +1272,5 @@
    "error": null
   }
  ],
- "fingerprint": "9c55ba2391c38044624eca463e75a23aba069cedefea93400fc197ed54e6e5cc"
+ "fingerprint": "856ecb3f39c3843651a871fb0bae68b9a77c22aa75f766072a60b1fcc41317a5"
 }
