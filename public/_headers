@@ -1,0 +1,11 @@
+# Cabeceras para Cloudflare Pages (en GitHub Pages este fichero se ignora).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+
+# Los datos cambian cada pocos minutos: que el navegador revalide siempre.
+/data.json
+  Cache-Control: no-cache, must-revalidate

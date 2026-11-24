@@ -1,0 +1,2 @@
+# Única dependencia externa: el parseo RSS/Atom usa la librería estándar.
+requests==2.32.3

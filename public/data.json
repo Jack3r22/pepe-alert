@@ -1,0 +1,536 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-11-24T20:55:27Z",
+ "heartbeat_hours": 6,
+ "is_sample": true,
+ "summary": {
+  "overall": "major_outage",
+  "alerts_total": 9,
+  "alerts_critical_24h": 1,
+  "alerts_critical_7d": 4,
+  "kev_7d": 2,
+  "services_down": 2,
+  "services_degraded": 4,
+  "services_total": 23,
+  "sources_failed": 1,
+  "sources_total": 15
+ },
+ "alerts": [
+  {
+   "id": "incibe-cert:a66c790177eca616",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos Fortinet",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/ejemplo-fortinet",
+   "published": "2026-11-24T17:55:27Z",
+   "severity": "critical",
+   "summary": "Importancia: 5 - Crítica Fortinet ha publicado actualizaciones para FortiOS y FortiProxy que corrigen CVE-2026-10001 y CVE-2026-10002 (CVSS 9.8).",
+   "cves": [
+    "CVE-2026-10001",
+    "CVE-2026-10002"
+   ],
+   "tags": [
+    "Fortinet"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:1984d0bf745382fe",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Campaña de phishing suplantando a la Agencia Tributaria",
+   "url": "https://www.incibe.es/empresas/avisos/ejemplo-phishing-aeat",
+   "published": "2026-11-24T14:55:27Z",
+   "severity": "high",
+   "summary": "Se ha detectado una campaña de correos fraudulentos que suplantan a la AEAT con una supuesta notificación de devolución.",
+   "cves": [],
+   "tags": [
+    "Fraude/Phishing"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:76b281ed1436de87",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Actualización de seguridad de Veeam Backup & Replication",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/ejemplo-veeam",
+   "published": "2026-11-24T00:55:27Z",
+   "severity": "high",
+   "summary": "Importancia: 4 - Alta Ejecución remota de código en Veeam Backup & Replication. CVE-2026-10003.",
+   "cves": [
+    "CVE-2026-10003"
+   ],
+   "tags": [
+    "Veeam"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-10001",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Fortinet FortiOS: Fortinet FortiOS Heap-Based Buffer Overflow",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10001",
+   "published": "2026-11-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "Desbordamiento de memoria en el portal SSL-VPN que permite ejecución remota de código sin autenticar. Acción requerida: Aplicar mitigaciones del fabricante.",
+   "cves": [
+    "CVE-2026-10001"
+   ],
+   "tags": [
+    "Explotada",
+    "Fortinet",
+    "Ransomware"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": true
+  },
+  {
+   "id": "incibe-cert:8a793c7505fe7d00",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Vulnerabilidad en Synology DSM",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/ejemplo-synology",
+   "published": "2026-11-22T18:55:27Z",
+   "severity": "medium",
+   "summary": "Importancia: 3 - Media Synology corrige un fallo en DSM que permite lectura de ficheros.",
+   "cves": [],
+   "tags": [
+    "Synology"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:9456142bb9b689d6",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Vulnerabilidad en software industrial genérico",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/ejemplo-ics",
+   "published": "2026-11-21T22:55:27Z",
+   "severity": "low",
+   "summary": "Importancia: 2 - Baja Fallo menor en un PLC.",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:19101d407a34238b",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Fraude del CEO: transferencias urgentes",
+   "url": "https://www.incibe.es/empresas/avisos/ejemplo-ceo",
+   "published": "2026-11-21T17:55:27Z",
+   "severity": "high",
+   "summary": "Correos suplantando a la dirección solicitando transferencias.",
+   "cves": [],
+   "tags": [
+    "Fraude/Phishing"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-10010",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Microsoft Windows: Microsoft Windows Privilege Escalation",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10010",
+   "published": "2026-11-20T00:00:00Z",
+   "severity": "critical",
+   "summary": "Elevación de privilegios local en el kernel de Windows. Acción requerida: Aplicar actualizaciones.",
+   "cves": [
+    "CVE-2026-10010"
+   ],
+   "tags": [
+    "Explotada",
+    "Microsoft"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:2a7139d95cc5f659",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Boletín mensual de Microsoft",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/ejemplo-microsoft",
+   "published": "2026-11-19T10:55:27Z",
+   "severity": "critical",
+   "summary": "Importancia: 5 - Crítica Microsoft publica su boletín: Windows, Exchange Server y Office afectados.",
+   "cves": [],
+   "tags": [
+    "Exchange",
+    "Microsoft",
+    "Office/M365"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  }
+ ],
+ "cloud": [
+  {
+   "id": "google-workspace",
+   "name": "Google Workspace",
+   "url": "https://www.google.com/appsstatus/dashboard/",
+   "status": "partial_outage",
+   "description": "1 incidencia(s) abierta(s)",
+   "affected": [],
+   "incidents": [
+    {
+     "title": "Gmail: Algunos usuarios experimentan retrasos en la entrega de correo.",
+     "status": "service_disruption",
+     "impact": "partial_outage",
+     "url": "https://www.google.com/appsstatus/dashboard/incidents/ejemplo"
+    }
+   ]
+  },
+  {
+   "id": "aws",
+   "name": "AWS (regiones UE)",
+   "url": "https://health.aws.amazon.com/health/status",
+   "status": "degraded",
+   "description": "Avisos recientes en regiones UE",
+   "affected": [],
+   "incidents": [
+    {
+     "title": "Increased latency (eu-south-2)",
+     "status": "activa",
+     "impact": "degraded",
+     "url": "https://health.aws.amazon.com/health/status"
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "url": "https://www.githubstatus.com",
+   "status": "degraded",
+   "description": "Minor Service Outage",
+   "affected": [
+    "Actions"
+   ],
+   "incidents": [
+    {
+     "title": "Degraded performance for GitHub Actions",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/ejemplo"
+    }
+   ]
+  },
+  {
+   "id": "atlassian",
+   "name": "Atlassian (Jira/Confluence)",
+   "url": "https://status.atlassian.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "affected": [],
+   "incidents": []
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "url": "https://www.cloudflarestatus.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "affected": [],
+   "incidents": []
+  },
+  {
+   "id": "digitalocean",
+   "name": "DigitalOcean",
+   "url": "https://status.digitalocean.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "affected": [],
+   "incidents": []
+  },
+  {
+   "id": "docker",
+   "name": "Docker Hub",
+   "url": "https://www.dockerstatus.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "affected": [],
+   "incidents": []
+  },
+  {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "url": "https://status.dropbox.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "affected": [],
+   "incidents": []
+  },
+  {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "url": "https://azure.status.microsoft/es-es/status",
+   "status": "operational",
+   "description": "Sin incidencias publicadas",
+   "affected": [],
+   "incidents": []
+  },
+  {
+   "id": "slack",
+   "name": "Slack",
+   "url": "https://slack-status.com",
+   "status": "operational",
+   "description": "Todos los servicios operativos",
+   "affected": [],
+   "incidents": []
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "url": "https://status.zoom.us",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "affected": [],
+   "incidents": []
+  }
+ ],
+ "checks": [
+  {
+   "id": "aeat",
+   "name": "AEAT · Sede electrónica",
+   "group": "Administración",
+   "url": "https://sede.agenciatributaria.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 341,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "seg-social",
+   "name": "Seguridad Social · Sede",
+   "group": "Administración",
+   "url": "https://sede.seg-social.gob.es/",
+   "status": "degraded",
+   "http_code": 200,
+   "latency_ms": 4200,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": "Respuesta lenta (4200 ms)"
+  },
+  {
+   "id": "sepe",
+   "name": "SEPE · Sede",
+   "group": "Administración",
+   "url": "https://sede.sepe.gob.es/",
+   "status": "major_outage",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": "Timeout (> 15 s)"
+  },
+  {
+   "id": "clave",
+   "name": "Cl@ve",
+   "group": "Administración",
+   "url": "https://clave.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 215,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "fnmt",
+   "name": "FNMT · Certificados",
+   "group": "Administración",
+   "url": "https://www.sede.fnmt.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 313,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "dehu",
+   "name": "DEHú · Notificaciones",
+   "group": "Administración",
+   "url": "https://dehu.redsara.es/",
+   "status": "degraded",
+   "http_code": 403,
+   "latency_ms": 327,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)"
+  },
+  {
+   "id": "face",
+   "name": "FACe · Facturas",
+   "group": "Administración",
+   "url": "https://face.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 285,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "boe",
+   "name": "BOE",
+   "group": "Administración",
+   "url": "https://www.boe.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 201,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "dgt",
+   "name": "DGT · Sede",
+   "group": "Administración",
+   "url": "https://sede.dgt.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 250,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "m365-login",
+   "name": "Microsoft Entra ID (login)",
+   "group": "Accesos cloud",
+   "url": "https://login.microsoftonline.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 362,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "outlook",
+   "name": "Outlook Web",
+   "group": "Accesos cloud",
+   "url": "https://outlook.office.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 257,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  },
+  {
+   "id": "google-login",
+   "name": "Google (login)",
+   "group": "Accesos cloud",
+   "url": "https://accounts.google.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 278,
+   "since": "2026-11-24T20:55:27Z",
+   "detail": ""
+  }
+ ],
+ "sources": [
+  {
+   "id": "incibe-cert",
+   "name": "INCIBE-CERT · Avisos técnicos",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "incibe-empresas",
+   "name": "INCIBE · Avisos para empresas",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ccn-cert",
+   "name": "CCN-CERT · Alertas",
+   "ok": false,
+   "error": "ConnectionError: Max retries exceeded (simulado)"
+  },
+  {
+   "id": "cisa-kev",
+   "name": "CISA KEV",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "github",
+   "name": "Estado GitHub",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "cloudflare",
+   "name": "Estado Cloudflare",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "atlassian",
+   "name": "Estado Atlassian (Jira/Confluence)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "zoom",
+   "name": "Estado Zoom",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "dropbox",
+   "name": "Estado Dropbox",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "digitalocean",
+   "name": "Estado DigitalOcean",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "docker",
+   "name": "Estado Docker Hub",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "google-workspace",
+   "name": "Estado Google Workspace",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "slack",
+   "name": "Estado Slack",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "azure",
+   "name": "Estado Azure",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "aws",
+   "name": "Estado AWS",
+   "ok": true,
+   "error": null
+  }
+ ],
+ "fingerprint": "50c803d2630924815c4bd46b2ff40d369d8b29bd208ea9136d4be6400a7863c2"
+}
