@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-24T21:10:25Z",
+ "generated_at": "2026-11-25T04:31:06Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
-  "alerts_total": 57,
+  "alerts_total": 55,
   "alerts_critical_24h": 2,
-  "alerts_critical_7d": 14,
-  "kev_7d": 13,
+  "alerts_critical_7d": 12,
+  "kev_7d": 9,
   "services_down": 0,
   "services_degraded": 1,
   "services_total": 23,
@@ -1034,44 +1034,6 @@
    "pyme": false,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-109618",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "PHP Group PHP: PHP Memory Corruption Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109618",
-   "published": "2026-10-26T00:00:00Z",
-   "severity": "high",
-   "summary": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance…",
-   "cves": [
-    "CVE-2026-109618"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-109619",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "PHP Group PHP: PHP Stale Internal Request-State Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109619",
-   "published": "2026-10-26T00:00:00Z",
-   "severity": "high",
-   "summary": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guida…",
-   "cves": [
-    "CVE-2026-109619"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -1091,22 +1053,10 @@
    ],
    "incidents": [
     {
-     "title": "Issues with Email Routing in France",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://www.cloudflarestatus.com/incidents/x5ma22sji8wi"
-    },
-    {
      "title": "Magic Transit Degraded Performance",
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://www.cloudflarestatus.com/incidents/no721jcnlrbh"
-    },
-    {
-     "title": "Cloudflare Workers API – Delayed or Inconsistent Responses",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://www.cloudflarestatus.com/incidents/00dp7cliyqqt"
     },
     {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -1215,7 +1165,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 769,
+   "latency_ms": 488,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1226,7 +1176,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1328,
+   "latency_ms": 490,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1237,7 +1187,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1021,
+   "latency_ms": 850,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1248,7 +1198,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 588,
+   "latency_ms": 119,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1259,7 +1209,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 764,
+   "latency_ms": 617,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1270,7 +1220,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 546,
+   "latency_ms": 468,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1281,7 +1231,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1290,
+   "latency_ms": 1014,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1292,7 +1242,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 923,
+   "latency_ms": 769,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1303,7 +1253,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 709,
+   "latency_ms": 579,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1314,7 +1264,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 552,
+   "latency_ms": 339,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1325,7 +1275,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 70,
+   "latency_ms": 113,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1336,7 +1286,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 190,
+   "latency_ms": 120,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1427,5 +1377,5 @@
    "error": null
   }
  ],
- "fingerprint": "69044582fbb8368896f8a95149a711bc5f29b951ac625a7ed3fef8ac6dcf3e0a"
+ "fingerprint": "39760c74be3260e72de9bbf2a18803ee18a035a11d3c521be44b135e3f332ae4"
 }
