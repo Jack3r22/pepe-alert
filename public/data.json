@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-25T04:31:06Z",
+ "generated_at": "2026-11-25T14:51:02Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
   "alerts_total": 55,
-  "alerts_critical_24h": 2,
-  "alerts_critical_7d": 12,
+  "alerts_critical_24h": 3,
+  "alerts_critical_7d": 11,
   "kev_7d": 9,
   "services_down": 0,
   "services_degraded": 1,
@@ -16,6 +16,70 @@
   "sources_total": 14
  },
  "alerts": [
+  {
+   "id": "incibe-cert:48f5332cbd50d076",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en la plataforma web de Vorecol",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol",
+   "published": "2026-11-25T09:13:41Z",
+   "severity": "high",
+   "summary": "Afecta a: Plataforma web Vorecol (HRMS/ERP SaaS). — INCIBE ha coordinado la publicación de 3 vulnerabilidades, 1 de severidad alta y 2 de severidad media, que afectan a la plataforma web de Vorecol, solución en la nube para la gestión de recursos humanos. Las vulnerabilidades han sido descubiertas por Miguel Jiménez Cámara. A estas vulnerabilidades se les han asignado los siguientes códigos, punt…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:5ffd0d3c29655989",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Serv-U de SolarWinds",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-serv-u-de-solarwinds-0",
+   "published": "2026-11-25T08:46:53Z",
+   "severity": "critical",
+   "summary": "Afecta a: SolarWinds Serv-U 2026.3 y versiones anteriores, en Linux y Windows. El impacto máximo corresponde a las instalaciones en Linux. — SolarWinds ha publicado 2 vulnerabilidades de severidad crítica en Serv-U para Linux. Un atacante remoto que ya disponga de privilegios elevados en Serv-U podría obtener los del usuario root y tomar el control del servidor Linux. SolarWinds también identific…",
+   "cves": [],
+   "tags": [
+    "Microsoft"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:daf74a37958e265e",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de Broadcom",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-1",
+   "published": "2026-11-25T08:46:52Z",
+   "severity": "critical",
+   "summary": "Afecta a: VMware vCenter y VMware ESX/ESXi en las ramas 7.0, 8.0, 9.0 y 9.1 indicadas en la matriz del fabricante. VMware Cloud Foundation 5.x y las plataformas que incorporan los componentes 9.0.x.x o 9.1.x.x afectados, incluida VMware vSphere Foundation. VMware Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x y 5.2, y VMware Telco Cloud Infrastructure 3.0, según el componente instalado. VMware Works…",
+   "cves": [],
+   "tags": [
+    "VMware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:56b7caec090ef674",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Enclave Security de Tenable",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-enclave-security-de-tenable-0",
+   "published": "2026-11-25T08:46:51Z",
+   "severity": "critical",
+   "summary": "Afecta a: Tenable Enclave Security 1.9.1 y versiones anteriores, incluidas las ramas 1.7 y 1.8 anteriores a sus respectivas correcciones. — Tenable ha publicado 21 vulnerabilidades propias que afectan a Tenable Enclave Security, 3 de severidad crítica, 8 altas, 8 medias y 2 bajas. Su explotación podría permitir consultar o modificar información sin autorización, eludir controles de acceso o ejecu…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:114e28c8a7b512dc",
    "source_id": "incibe-cert",
@@ -73,7 +137,7 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-portal-de-empleo-de-globaleduca",
    "published": "2026-11-24T08:35:48Z",
    "severity": "high",
-   "summary": "Afecta a: Portal de empleo de GlobalEduca. — INCIBE ha coordinado la publicación de 5 vulnerabilidades, una de severidad alta y cuatro de severidad media con valoración provisional, que afectan al portal de empleo de GlobalEduca en la Fundación Educativa Santo Domingo. El portal permite a los centros educativos gestionar las candidaturas en sus procesos de selección. Las vulnerabilidades han sido…",
+   "summary": "Afecta a: Portal de empleo de GlobalEduca. — INCIBE ha coordinado la publicación de 5 vulnerabilidades, una de severidad alta y cuatro de severidad media con valoración provisional, que afectan al portal de empleo de GlobalEduca. El portal permite a los centros educativos gestionar las candidaturas en sus procesos de selección. Las vulnerabilidades han sido descubiertas por Bertrand Lorente Yáñez…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -185,70 +249,6 @@
     "nginx"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:331d53da8e261b9b",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "[Actualización 24/11/2026] Múltiples vulnerabilidades en productos de Cisco",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-cisco-20",
-   "published": "2026-11-23T08:46:42Z",
-   "severity": "critical",
-   "summary": "Afecta a: Identity Services Engine (ISE), únicamente la versión 3.5. UCS Director, AI PODs for Collaboration, Smart PHY, Smart Software Manager On-Prem, NextFusion Platform, Unified Contact Center Express e Intersight Virtual Appliance. Intersight, Vulnerability Management (anteriormente Kenna.VM), Webex Assistant for Meetings, CX GC AIOps, CX SmartLog y Finesse. [Actualización 24/11/2026] Cisco…",
-   "cves": [],
-   "tags": [
-    "Cisco"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:6cb62afb7f9c1b9b",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en el núcleo de Linux",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-nucleo-de-linux",
-   "published": "2026-11-23T08:46:41Z",
-   "severity": "critical",
-   "summary": "Afecta a: Servidor NFS del núcleo de Linux, desde la versión 3.16, en sistemas que prestan servicio NFSv4 con sesiones. Cliente SMB del núcleo de Linux, desde la versión 3.8, en sistemas que montan recursos compartidos SMB. Cliente Ceph del núcleo de Linux, desde la versión 3.19, en sistemas que utilizan el sistema de archivos CephFS. La afectación termina en una versión que incorpore la correcci…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:48bf65c69b05eb6f",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de Palo Alto Networks",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-palo-alto-networks",
-   "published": "2026-11-23T08:46:40Z",
-   "severity": "critical",
-   "summary": "Afecta a: PAN-OS y Panorama, tanto virtual como en equipos M-Series, cuando tienen habilitada la opción HTTP/2 en una versión afectada: PAN-OS 12.2, versiones anteriores a 12.2.4-h3. PAN-OS 12.1, desde 12.1.5 hasta la corrección correspondiente a su línea de mantenimiento. PAN-OS 11.2, desde 11.2.8 hasta la corrección correspondiente a su línea de mantenimiento. — Xint.io, junto con otros investi…",
-   "cves": [],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:da87c486edab1c19",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Desbordamiento de búfer en GitLab",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-gitlab",
-   "published": "2026-11-23T08:46:39Z",
-   "severity": "critical",
-   "summary": "Afecta a: Instalaciones autogestionadas de GitLab Community Edition (CE) y Enterprise Edition (EE) en las siguientes versiones: Todas las versiones anteriores a 19.4.10. Rama 19.5, desde 19.5.0 hasta 19.5.7. Rama 19.6, versión 19.6.0. — Stephan Lipp, de Ada Logics, y Anthropic han informado sobre 1 vulnerabilidad en Ruby que GitLab clasifica de severidad crítica. Al procesar determinadas cadenas…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1042,7 +1042,7 @@
    "name": "Cloudflare",
    "url": "https://www.cloudflarestatus.com",
    "status": "degraded",
-   "description": "Minor Service Outage",
+   "description": "Partially Degraded Service",
    "affected": [
     "Ahmedabad, India - (AMD)",
     "Albuquerque, United States - (ABQ)",
@@ -1052,12 +1052,6 @@
     "Belo Horizonte, Brazil - (CNF)"
    ],
    "incidents": [
-    {
-     "title": "Magic Transit Degraded Performance",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://www.cloudflarestatus.com/incidents/no721jcnlrbh"
-    },
     {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "status": "identified",
@@ -1165,7 +1159,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 488,
+   "latency_ms": 638,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1176,7 +1170,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 490,
+   "latency_ms": 541,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1187,7 +1181,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 850,
+   "latency_ms": 1157,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1198,7 +1192,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 119,
+   "latency_ms": 69,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1209,7 +1203,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 617,
+   "latency_ms": 735,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1220,7 +1214,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 468,
+   "latency_ms": 537,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1231,7 +1225,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1014,
+   "latency_ms": 1369,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1242,7 +1236,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 769,
+   "latency_ms": 701,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1253,7 +1247,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 579,
+   "latency_ms": 758,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1264,7 +1258,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 339,
+   "latency_ms": 239,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1275,7 +1269,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 113,
+   "latency_ms": 84,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1286,7 +1280,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 259,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1377,5 +1371,5 @@
    "error": null
   }
  ],
- "fingerprint": "39760c74be3260e72de9bbf2a18803ee18a035a11d3c521be44b135e3f332ae4"
+ "fingerprint": "2c84ec4b2f7bbc69c148e5902c2e91504a818bf14352c66ec831176342595018"
 }
