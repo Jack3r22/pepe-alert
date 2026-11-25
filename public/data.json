@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-25T14:51:02Z",
+ "generated_at": "2026-11-25T23:31:44Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
-  "alerts_total": 55,
-  "alerts_critical_24h": 3,
-  "alerts_critical_7d": 11,
-  "kev_7d": 9,
+  "alerts_total": 65,
+  "alerts_critical_24h": 4,
+  "alerts_critical_7d": 12,
+  "kev_7d": 19,
   "services_down": 0,
-  "services_degraded": 1,
+  "services_degraded": 2,
   "services_total": 23,
   "sources_failed": 0,
   "sources_total": 14
@@ -78,6 +78,197 @@
    "tags": [],
    "pyme": false,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-103406",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "critical",
+   "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Ba…",
+   "cves": [
+    "CVE-2026-103406"
+   ],
+   "tags": [
+    "Explotada",
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133469",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Vates Xen Orchestra: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s…",
+   "cves": [
+    "CVE-2026-133469"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2025-41450",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in No…",
+   "cves": [
+    "CVE-2025-41450"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2023-25914",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements…",
+   "cves": [
+    "CVE-2023-25914"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2023-25915",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (se…",
+   "cves": [
+    "CVE-2023-25915"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133324",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab Not Failing Securely Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see U…",
+   "cves": [
+    "CVE-2026-133324"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133275",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security…",
+   "cves": [
+    "CVE-2026-133275"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133311",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab Weak Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+   "cves": [
+    "CVE-2026-133311"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133303",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab XML Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in N…",
+   "cves": [
+    "CVE-2026-133303"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133323",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizi…",
+   "cves": [
+    "CVE-2026-133323"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -1053,10 +1244,32 @@
    ],
    "incidents": [
     {
+     "title": "Elevated R2 Latency",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://www.cloudflarestatus.com/incidents/ef6928vi0mic"
+    },
+    {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "status": "identified",
      "impact": "degraded",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
+    }
+   ]
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "url": "https://status.zoom.us",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "affected": [],
+   "incidents": [
+    {
+     "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/5h9vjfq5clpj"
     }
    ]
   },
@@ -1112,7 +1325,14 @@
    "status": "operational",
    "description": "All Systems Operational",
    "affected": [],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "LFS degradation for some customers",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/ywpzwl4yl621"
+    }
+   ]
   },
   {
    "id": "google-workspace",
@@ -1140,15 +1360,6 @@
    "description": "Todos los servicios operativos",
    "affected": [],
    "incidents": []
-  },
-  {
-   "id": "zoom",
-   "name": "Zoom",
-   "url": "https://status.zoom.us",
-   "status": "operational",
-   "description": "All Systems Operational",
-   "affected": [],
-   "incidents": []
   }
  ],
  "checks": [
@@ -1159,7 +1370,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 638,
+   "latency_ms": 477,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1170,7 +1381,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 541,
+   "latency_ms": 415,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1181,7 +1392,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1157,
+   "latency_ms": 891,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1192,7 +1403,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 69,
+   "latency_ms": 374,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1203,7 +1414,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 735,
+   "latency_ms": 687,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1214,7 +1425,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 537,
+   "latency_ms": 505,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1225,7 +1436,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1369,
+   "latency_ms": 968,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1236,7 +1447,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 701,
+   "latency_ms": 627,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1247,7 +1458,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 758,
+   "latency_ms": 574,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1258,7 +1469,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 239,
+   "latency_ms": 113,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1269,7 +1480,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 84,
+   "latency_ms": 77,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1280,7 +1491,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 259,
+   "latency_ms": 108,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1371,5 +1582,5 @@
    "error": null
   }
  ],
- "fingerprint": "2c84ec4b2f7bbc69c148e5902c2e91504a818bf14352c66ec831176342595018"
+ "fingerprint": "809e524dcac2adae51bd3788f3f35e2d0cec90df16b3b2753cb80a824ae34a99"
 }
