@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-26T05:22:21Z",
+ "generated_at": "2026-11-26T15:41:46Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
   "alerts_total": 63,
-  "alerts_critical_24h": 3,
+  "alerts_critical_24h": 0,
   "alerts_critical_7d": 12,
   "kev_7d": 19,
   "services_down": 1,
   "services_degraded": 2,
   "services_total": 23,
-  "sources_failed": 0,
+  "sources_failed": 2,
   "sources_total": 14
  },
  "alerts": [
@@ -1205,6 +1205,12 @@
    ],
    "incidents": [
     {
+     "title": "AI Gateway – Elevated errors for Gemini 4 models using Unified Billing",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq"
+    },
+    {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "status": "identified",
      "impact": "degraded",
@@ -1318,7 +1324,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 680,
+   "latency_ms": 603,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1329,7 +1335,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 885,
+   "latency_ms": 631,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1351,7 +1357,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 99,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1362,7 +1368,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 923,
+   "latency_ms": 301,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1373,7 +1379,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 653,
+   "latency_ms": 509,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1384,7 +1390,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1397,
+   "latency_ms": 2118,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1395,7 +1401,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 944,
+   "latency_ms": 889,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1406,7 +1412,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 739,
+   "latency_ms": 716,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1417,7 +1423,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 402,
+   "latency_ms": 471,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1428,7 +1434,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 144,
+   "latency_ms": 152,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1439,7 +1445,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 198,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1448,14 +1454,14 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "cisa-kev",
@@ -1530,5 +1536,5 @@
    "error": null
   }
  ],
- "fingerprint": "f26d55dd105223ea3835a7c134a75c8cb9bbd6f3cc8edad8831364d3c6452dd7"
+ "fingerprint": "cb8e878e8fe46ee837873f62205e1de7b714dee89fedd465c619a28288b40560"
 }
