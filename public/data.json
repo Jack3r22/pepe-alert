@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-25T23:31:44Z",
+ "generated_at": "2026-11-26T05:22:21Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
-  "overall": "degraded",
-  "alerts_total": 65,
-  "alerts_critical_24h": 4,
+  "overall": "major_outage",
+  "alerts_total": 63,
+  "alerts_critical_24h": 3,
   "alerts_critical_7d": 12,
   "kev_7d": 19,
-  "services_down": 0,
+  "services_down": 1,
   "services_degraded": 2,
   "services_total": 23,
   "sources_failed": 0,
@@ -1186,45 +1186,6 @@
    "pyme": true,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-48356",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Adobe Commerce and Magento: Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48356",
-   "published": "2026-10-27T00:00:00Z",
-   "severity": "critical",
-   "summary": "Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing S…",
-   "cves": [
-    "CVE-2026-48356"
-   ],
-   "tags": [
-    "Adobe",
-    "Explotada"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-111497",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Google Brotli: Google Brotli Unchecked Return Value Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
-   "published": "2026-10-27T00:00:00Z",
-   "severity": "high",
-   "summary": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA…",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -1243,12 +1204,6 @@
     "Belo Horizonte, Brazil - (CNF)"
    ],
    "incidents": [
-    {
-     "title": "Elevated R2 Latency",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://www.cloudflarestatus.com/incidents/ef6928vi0mic"
-    },
     {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "status": "identified",
@@ -1325,14 +1280,7 @@
    "status": "operational",
    "description": "All Systems Operational",
    "affected": [],
-   "incidents": [
-    {
-     "title": "LFS degradation for some customers",
-     "status": "investigating",
-     "impact": "degraded",
-     "url": "https://stspg.io/ywpzwl4yl621"
-    }
-   ]
+   "incidents": []
   },
   {
    "id": "google-workspace",
@@ -1370,7 +1318,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 477,
+   "latency_ms": 680,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1381,7 +1329,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 415,
+   "latency_ms": 885,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1390,11 +1338,11 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 891,
-   "since": "2026-11-24T21:02:03Z",
-   "detail": ""
+   "status": "major_outage",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-11-26T05:22:21Z",
+   "detail": "Timeout (> 15 s)"
   },
   {
    "id": "clave",
@@ -1403,7 +1351,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 374,
+   "latency_ms": 126,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1414,7 +1362,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 687,
+   "latency_ms": 923,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1425,7 +1373,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 505,
+   "latency_ms": 653,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1436,7 +1384,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 968,
+   "latency_ms": 1397,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1447,7 +1395,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 627,
+   "latency_ms": 944,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1458,7 +1406,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 574,
+   "latency_ms": 739,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1469,7 +1417,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 113,
+   "latency_ms": 402,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1480,7 +1428,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 77,
+   "latency_ms": 144,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1491,7 +1439,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 108,
+   "latency_ms": 107,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1582,5 +1530,5 @@
    "error": null
   }
  ],
- "fingerprint": "809e524dcac2adae51bd3788f3f35e2d0cec90df16b3b2753cb80a824ae34a99"
+ "fingerprint": "f26d55dd105223ea3835a7c134a75c8cb9bbd6f3cc8edad8831364d3c6452dd7"
 }
