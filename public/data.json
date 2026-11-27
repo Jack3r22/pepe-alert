@@ -1,21 +1,51 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-27T00:29:07Z",
+ "generated_at": "2026-11-27T08:58:29Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
   "alerts_total": 61,
-  "alerts_critical_24h": 1,
-  "alerts_critical_7d": 8,
+  "alerts_critical_24h": 2,
+  "alerts_critical_7d": 7,
   "kev_7d": 15,
   "services_down": 0,
   "services_degraded": 2,
   "services_total": 23,
-  "sources_failed": 1,
+  "sources_failed": 0,
   "sources_total": 14
  },
  "alerts": [
+  {
+   "id": "incibe-cert:d619af12fa927298",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Escritura parcial de archivos de sesión de PHP en Carbon Black App Control Server de Broadcom",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-parcial-de-archivos-de-sesion-de-php-en-carbon-black-app-control",
+   "published": "2026-11-27T08:14:10Z",
+   "severity": "critical",
+   "summary": "Afecta a: Carbon Black App Control Server. El boletín público 39673 confirma la afectación del servidor y clasifica Carbon Black App Control Agent como no afectado. Broadcom mantiene en investigación Content Analysis (CAS), Symantec Endpoint Detection and Response (EDR) en instalaciones locales y Symantec Endpoint Protection Manager (SEPM). — El investigador zplinn ha informado al proyecto PHP so…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:5338d20c7fec68cd",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Path Traversal en Medusa de MedusaJS",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/path-traversal-en-medusa-de-medusajs",
+   "published": "2026-11-27T08:05:39Z",
+   "severity": "medium",
+   "summary": "Afecta a: Medusa (MedusaJS), versión 2.14.2; funcionalidad de importación de productos. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a Medusa de MedusaJS, una plataforma de comercio electrónico. La vulnerabilidad ha sido descubierta por Miguel Marín Sebastián. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vecto…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:3ac1981d8c7edaea",
    "source_id": "incibe-cert",
@@ -334,38 +364,6 @@
    ],
    "pyme": false,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:114e28c8a7b512dc",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Inyección SQL en CabinPaq de Don Hierro",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-sql-en-cabinpaq-de-don-hierro",
-   "published": "2026-11-24T09:54:08Z",
-   "severity": "high",
-   "summary": "Afecta a: CabinPaq de Don Hierro, versiones v.1.2.94 y v.1.2.136. El fallo afecta al módulo de introducción manual de códigos del terminal. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a CabinPaq de Don Hierro, una cabina multifunción con taquillas para la gestión de paquetes. La vulnerabilidad ha sido descubierta por Marco Cerdá Cisma (cM4rko). A esta…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:19de423c5a40c49f",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos VMware Tanzu de Broadcom",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-vmware-tanzu-de-broadcom",
-   "published": "2026-11-24T08:44:26Z",
-   "severity": "critical",
-   "summary": "Afecta a: PHP: PHP Buildpack v2 anterior a 5.0.18, PHP cloud native buildpack v3 hasta 6.4.2, Extended App Support hasta 1.2.14 y Decoupled Stack 1.0.10. La exposición de cada aplicación depende de su versión de PHP y de las funciones habilitadas. Brotli: Elastic Application Runtime, Resource Segment, Decoupled Stack, Extended App Support, stemcells Ubuntu Jammy, Concourse, Tanzu Hub, Foundation…",
-   "cves": [],
-   "tags": [
-    "VMware"
-   ],
-   "pyme": true,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -1161,7 +1159,7 @@
     "Arica, Chile - (ARI)",
     "Annaba, Algeria - (AAE)",
     "Canberra, Australia - (CBR)",
-    "Belo Horizonte, Brazil - (CNF)"
+    "Cape Town, South Africa - (CPT)"
    ],
    "incidents": [
     {
@@ -1278,7 +1276,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 830,
+   "latency_ms": 495,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1289,7 +1287,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 689,
+   "latency_ms": 339,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1300,7 +1298,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1155,
+   "latency_ms": 892,
    "since": "2026-11-27T00:28:06Z",
    "detail": ""
   },
@@ -1311,7 +1309,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 77,
+   "latency_ms": 347,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1322,7 +1320,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 981,
+   "latency_ms": 448,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1333,7 +1331,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 608,
+   "latency_ms": 368,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1344,7 +1342,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1698,
+   "latency_ms": 889,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1355,7 +1353,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 993,
+   "latency_ms": 530,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1366,7 +1364,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 858,
+   "latency_ms": 527,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1377,7 +1375,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 478,
+   "latency_ms": 346,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1388,7 +1386,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 584,
+   "latency_ms": 220,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1399,7 +1397,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 132,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1414,8 +1412,8 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "ok": true,
+   "error": null
   },
   {
    "id": "cisa-kev",
@@ -1490,5 +1488,5 @@
    "error": null
   }
  ],
- "fingerprint": "d283b9504095dd261f5da8815545ecf258ca3df55466ade4db98f3b31fc491fb"
+ "fingerprint": "51c0cc376289e026ccb9261a2123287f50db2f3b60172c59aa5a05b041579ea4"
 }
