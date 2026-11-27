@@ -1,21 +1,86 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-26T15:41:46Z",
+ "generated_at": "2026-11-27T00:29:07Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
-  "overall": "major_outage",
-  "alerts_total": 63,
-  "alerts_critical_24h": 0,
-  "alerts_critical_7d": 12,
-  "kev_7d": 19,
-  "services_down": 1,
+  "overall": "degraded",
+  "alerts_total": 61,
+  "alerts_critical_24h": 1,
+  "alerts_critical_7d": 8,
+  "kev_7d": 15,
+  "services_down": 0,
   "services_degraded": 2,
   "services_total": 23,
-  "sources_failed": 2,
+  "sources_failed": 1,
   "sources_total": 14
  },
  "alerts": [
+  {
+   "id": "incibe-cert:3ac1981d8c7edaea",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Poly PrivateConnect de HP",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-poly-privateconnect-de-hp",
+   "published": "2026-11-26T10:28:20Z",
+   "severity": "critical",
+   "summary": "Afecta a: Poly PrivateConnect de HP basado en Pexip Infinity que incorpore una versión vulnerable de NGINX. HP identifica la versión 42.1 como la versión corregida de Poly PrivateConnect. — Pexip ha informado sobre 2 vulnerabilidades de severidad crítica en el componente NGINX que utiliza Poly PrivateConnect de HP. Un atacante remoto sin autenticar podría corromper la memoria del proceso que atie…",
+   "cves": [],
+   "tags": [
+    "Hardware",
+    "nginx"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:9a0e630dd4b37a09",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Omisión del control de acceso en Drupal",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-del-control-de-acceso-en-drupal",
+   "published": "2026-11-26T10:14:04Z",
+   "severity": "medium",
+   "summary": "Afecta a: Drupal en versiones anteriores a 10.6.23. Drupal desde 11.0.0 hasta antes de 11.3.23. Drupal 11.4.x en versiones anteriores a 11.4.14. La exposición depende de que el instalador sea accesible de forma remota y del estado de la instalación. Según Drupal, los sitios que ya habían protegido el instalador frente al acceso remoto están protegidos frente a este fallo. La interfaz de administr…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:df5cbef54ecd6074",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Uso de credenciales codificadas en Bizum Pay para Android",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/uso-de-credenciales-codificadas-en-bizum-pay-para-android",
+   "published": "2026-11-26T09:21:32Z",
+   "severity": "medium",
+   "summary": "Afecta a: Bizum Pay para Android: versiones anteriores a la actualización del 9 de septiembre de 2026. — INCIBE ha coordinado la publicación de una vulnerabilidad en Bizum Pay de Bizum, una aplicación de pago móvil. La vulnerabilidad ha sido descubierta por Sergio Martin de la Fuente. El identificador, la puntuación base CVSS v4.0, el vector y el tipo de vulnerabilidad CWE son los siguientes: CVE…",
+   "cves": [],
+   "tags": [
+    "Android"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:51211380eefc3589",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Cross-Site Scripting almacenado en JobRouter Premium de JobRouter",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-almacenado-en-jobrouter-premium-de-jobrouter",
+   "published": "2026-11-26T08:29:05Z",
+   "severity": "medium",
+   "summary": "Afecta a: JobRouter Premium versión 2025.1.11, funcionalidad Favoritos. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a JobRouter Premium de JobRouter, plataforma para la automatización de procesos empresariales. La vulnerabilidad ha sido descubierta por Sergio Mahía Rello. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVS…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:48f5332cbd50d076",
    "source_id": "incibe-cert",
@@ -35,7 +100,7 @@
    "id": "incibe-cert:5ffd0d3c29655989",
    "source_id": "incibe-cert",
    "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Serv-U de SolarWinds",
+   "title": "[Actualización 26/11/2026] Múltiples vulnerabilidades en Serv-U de SolarWinds",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-serv-u-de-solarwinds-0",
    "published": "2026-11-25T08:46:53Z",
    "severity": "critical",
@@ -69,7 +134,7 @@
    "id": "incibe-cert:56b7caec090ef674",
    "source_id": "incibe-cert",
    "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Enclave Security de Tenable",
+   "title": "[Actualización 26/11/2026] Múltiples vulnerabilidades en Enclave Security de Tenable",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-enclave-security-de-tenable-0",
    "published": "2026-11-25T08:46:51Z",
    "severity": "critical",
@@ -304,38 +369,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-cert:143d78337ea15d10",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Condición de carrera en la gestión de sesiones PHP en productos de Cisco",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/condicion-de-carrera-en-la-gestion-de-sesiones-php-en-productos-de-cisco",
-   "published": "2026-11-24T08:44:25Z",
-   "severity": "critical",
-   "summary": "Afecta a: Cisco Ultra-Reliable Wireless Backhaul (URWB) y Unified Industrial Wireless Software. Cisco Expressway Series y Expressway Select Series. — Leo Lin y Asahi han informado sobre 1 vulnerabilidad de severidad crítica en la gestión de sesiones de PHP, conocida como phpAfterShell . Cisco ha confirmado que afecta a varios de sus productos. En determinadas condiciones, un atacante remoto podrí…",
-   "cves": [],
-   "tags": [
-    "Cisco"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:38bd3ed8a54fd972",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en el portal de empleo de GlobalEduca",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-portal-de-empleo-de-globaleduca",
-   "published": "2026-11-24T08:35:48Z",
-   "severity": "high",
-   "summary": "Afecta a: Portal de empleo de GlobalEduca. — INCIBE ha coordinado la publicación de 5 vulnerabilidades, una de severidad alta y cuatro de severidad media con valoración provisional, que afectan al portal de empleo de GlobalEduca. El portal permite a los centros educativos gestionar las candidaturas en sus procesos de selección. Las vulnerabilidades han sido descubiertas por Bertrand Lorente Yáñez…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "cisa-kev:CVE-2026-132224",
    "source_id": "cisa-kev",
    "source": "CISA KEV · Explotadas activamente",
@@ -393,21 +426,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-cert:28c394a45c8e8100",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Escritura fuera de límites en Synchronet BBS de synchro.net",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-fuera-de-limites-en-synchronet-bbs-de-synchronet",
-   "published": "2026-11-23T09:13:15Z",
-   "severity": "high",
-   "summary": "Afecta a: Synchronet BBS, versiones 3.20b a 3.21e, con el servicio SSH habilitado. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Synchronet BBS de synchro.net, software para gestionar sistemas de tablones de anuncios electrónicos (BBS). La vulnerabilidad ha sido descubierta por Antonio Rodríguez. A esta vulnerabilidad se le ha asignado el siguiente cód…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "incibe-empresas:628f4dbaf40bf0bb",
    "source_id": "incibe-empresas",
    "source": "INCIBE · Avisos para empresas",
@@ -420,24 +438,6 @@
    "tags": [
     "Microsoft",
     "Veeam"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:e111bb689b33d24c",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de Synology",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-synology-0",
-   "published": "2026-11-23T08:46:43Z",
-   "severity": "critical",
-   "summary": "Afecta a: Servicio OAuth: BeeStation OS 1.5 y DiskStation Manager (DSM) 7.1, 7.2.1, 7.2.2, 7.3 y 7.4. La descripción técnica también identifica DSM 6.2.4 anterior a 6.2.4-25556-9. NGINX con HTTP/2 habilitado: APM 1.2 y 2.0, BeeStation OS 1.5, DSM Enterprise 1.0 y DSM 7.1, 7.2.1, 7.2.2, 7.3 y 7.4. API de autenticación y servicio rsync : DSM 7.2.1, 7.2.2, 7.3 y 7.4 en versiones anteriores a las com…",
-   "cves": [],
-   "tags": [
-    "Synology",
-    "nginx"
    ],
    "pyme": true,
    "kev": false,
@@ -1146,46 +1146,6 @@
    "pyme": true,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-41709",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Broadcom VMware ESX: Broadcom VMWare ESX Insufficient Logging Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41709",
-   "published": "2026-10-28T00:00:00Z",
-   "severity": "critical",
-   "summary": "Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirem…",
-   "cves": [
-    "CVE-2026-41709"
-   ],
-   "tags": [
-    "Explotada",
-    "VMware"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-46300",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Linux Kernel: Linux Kernel Missing Initialization of a Variable Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46300",
-   "published": "2026-10-28T00:00:00Z",
-   "severity": "critical",
-   "summary": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place. This vulnerability can be chained with CVE-2026-109618 and CVE-2026-109619 to implant PHP webshells an…",
-   "cves": [
-    "CVE-2026-46300"
-   ],
-   "tags": [
-    "Explotada",
-    "Linux"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -1204,12 +1164,6 @@
     "Belo Horizonte, Brazil - (CNF)"
    ],
    "incidents": [
-    {
-     "title": "AI Gateway – Elevated errors for Gemini 4 models using Unified Billing",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq"
-    },
     {
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "status": "identified",
@@ -1324,7 +1278,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 603,
+   "latency_ms": 830,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1335,7 +1289,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 631,
+   "latency_ms": 689,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1344,11 +1298,11 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "major_outage",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-11-26T05:22:21Z",
-   "detail": "Timeout (> 15 s)"
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 1155,
+   "since": "2026-11-27T00:28:06Z",
+   "detail": ""
   },
   {
    "id": "clave",
@@ -1357,7 +1311,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 99,
+   "latency_ms": 77,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1368,7 +1322,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 301,
+   "latency_ms": 981,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1379,7 +1333,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 509,
+   "latency_ms": 608,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1390,7 +1344,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 2118,
+   "latency_ms": 1698,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1401,7 +1355,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 889,
+   "latency_ms": 993,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1412,7 +1366,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 716,
+   "latency_ms": 858,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1423,7 +1377,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 471,
+   "latency_ms": 478,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1434,7 +1388,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 152,
+   "latency_ms": 584,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1445,7 +1399,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 198,
+   "latency_ms": 126,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1454,8 +1408,8 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "ok": true,
+   "error": null
   },
   {
    "id": "incibe-empresas",
@@ -1536,5 +1490,5 @@
    "error": null
   }
  ],
- "fingerprint": "cb8e878e8fe46ee837873f62205e1de7b714dee89fedd465c619a28288b40560"
+ "fingerprint": "d283b9504095dd261f5da8815545ecf258ca3df55466ade4db98f3b31fc491fb"
 }
