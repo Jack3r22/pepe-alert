@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-27T08:58:29Z",
+ "generated_at": "2026-11-27T18:48:15Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
-  "alerts_total": 61,
-  "alerts_critical_24h": 2,
+  "alerts_total": 64,
+  "alerts_critical_24h": 1,
   "alerts_critical_7d": 7,
-  "kev_7d": 15,
+  "kev_7d": 18,
   "services_down": 0,
   "services_degraded": 2,
   "services_total": 23,
-  "sources_failed": 0,
+  "sources_failed": 2,
   "sources_total": 14
  },
  "alerts": [
@@ -44,6 +44,63 @@
    "tags": [],
    "pyme": false,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-120705",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+   "published": "2026-11-27T00:00:00Z",
+   "severity": "high",
+   "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE…",
+   "cves": [
+    "CVE-2026-120705"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-129243",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+   "published": "2026-11-27T00:00:00Z",
+   "severity": "high",
+   "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code exe…",
+   "cves": [
+    "CVE-2026-129243"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-136716",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+   "published": "2026-11-27T00:00:00Z",
+   "severity": "high",
+   "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Priorit…",
+   "cves": [
+    "CVE-2026-136716"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -1157,9 +1214,9 @@
     "Ahmedabad, India - (AMD)",
     "Albuquerque, United States - (ABQ)",
     "Arica, Chile - (ARI)",
+    "Almaty, Kazakhstan - (ALA)",
     "Annaba, Algeria - (AAE)",
-    "Canberra, Australia - (CBR)",
-    "Cape Town, South Africa - (CPT)"
+    "Canberra, Australia - (CBR)"
    ],
    "incidents": [
     {
@@ -1276,7 +1333,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 495,
+   "latency_ms": 620,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1287,7 +1344,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 339,
+   "latency_ms": 776,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1298,7 +1355,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 892,
+   "latency_ms": 1081,
    "since": "2026-11-27T00:28:06Z",
    "detail": ""
   },
@@ -1309,7 +1366,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 347,
+   "latency_ms": 129,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1320,7 +1377,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 448,
+   "latency_ms": 525,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1331,7 +1388,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 368,
+   "latency_ms": 556,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1342,7 +1399,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 889,
+   "latency_ms": 1295,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1353,7 +1410,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 530,
+   "latency_ms": 940,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1364,7 +1421,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 527,
+   "latency_ms": 779,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1375,7 +1432,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 346,
+   "latency_ms": 262,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1386,7 +1443,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 220,
+   "latency_ms": 167,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1397,7 +1454,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 132,
+   "latency_ms": 253,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1406,14 +1463,14 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "cisa-kev",
@@ -1488,5 +1545,5 @@
    "error": null
   }
  ],
- "fingerprint": "51c0cc376289e026ccb9261a2123287f50db2f3b60172c59aa5a05b041579ea4"
+ "fingerprint": "065ca2797caf0835fb2d754813d8a6b0ce4edec237b95c8b53c6247619980702"
 }
