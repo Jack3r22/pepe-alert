@@ -1,0 +1,31 @@
+{
+ "https://pulso-it-cron.albaweb.workers.dev": {
+  "subscribe_invalido": [
+   400,
+   "{\"ok\":false,\"error\":\"Escribe un correo válido.\"}"
+  ],
+  "interno_sin_token": [
+   401,
+   "{\"ok\":false,\"error\":\"No autorizado\"}"
+  ],
+  "confirm_falso": [
+   410,
+   "{\"ok\":false,\"error\":\"El enlace no es válido o ha caducado (48 h). Vuelve a suscribirte desde el pane"
+  ]
+ },
+ "https://pulsoit.galgo-node.win": {
+  "subscribe_invalido": [
+   400,
+   "{\"ok\":false,\"error\":\"Escribe un correo válido.\"}"
+  ],
+  "interno_sin_token": [
+   401,
+   "{\"ok\":false,\"error\":\"No autorizado\"}"
+  ],
+  "confirm_falso": [
+   410,
+   "{\"ok\":false,\"error\":\"El enlace no es válido o ha caducado (48 h). Vuelve a suscribirte desde el pane"
+  ],
+  "privacidad": 200
+ }
+}
