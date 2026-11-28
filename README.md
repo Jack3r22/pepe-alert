@@ -189,6 +189,8 @@ Con `CF_PAGES_PROJECT` definida, el job de GitHub Pages deja de ejecutarse. Si l
 
 La copia en `*.pages.dev` sigue funcionando, pero `public/_headers` le añade `X-Robots-Tag: noindex` para que Google solo indexe tu dominio.
 
+**Registro DNS en "solo DNS" (nube gris), no con proxy.** Con el proxy activado, el subdominio usa las IPs compartidas de tu zona de Cloudflare, y algunas operadoras españolas las bloquean durante los partidos de LaLiga. En "solo DNS", el CNAME apunta directamente a las IPs de `pages.dev`, y Pages sirve el dominio con su propio certificado. A cambio, ese subdominio no pasa por los ajustes de la zona (Bot Fight Mode, analítica automática, rutas de Workers): la API de suscripciones se llama por la URL `workers.dev` del Worker, con CORS limitado a tu dominio, y la analítica se activa en el propio proyecto (**Workers & Pages → pulso-it → Metrics → Web Analytics**).
+
 **Indexar en Google:**
 
 1. En [Search Console](https://search.google.com/search-console) añade una propiedad de tipo **Dominio** con tu dominio raíz. Cubre todos los subdominios y se verifica con un registro TXT. Si el dominio está en Cloudflare, Search Console ofrece verificarlo automáticamente.
