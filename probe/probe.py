@@ -1,25 +1,18 @@
-"""Sondeo: acceso HTTPS a pulsoit.galgo-node.win desde fuera."""
-import json, socket, ssl, subprocess
-import requests
-host = "pulsoit.galgo-node.win"
+"""Sondeo: la web publicada pide app.js versionado y carga los servicios en un navegador real."""
+import json, re, subprocess, requests
 out = {}
-try:
-    out["dns"] = sorted({a[4][0] for a in socket.getaddrinfo(host, 443)})
-except Exception as e:
-    out["dns"] = f"error: {e}"
-try:
-    ctx = ssl.create_default_context()
-    with socket.create_connection((host, 443), timeout=15) as s, ctx.wrap_socket(s, server_hostname=host) as t:
-        c = t.getpeercert()
-        out["cert"] = {"subject": c.get("subject"), "san": c.get("subjectAltName"), "issuer": c.get("issuer"), "notAfter": c.get("notAfter")}
-except Exception as e:
-    out["cert"] = f"error: {type(e).__name__}: {e}"
-for u in [f"https://{host}/", f"https://{host}/estado/ionos/", f"https://{host}/sitemap.xml", "https://pulso-it.pages.dev/"]:
-    try:
-        r = requests.get(u, timeout=20)
-        out[u] = {"code": r.status_code, "title": (r.text.split("<title>")[1].split("</title>")[0] if "<title>" in r.text else r.text[:80]),
-                  "x-robots": r.headers.get("x-robots-tag"), "server": r.headers.get("server"), "cf-ray": r.headers.get("cf-ray")}
-    except Exception as e:
-        out[u] = f"error: {type(e).__name__}: {str(e)[:200]}"
-out["dig"] = subprocess.run(["dig", "+short", host, "@1.1.1.1"], capture_output=True, text=True).stdout
-json.dump(out, open("probe/results-domain.json", "w"), ensure_ascii=False, indent=1, default=str)
+h = requests.get("https://pulsoit.galgo-node.win/", headers={"User-Agent": "Mozilla/5.0 Chrome/131"}, timeout=20)
+out["index_code"] = h.status_code
+out["assets"] = re.findall(r'(?:src|href)="((?:app\.js|styles\.css)[^"]*)"', h.text)
+js = """
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();const errs=[];
+p.on('pageerror',e=>errs.push(e.message));
+await p.goto('https://pulsoit.galgo-node.win/',{waitUntil:'networkidle'});
+await p.waitForSelector('#cloud [id^=svc-]',{timeout:20000}).catch(()=>{});
+const r={cards:await p.$$eval('#cloud [id^=svc-]',d=>d.length),checks:await p.$$eval('#checks [id^=svc-]',d=>d.length),
+ alerts:await p.$$eval('#alerts li',d=>d.length),overall:await p.textContent('#overall'),updated:await p.textContent('#updated'),errs};
+console.log(JSON.stringify(r));await b.close()})()"""
+open("/tmp/t.js", "w").write(js)
+r = subprocess.run(["node", "/tmp/t.js"], capture_output=True, text=True, cwd="/tmp")
+out["browser"] = r.stdout.strip() or r.stderr[-800:]
+json.dump(out, open("probe/results-live.json", "w"), ensure_ascii=False, indent=1)
