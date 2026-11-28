@@ -1,0 +1,12 @@
+# Despliegue por consola (alternativa al panel de Cloudflare):
+#   cd cron-worker && npx wrangler deploy && npx wrangler secret put GITHUB_TOKEN
+name = "pulso-it-cron"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+workers_dev = false   # no necesita URL pública: solo se ejecuta por el cron
+
+[vars]
+GITHUB_REPO = "Jack3r22/pepe-alert"
+
+[triggers]
+crons = ["7,37 * * * *"]

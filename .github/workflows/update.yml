@@ -2,11 +2,16 @@ name: Actualizar datos del panel
 
 on:
   schedule:
-    # Cada 30 min, desfasado de :00 (en punto los runners de GitHub van saturados).
-    # Repo privado: ~1.440 min/mes, dentro de los 2.000 gratuitos. Si el repo es
-    # público (minutos ilimitados) puedes volver a cada 15 min: "7,22,37,52 * * * *".
+    # Respaldo. El cron de GitHub es de "mejor esfuerzo" y en la práctica se ha
+    # ejecutado cada 6-10 h. El disparador fiable es el Worker de cron-worker/,
+    # que lanza este workflow cada 30 min por la API (workflow_dispatch con cron=true).
     - cron: "7,37 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      cron:
+        description: "Lanzado por el Worker de cron (solo despliega si cambian los datos)"
+        required: false
+        default: "false"
   # Al subir cambios del frontend o del script, se regenera (y despliega si procede).
   push:
     branches: [main]
@@ -77,7 +82,7 @@ jobs:
       # CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID (ver README, opción A).
       # Si conectas Cloudflare Pages a Git (opción B), deja CF_PAGES_PROJECT vacía.
       - name: Generar la web (SEO, CSS compilado, páginas por servicio)
-        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
+        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.cron != 'true'))
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
@@ -85,7 +90,7 @@ jobs:
         run: python scripts/build_site.py --out dist
 
       - name: Crear el proyecto de Cloudflare Pages (solo la primera vez)
-        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
+        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.cron != 'true'))
         continue-on-error: true  # si ya existe, wrangler falla y se ignora
         uses: cloudflare/wrangler-action@v3
         with:
@@ -94,7 +99,7 @@ jobs:
           command: pages project create ${{ vars.CF_PAGES_PROJECT }} --production-branch=main
 
       - name: Desplegar en Cloudflare Pages
-        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
+        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.cron != 'true'))
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -109,7 +114,7 @@ jobs:
   # Los commits del bot no lanzan workflows, por eso el despliegue va aquí.
   deploy-pages:
     needs: update
-    if: vars.CF_PAGES_PROJECT == '' && (needs.update.outputs.changed == 'true' || github.event_name != 'schedule')
+    if: vars.CF_PAGES_PROJECT == '' && (needs.update.outputs.changed == 'true' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.cron != 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

@@ -105,6 +105,9 @@ TAILWIND_CDN = """<script src="https://cdn.tailwindcss.com"></script>
 
 def head_extras() -> str:
     parts = []
+    # Repositorio del workflow: la web consulta su última ejecución ("Comprobado hace X").
+    if repo := os.environ.get("GITHUB_REPOSITORY", "").strip():
+        parts.append(f'<meta name="pulso:repo" content="{esc(repo)}">')
     if code := os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip():
         parts.append(f'<meta name="google-site-verification" content="{esc(code)}">')
     if token := os.environ.get("CF_ANALYTICS_TOKEN", "").strip():

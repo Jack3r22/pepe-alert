@@ -226,6 +226,24 @@ En Cloudflare Pages: **Custom domains → Set up a domain** (p. ej. `estado.tuem
 
 ---
 
+## Cron fiable con un Worker de Cloudflare (recomendado)
+
+El cron de GitHub Actions es de "mejor esfuerzo": con carga alta se retrasa o se descarta. En este proyecto se llegó a ejecutar solo cada 6-10 horas en lugar de cada 30 minutos. La solución gratuita es un **Cloudflare Worker con Cron Trigger** (`cron-worker/`) que lanza el workflow por la API de GitHub. El cron de GitHub se mantiene como respaldo.
+
+1. **Token de GitHub:** **Settings (de tu cuenta) → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+   - *Repository access*: **Only select repositories** → este repositorio.
+   - *Permissions → Repository permissions → Actions*: **Read and write**. Nada más.
+   - Anota la caducidad: es lo único que habrá que renovar.
+2. **Worker** (en el panel de Cloudflare): **Workers & Pages → Create → Worker → Hello World**, ponle de nombre `pulso-it-cron`, pulsa **Deploy** y luego **Edit code**. Pega el contenido de `cron-worker/worker.js` y vuelve a pulsar **Deploy**.
+3. En el Worker: **Settings → Variables and Secrets**:
+   - `GITHUB_REPO` (texto): `usuario/repositorio`.
+   - `GITHUB_TOKEN` (**Secret**): el token del paso 1.
+4. En el Worker: **Settings → Trigger Events → Add → Cron Triggers**, con la expresión `7,37 * * * *`.
+
+Por consola es equivalente: `cd cron-worker && npx wrangler deploy && npx wrangler secret put GITHUB_TOKEN`.
+
+Las ejecuciones lanzadas por el Worker solo despliegan la web si cambian los datos. La cabecera de la web muestra **"Comprobado: hace X min"** (consulta la última ejecución del workflow en la API pública de GitHub) y avisa si pasa más de hora y media sin comprobar o si la última ejecución falló.
+
 ## SEO, analítica y Search Console
 
 ### Qué hace el despliegue

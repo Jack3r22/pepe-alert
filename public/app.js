@@ -241,12 +241,30 @@
     toast(stack.enabled ? 'Mostrando Mi Stack' : 'Mostrando todos los servicios');
   }
 
+  // ── Última comprobación real (ejecuciones del workflow en GitHub) ─────────
+  // data.json solo cambia cuando cambia algo, así que su fecha no dice cuándo
+  // se comprobó por última vez. La API pública de GitHub sí (60 consultas/h por IP,
+  // de sobra con una cada 5 min). El repositorio lo inyecta build_site.py.
+  const REPO = document.querySelector('meta[name="pulso:repo"]')?.content || '';
+  const CHECK_STALE_HOURS = 1.5;
+  let lastRun = null;
+  async function loadLastRun() {
+    if (!REPO) return;
+    try {
+      const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/update.yml/runs?per_page=5`, { cache: 'no-store' });
+      if (!res.ok) return;
+      const runs = (await res.json()).workflow_runs || [];
+      const done = runs.find((r) => r.status === 'completed');
+      if (done) lastRun = { time: done.updated_at, ok: done.conclusion === 'success', url: done.html_url };
+    } catch { /* sin red o API no disponible: se usa la fecha de los datos */ }
+  }
+
   // ── Carga de datos ────────────────────────────────────────────────────────
   async function load() {
     const btn = $('btn-refresh');
     btn.classList.add('animate-spin');
     try {
-      const res = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' });
+      const [res] = await Promise.all([fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' }), loadLastRun()]);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       data = await res.json();
       data.history = data.history || [];
@@ -284,8 +302,14 @@
       h('span', {}, (stackActive() ? 'Mi Stack: ' : '') + OVERALL_LABEL[st]),
     );
     const up = $('updated');
-    up.textContent = `Datos: ${rel(data.generated_at)}`;
-    up.title = `Generado el ${abs(data.generated_at)} (hora peninsular)`;
+    if (lastRun) {
+      up.textContent = `Comprobado: ${rel(lastRun.time)}`;
+      up.title = `Última comprobación: ${abs(lastRun.time)} (${lastRun.ok ? 'correcta' : 'con errores'}). `
+        + `Último cambio en los datos: ${abs(data.generated_at)}. Hora peninsular.`;
+    } else {
+      up.textContent = `Datos: ${rel(data.generated_at)}`;
+      up.title = `Último cambio en los datos: ${abs(data.generated_at)} (hora peninsular). Solo se reescriben cuando cambia algo.`;
+    }
 
     const btn = $('btn-stack');
     const on = stackActive();
@@ -335,7 +359,15 @@
     if (data?.is_sample) {
       out.push(banner('info', 'Datos de ejemplo.', 'Este contenido es ficticio y sirve para ver el diseño. Se sustituirá por datos reales en la primera ejecución del workflow de GitHub Actions.'));
     }
-    if (data && !data.is_sample) {
+    if (data && !data.is_sample && lastRun) {
+      if (!lastRun.ok) {
+        out.push(banner('warn', 'La última comprobación ha fallado.',
+          `Fue ${rel(lastRun.time)}. Se muestran los últimos datos correctos (${rel(data.generated_at)}).`));
+      } else if (ageHours(lastRun.time) > CHECK_STALE_HOURS) {
+        out.push(banner('warn', 'Comprobaciones con retraso.',
+          `La última comprobación fue ${rel(lastRun.time)}, y se esperaba una cada 30 minutos. Los estados pueden no estar al día.`));
+      }
+    } else if (data && !data.is_sample) {
       const limit = (data.heartbeat_hours || 6) + 1;
       if (ageHours(data.generated_at) > limit) {
         out.push(banner('warn', 'Datos posiblemente obsoletos.',
