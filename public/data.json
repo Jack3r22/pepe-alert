@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-28T10:38:26Z",
+ "generated_at": "2026-11-28T10:39:25Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 11,
   "kev_7d": 18,
   "services_down": 0,
-  "services_degraded": 4,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1843,53 +1843,6 @@
    ]
   },
   {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": "https://www.arsys-status.es",
-   "status": "maintenance",
-   "description": "All Systems Operational",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Actualización de seguridad de WordPress 7.1.5: tus sitios web están protegidos",
-     "status": "resolved",
-     "impact": "degraded",
-     "url": "https://stspg.io/cvsdwnt4w8mp"
-    },
-    {
-     "title": "Mantenimiento de seguridad de plataformas con PHP",
-     "status": "resolved",
-     "impact": "degraded",
-     "url": "https://stspg.io/4qnwrv6sfp1n"
-    },
-    {
-     "title": "Manteniemiento programado: Webmaker",
-     "status": "completed",
-     "impact": "maintenance",
-     "url": "https://stspg.io/jxvqjs34mbxq"
-    },
-    {
-     "title": "Envío de correo hacia Google y Microsoft",
-     "status": "resolved",
-     "impact": "degraded",
-     "url": "https://stspg.io/jk56qcxxnd8k"
-    },
-    {
-     "title": "Actualización de WordPress 7.1.4: tus sitios web están protegidos",
-     "status": "resolved",
-     "impact": "degraded",
-     "url": "https://stspg.io/0f512qt8xjtm"
-    },
-    {
-     "title": "Tiempo de espera al chat y al teléfono superior al habitual",
-     "status": "resolved",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/cshsy58znd29"
-    }
-   ]
-  },
-  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -1918,6 +1871,16 @@
      "detail": "1 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.arsys-status.es",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
    "incidents": []
   },
   {
@@ -1983,11 +1946,6 @@
      "name": "Servidores DNS",
      "status": "operational",
      "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Servidores de copias de seguridad",
-     "status": "unknown",
-     "detail": "Ningún componente coincide (¿ha cambiado el nombre en la página del proveedor?)"
     }
    ],
    "incidents": []
@@ -2650,7 +2608,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 439,
+   "latency_ms": 546,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2661,7 +2619,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 664,
+   "latency_ms": 785,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2672,7 +2630,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 204,
+   "latency_ms": 479,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2683,7 +2641,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 831,
+   "latency_ms": 975,
    "since": "2026-11-27T00:28:06Z",
    "detail": ""
   },
@@ -2694,7 +2652,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 59,
+   "latency_ms": 271,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2705,7 +2663,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 314,
+   "latency_ms": 615,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2716,7 +2674,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 246,
+   "latency_ms": 287,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2727,7 +2685,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 406,
+   "latency_ms": 465,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2738,7 +2696,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 881,
+   "latency_ms": 1226,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2749,7 +2707,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 527,
+   "latency_ms": 695,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2760,7 +2718,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 708,
+   "latency_ms": 910,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2771,7 +2729,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 195,
+   "latency_ms": 354,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2782,7 +2740,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 117,
+   "latency_ms": 203,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2793,7 +2751,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 116,
+   "latency_ms": 80,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2804,7 +2762,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 60,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2815,7 +2773,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 39,
+   "latency_ms": 56,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2826,7 +2784,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 100,
+   "latency_ms": 145,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2837,7 +2795,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 510,
+   "latency_ms": 565,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2848,7 +2806,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 655,
+   "latency_ms": 767,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2859,7 +2817,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 179,
+   "latency_ms": 491,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2870,7 +2828,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 507,
+   "latency_ms": 616,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2881,7 +2839,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1027,
+   "latency_ms": 1244,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   }
@@ -3311,7 +3269,7 @@
    "group": "VPS, hosting y servidores",
    "status": "maintenance",
    "start": "2026-11-28T10:38:26Z",
-   "end": null,
+   "end": "2026-11-28T10:39:25Z",
    "detail": "Actualización de seguridad de WordPress 7.1.5: tus sitios web están protegidos",
    "components": []
   },
@@ -3356,5 +3314,5 @@
    "components": []
   }
  ],
- "fingerprint": "62a3982a16c8ff50eb7d35b9d86d71cc38e50315425e1bf12a14273cffd5ca43"
+ "fingerprint": "e0caec82b75204f9d08d99fe4616491f6edb07996eefb939938e390f51b23444"
 }
