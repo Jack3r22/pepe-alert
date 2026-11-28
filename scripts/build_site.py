@@ -268,6 +268,22 @@ def summary_block(data: dict, services: list[dict]) -> str:
       <div class="mt-2 grid gap-4 text-sm sm:grid-cols-2 lg:grid-cols-4">{directory}</div>"""
 
 
+# Rastreadores que recogen contenido para ENTRENAR modelos de IA: no aportan
+# visitas. Los buscadores y los rastreadores de búsqueda con IA (OAI-SearchBot,
+# ChatGPT-User, PerplexityBot…) sí pueden enlazar a la web, así que se permiten.
+AI_TRAINING_BOTS = ["GPTBot", "Google-Extended", "CCBot", "ClaudeBot", "Applebot-Extended",
+                    "Bytespider", "meta-externalagent"]
+
+
+def robots_txt(site: str) -> str:
+    blocks = ["# Buscadores y búsqueda con IA: permitidos\nUser-agent: *\nAllow: /\n",
+              "# Entrenamiento de modelos de IA: no permitido"]
+    blocks += [f"User-agent: {bot}\nDisallow: /\n" for bot in AI_TRAINING_BOTS]
+    if site:
+        blocks.append(f"Sitemap: {site}sitemap.xml\n")
+    return "\n".join(blocks)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Genera la web publicable de Pulso IT")
     parser.add_argument("--out", type=Path, default=ROOT / "dist")
@@ -326,7 +342,7 @@ def main() -> int:
         sitemap = "\n".join(f"  <url><loc>{esc(u)}</loc><lastmod>{lastmod}</lastmod><changefreq>hourly</changefreq><priority>{pr}</priority></url>"
                             for u, pr in urls)
         (out / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap}\n</urlset>\n', encoding="utf-8")
-    (out / "robots.txt").write_text("User-agent: *\nAllow: /\n" + (f"Sitemap: {site}sitemap.xml\n" if site else ""), encoding="utf-8")
+    (out / "robots.txt").write_text(robots_txt(site), encoding="utf-8")
 
     print(f"Web generada en {out}: {len(paths)} páginas de servicio · CSS compilado: {'sí' if css_ok else 'no (CDN)'} · URL: {site or '(relativa)'}")
     return 0
