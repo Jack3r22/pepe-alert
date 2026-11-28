@@ -1,4 +1,4 @@
-/* Panel SysAdmin — frontend sin dependencias.
+/* Pulso IT — frontend sin dependencias.
  * Lee data.json (generado por scripts/update_data.py) y pinta el panel.
  * Todo el texto externo se inserta con textContent: nada de innerHTML con
  * datos de feeds (evita XSS si una fuente publicase HTML malicioso).
@@ -19,6 +19,8 @@
     filters: 'filters.v1', theme: 'theme', stack: 'stack.v1', notify: 'notify.v1',
     lastStatus: 'lastStatus.v1', notifiedCves: 'notifiedCves.v1',
   };
+  const BASE_TITLE = document.title;
+  const IS_BOT = /bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent);
   const URL_SERVICES = 'servicios';
   const URL_TAGS = 'cve';
 
@@ -297,7 +299,9 @@
 
     const down = services.filter((x) => DOWN.has(x.status)).length;
     const crit = stackAlerts().filter((a) => a.severity === 'critical' && isFresh(a)).length;
-    document.title = (down + crit ? `(${down + crit}) ` : '') + 'Panel SysAdmin';
+    // El contador de incidencias va delante del título solo para personas: los
+    // buscadores ejecutan el JS y no deben indexar "(3) Pulso IT".
+    document.title = (down + crit && !IS_BOT ? `(${down + crit}) ` : '') + BASE_TITLE;
     const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='${s.fav}'/></svg>`;
     $('favicon').href = 'data:image/svg+xml,' + encodeURIComponent(svg);
   }
@@ -434,7 +438,7 @@
     ];
     if (e.components?.length) lines.push(`Afectado: ${e.components.join(', ')}`);
     if (e.detail) lines.push(`Detalle: ${e.detail}`);
-    lines.push('Registro del Panel SysAdmin (comprobación cada 30 min, las horas son aproximadas).');
+    lines.push('Registro de Pulso IT (comprobación cada 30 min, las horas son aproximadas).');
     return lines.join('\n');
   }
 
@@ -989,7 +993,7 @@
     // Avisos de escritorio
     $('btn-notify').addEventListener('click', () => { renderNotifyDialog(); $('notify-dialog').showModal(); });
     $('notify-toggle').addEventListener('click', toggleNotifications);
-    $('notify-test').addEventListener('click', () => notify('Prueba del Panel SysAdmin', 'Así se verán los avisos de caídas y CVE críticos.', null, 'test'));
+    $('notify-test').addEventListener('click', () => notify('Prueba de Pulso IT', 'Así se verán los avisos de caídas y CVE críticos.', null, 'test'));
     for (const k of ['down', 'degraded', 'recovered', 'cve']) {
       $(`n-${k}`).addEventListener('change', () => { notifyCfg[k] = $(`n-${k}`).checked; writeLS(LS.notify, notifyCfg); });
     }

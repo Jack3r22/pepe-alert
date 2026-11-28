@@ -76,13 +76,21 @@ jobs:
       # Solo se activa si defines la variable CF_PAGES_PROJECT y los secrets
       # CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID (ver README, opción A).
       # Si conectas Cloudflare Pages a Git (opción B), deja CF_PAGES_PROJECT vacía.
+      - name: Generar la web (SEO, CSS compilado, páginas por servicio)
+        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+          CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+        run: python scripts/build_site.py --out dist
+
       - name: Desplegar en Cloudflare Pages
         if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name=${{ vars.CF_PAGES_PROJECT }} --branch=main --commit-dirty=true
+          command: pages deploy dist --project-name=${{ vars.CF_PAGES_PROJECT }} --branch=main --commit-dirty=true
 
   # ── Despliegue en GitHub Pages ───────────────────────────────────────────
   # Requiere activar Pages una vez: Settings → Pages → Source: "GitHub Actions".
@@ -105,10 +113,18 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-      - name: Empaquetar public/
+      - name: Generar la web (SEO, CSS compilado, páginas por servicio)
+        env:
+          # URL pública. Si está vacía se usa https://<usuario>.github.io/<repo>/
+          SITE_URL: ${{ vars.SITE_URL }}
+          # Opcionales (Settings → Secrets and variables → Actions → Variables)
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+          CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+        run: python3 scripts/build_site.py --out dist
+      - name: Empaquetar la web
         uses: actions/upload-pages-artifact@v3
         with:
-          path: public
+          path: dist
       - name: Publicar
         id: deploy
         uses: actions/deploy-pages@v4

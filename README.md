@@ -1,6 +1,6 @@
-# Panel SysAdmin · Alertas y estado de servicios
+# Pulso IT · Estado de servicios y alertas de seguridad
 
-Panel estático para técnicos de sistemas de pymes en España: **alertas de seguridad críticas** (INCIBE, CISA KEV) y **estado de servicios** (proveedores cloud, sedes de la Administración y accesos de uso diario) en una sola pantalla, en modo oscuro y pensada para leerse de un vistazo.
+**Pulso IT** es un panel estático para técnicos de sistemas de pymes en España: **alertas de seguridad críticas** (INCIBE, CISA KEV) y **estado de servicios** (proveedores cloud, sedes de la Administración y accesos de uso diario) en una sola pantalla, en modo oscuro y pensada para leerse de un vistazo.
 
 - **Coste 0 €**: GitHub Actions + Cloudflare Pages (o GitHub Pages), ambos en su plan gratuito.
 - **Sin base de datos ni servidor**: un script de Python genera `public/data.json` y la web lo lee.
@@ -150,11 +150,11 @@ El cron viene configurado **cada 30 minutos** (unas 1.440 ejecuciones al mes). C
 
 ### Paso 1 · Subir el proyecto a GitHub
 
-1. Crea un repositorio vacío en GitHub (p. ej. `panel-sysadmin`), **público**.
+1. Crea un repositorio vacío en GitHub (p. ej. `pulso-it`), **público**.
 2. Sube el código:
 
    ```bash
-   git remote add origin https://github.com/TU_USUARIO/panel-sysadmin.git
+   git remote add origin https://github.com/TU_USUARIO/pulso-it.git
    ```
 
    ```bash
@@ -172,26 +172,27 @@ El propio workflow sube `public/` a Cloudflare **solo cuando `data.json` cambia*
 
 Por qué la recomiendo: Cloudflare Pages conectado a Git hace un *build* en cada push, y el plan gratuito tiene **500 builds al mes**. Con alertas nuevas y cambios de estado puedes pasar de 15–25 commits al día, y llegarías al límite. Los despliegues por Direct Upload no pasan por el sistema de builds de Cloudflare. Aun así, revisa la [página de límites de Pages](https://developers.cloudflare.com/pages/platform/limits/) por si cambian las condiciones.
 
-1. En Cloudflare: **Workers & Pages → Create → Pages → Upload assets**, ponle un nombre (p. ej. `panel-sysadmin`) y sube la carpeta `public/` una vez para crear el proyecto. También puedes hacerlo por consola:
+1. En Cloudflare: **Workers & Pages → Create → Pages → Upload assets**, ponle un nombre (p. ej. `pulso-it`) y sube la carpeta `public/` una vez para crear el proyecto. También puedes hacerlo por consola:
 
    ```bash
-   npx wrangler pages project create panel-sysadmin --production-branch=main
+   npx wrangler pages project create pulso-it --production-branch=main
    ```
 
 2. Crea un API token: **My Profile → API Tokens → Create Token → Custom token** con el permiso **Account · Cloudflare Pages · Edit**.
 3. Copia tu **Account ID** (aparece en la portada del dashboard, columna derecha).
 4. En GitHub, **Settings → Secrets and variables → Actions**:
    - *Secrets*: `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`.
-   - *Variables*: `CF_PAGES_PROJECT` = `panel-sysadmin`.
-5. Ejecuta el workflow a mano. La web quedará en `https://panel-sysadmin.pages.dev`.
+   - *Variables*: `CF_PAGES_PROJECT` = `pulso-it`.
+5. Ejecuta el workflow a mano. La web quedará en `https://pulso-it.pages.dev`.
 
 #### Opción B · Cloudflare Pages conectado a Git (la más sencilla)
 
 1. **Workers & Pages → Create → Pages → Connect to Git** y elige el repositorio.
 2. Configuración del build:
    - Framework preset: `None`
-   - Build command: *(vacío)*
-   - Build output directory: `public`
+   - Build command: `python3 scripts/build_site.py --out dist`
+   - Build output directory: `dist`
+   - Variable de entorno `SITE_URL` con la URL del proyecto (p. ej. `https://pulso-it.pages.dev/`)
 3. **Save and Deploy**. No definas la variable `CF_PAGES_PROJECT` en GitHub.
 
 Vigila el contador de builds en **Pages → tu proyecto → Deployments**. Si te acercas a 500 al mes, pasa a la opción A o C.
@@ -211,6 +212,49 @@ Requiere repositorio **público** en el plan gratuito de GitHub. GitHub Pages ig
 En Cloudflare Pages: **Custom domains → Set up a domain** (p. ej. `estado.tuempresa.es`). Si quieres que solo lo vea tu equipo, ponle delante **Cloudflare Access** (Zero Trust), que es gratuito hasta 50 usuarios.
 
 ---
+
+## SEO, analítica y Search Console
+
+### Qué hace el despliegue
+
+El job de despliegue no publica `public/` tal cual, sino lo que genera `scripts/build_site.py` en `dist/`. No crea commits ni toca el repositorio:
+
+- **Metadatos:** título y descripción pensados para búsqueda, `canonical`, Open Graph y Twitter Card (con `og-image.png` para las vistas previas en WhatsApp, Teams o LinkedIn) y datos estructurados JSON-LD (`WebSite`, `WebApplication` y `FAQPage`).
+- **Una página por servicio** en `estado/<id>/`, tipo "¿Está caído IONOS?". Cada una lleva la respuesta, los componentes, las incidencias abiertas, el historial de 7 días y enlaces a servicios relacionados. Son las que pueden posicionar en búsquedas como "está caído Outlook" o "AEAT caída hoy".
+- **En la portada,** un resumen estático de la última comprobación y el directorio de servicios, para que los buscadores lo lean sin ejecutar JavaScript.
+- **CSS compilado:** Tailwind se compila a `styles.css` (~25 KB) en lugar de cargar el script del CDN (~300 KB). Mejora la carga y las Core Web Vitals.
+- **`sitemap.xml`, `robots.txt` y `404.html`.**
+
+La URL pública se toma de la variable `SITE_URL`. Si no existe, se usa `https://<usuario>.github.io/<repo>/`. Cuando tengas dominio propio, define `SITE_URL` con él.
+
+Para probarlo en local:
+
+```bash
+python3 scripts/build_site.py --out dist --site-url http://localhost:8000/
+```
+
+```bash
+python3 -m http.server 8000 -d dist
+```
+
+### Ver el tráfico
+
+**Insights → Traffic** de GitHub solo muestra las visitas a la página del repositorio en github.com, no las de la web publicada. Para medir la web:
+
+1. En Cloudflare: **Analytics & Logs → Web Analytics → Add a site**, con el dominio de la web (sirve aunque la web no esté alojada en Cloudflare). Copia el **token** del fragmento que te da.
+2. En GitHub: **Settings → Secrets and variables → Actions → Variables → New variable**, con nombre `CF_ANALYTICS_TOKEN` y el token como valor.
+3. Relanza el workflow. Cloudflare Web Analytics no usa cookies ni rastrea a los usuarios, así que no necesitas banner de consentimiento.
+
+### Google Search Console
+
+1. En [Search Console](https://search.google.com/search-console), añade la propiedad de tipo **Prefijo de URL** con la URL de la web y elige el método **Etiqueta HTML**.
+2. Copia solo el valor de `content="…"` en una variable del repositorio llamada `GOOGLE_SITE_VERIFICATION` y relanza el workflow.
+3. Pulsa **Verificar** y, en **Sitemaps**, envía `sitemap.xml`.
+
+### Recomendaciones
+
+- **Nombre del repositorio:** `pepe-alert` aparece en la URL de GitHub Pages. Si lo renombras a `pulso-it` (**Settings → General → Repository name**), la URL pasará a `https://<usuario>.github.io/pulso-it/`, que es más fácil de recordar y aporta la marca. GitHub redirige el repositorio antiguo, pero la URL de Pages cambia, así que conviene hacerlo antes de darla de alta en Search Console.
+- **Dominio propio:** un dominio como `pulsoit.es` (o el que esté libre) es lo que más ayuda a la marca y al posicionamiento a medio plazo. Se configura en **Settings → Pages → Custom domain** (o en tu VPS) y después se pone en `SITE_URL`.
 
 ## Personalización
 
