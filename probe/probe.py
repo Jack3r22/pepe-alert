@@ -1,19 +1,22 @@
-"""Sondeo: la API de avisos por correo responde (sin crear suscripciones)."""
-import json, requests
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
+"""Sondeo: carga de la web y de cada recurso desde fuera de la red de casa."""
+import json, re, requests
+UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36"}
 out = {}
-for base in ["https://pulso-it-cron.albaweb.workers.dev", "https://pulsoit.galgo-node.win"]:
-    r = {}
-    try:
-        x = requests.post(f"{base}/api/subscribe", json={"email": "no-es-un-correo", "consent": True}, headers=UA, timeout=20)
-        r["subscribe_invalido"] = (x.status_code, x.text[:120])
-        x = requests.get(f"{base}/api/internal/subscribers", headers=UA, timeout=20)
-        r["interno_sin_token"] = (x.status_code, x.text[:80])
-        x = requests.post(f"{base}/api/confirm", json={"t": "inventado"}, headers=UA, timeout=20)
-        r["confirm_falso"] = (x.status_code, x.text[:100])
-        x = requests.get(f"{base}/privacidad/", headers=UA, timeout=20) if "galgo" in base else None
-        if x is not None: r["privacidad"] = x.status_code
-    except Exception as e:
-        r["error"] = f"{type(e).__name__}: {e}"
-    out[base] = r
-json.dump(out, open("probe/results-mailapi.json", "w"), ensure_ascii=False, indent=1)
+base = "https://pulsoit.galgo-node.win/"
+r = requests.get(base, headers=UA, timeout=20)
+out["index"] = {"code": r.status_code, "len": len(r.text), "title": (re.search(r"<title>(.*?)</title>", r.text) or [None, ""])[1],
+                "challenge": "Just a moment" in r.text, "cf-mitigated": r.headers.get("cf-mitigated"), "server": r.headers.get("server")}
+assets = re.findall(r'(?:src|href)="((?:app\.js|styles\.css|icon\.svg|manifest\.webmanifest)[^"]*)"', r.text)
+out["assets"] = {}
+for a in assets + ["data.json"]:
+    x = requests.get(base + a, headers=UA, timeout=20)
+    out["assets"][a] = {"code": x.status_code, "ct": x.headers.get("content-type"), "len": len(x.content),
+                        "cache": x.headers.get("cache-control"), "challenge": b"Just a moment" in x.content[:3000]}
+x = requests.get("http://pulsoit.galgo-node.win/", headers=UA, timeout=20, allow_redirects=False)
+out["http"] = {"code": x.status_code, "location": x.headers.get("location"), "len": len(x.text)}
+try:
+    j = requests.get(base + "data.json", headers=UA, timeout=20).json()
+    out["data"] = {"generated_at": j.get("generated_at"), "cloud": len(j.get("cloud", [])), "alerts": len(j.get("alerts", []))}
+except Exception as e:
+    out["data"] = f"error: {e}"
+json.dump(out, open("probe/results-outside.json", "w"), ensure_ascii=False, indent=1)
