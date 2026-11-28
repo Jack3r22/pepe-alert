@@ -1012,6 +1012,8 @@
   // El formulario solo existe si el despliegue tiene configurados el responsable del
   // tratamiento y el contacto (build_site.py añade <meta name="pulso:email" content="on">).
   const EMAIL_ON = document.querySelector('meta[name="pulso:email"]')?.content === 'on';
+  // URL de la API (Worker). Por defecto workers.dev: funciona aunque el subdominio no pase por la zona.
+  const API_BASE = (document.querySelector('meta[name="pulso:api"]')?.content || '').replace(/\/+$/, '');
 
   function renderEmailForm() {
     if (!EMAIL_ON) return;
@@ -1040,7 +1042,7 @@
     const btn = $('email-submit');
     btn.disabled = true;
     try {
-      const res = await fetch('api/subscribe', {
+      const res = await fetch(API_BASE ? `${API_BASE}/api/subscribe` : 'api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

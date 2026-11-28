@@ -33,8 +33,39 @@ export default {
   },
 
   async fetch(request, env) {
+    const res = await route(request, env);
+    return withCors(request, env, res);
+  },
+};
+
+// La web llama a la API desde otro origen (workers.dev) cuando el subdominio va en
+// "solo DNS" hacia Cloudflare Pages: se permite solo desde los orígenes de Pulso IT.
+function allowedOrigin(request, env) {
+  const origin = request.headers.get('Origin') || '';
+  const site = (env.SITE_URL || '').replace(/\/+$/, '');
+  return origin && (origin === site || /^https:\/\/([a-z0-9-]+\.)?pulso-it\.pages\.dev$/.test(origin)) ? origin : '';
+}
+
+function withCors(request, env, res) {
+  const origin = allowedOrigin(request, env);
+  if (!origin) return res;
+  const h = new Headers(res.headers);
+  h.set('Access-Control-Allow-Origin', origin);
+  h.set('Vary', 'Origin');
+  return new Response(res.body, { status: res.status, headers: h });
+}
+
+async function route(request, env) {
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/+$/, '');
+    if (request.method === 'OPTIONS') {
+      if (!allowedOrigin(request, env) || path.startsWith('/api/internal/')) return new Response(null, { status: 403 });
+      return new Response(null, { status: 204, headers: {
+        'Access-Control-Allow-Methods': 'POST, OPTIONS',
+        'Access-Control-Allow-Headers': 'Content-Type',
+        'Access-Control-Max-Age': '86400',
+      } });
+    }
     try {
       if (path === '/api/subscribe' && request.method === 'POST') return await subscribe(request, env);
       if (path === '/api/confirm' && request.method === 'POST') return await confirm(request, env);
@@ -45,8 +76,7 @@ export default {
       console.error('Error en', path, err?.stack || err);
       return json({ ok: false, error: 'Error interno. Inténtalo de nuevo más tarde.' }, 500);
     }
-  },
-};
+}
 
 // ── Utilidades ───────────────────────────────────────────────────────────────
 function json(body, status = 200) {

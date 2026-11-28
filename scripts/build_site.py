@@ -105,6 +105,8 @@ TAILWIND_CDN = """<script src="https://cdn.tailwindcss.com"></script>
 
 
 CSS_VERSION = "0"  # se fija en main() tras compilar styles.css
+# API del Worker. workers.dev no depende del proxy de la zona (el subdominio puede ir en "solo DNS").
+API_URL = (os.environ.get("PULSO_API_URL") or "https://pulso-it-cron.albaweb.workers.dev").rstrip("/")
 
 
 def asset_version(path: Path) -> str:
@@ -169,12 +171,13 @@ def subscription_page(site: str, css_ok: bool, extras: str) -> str:
     </section>
     <script>
     (() => {
+      const API = (document.querySelector('meta[name="pulso:api"]') || {}).content || '..';
       const q = new URLSearchParams(location.search);
       const action = q.get('accion'), token = q.get('t');
       const $ = (id) => document.getElementById(id);
       const conf = {
-        confirmar: { title: 'Confirmar suscripción', text: 'Pulsa el botón para empezar a recibir los avisos de tu stack por correo.', btn: 'Confirmar suscripción', api: '../api/confirm' },
-        baja: { title: 'Darte de baja', text: 'Pulsa el botón para dejar de recibir avisos. Se borrarán tu correo y tus preferencias.', btn: 'Darme de baja', api: '../api/unsubscribe' },
+        confirmar: { title: 'Confirmar suscripción', text: 'Pulsa el botón para empezar a recibir los avisos de tu stack por correo.', btn: 'Confirmar suscripción', api: API + '/api/confirm' },
+        baja: { title: 'Darte de baja', text: 'Pulsa el botón para dejar de recibir avisos. Se borrarán tu correo y tus preferencias.', btn: 'Darme de baja', api: API + '/api/unsubscribe' },
       }[action];
       if (!conf || !token) { $('sub-text').textContent = 'Este enlace no es válido. Si querías suscribirte, hazlo desde el icono de la campana del panel.'; return; }
       $('sub-title').textContent = conf.title;
@@ -211,6 +214,7 @@ def head_extras() -> str:
     # para la política de privacidad.
     if privacy_ready():
         parts.append('<meta name="pulso:email" content="on">')
+    parts.append(f'<meta name="pulso:api" content="{esc(API_URL)}">')
     # Repositorio del workflow: la web consulta su última ejecución ("Comprobado hace X").
     if repo := os.environ.get("GITHUB_REPOSITORY", "").strip():
         parts.append(f'<meta name="pulso:repo" content="{esc(repo)}">')
