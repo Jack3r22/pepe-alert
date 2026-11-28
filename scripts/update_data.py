@@ -48,7 +48,10 @@ DEFAULT_OUTPUT = ROOT / "public" / "data.json"
 
 SCHEMA_VERSION = 2
 HTTP_TIMEOUT = 15            # segundos por petición
-FEED_TIMEOUT = 60            # los RSS de INCIBE pueden tardar bastante en generarse
+# Los RSS de INCIBE a veces tardan mucho. No se alarga más: en un repo privado
+# GitHub cobra cada ejecución redondeando al minuto, y si INCIBE no responde a
+# tiempo se conservan sus alertas anteriores (ver SOURCE_GRACE_RUNS).
+FEED_TIMEOUT = 35
 SOURCE_GRACE_RUNS = 3        # fallos seguidos antes de marcar una fuente en rojo
 SLOW_MS = 3000               # por encima -> "degradado"
 HEARTBEAT_HOURS = 6          # reescribir aunque no haya cambios cada N horas
@@ -612,8 +615,10 @@ def collect_feed(source: dict[str, Any]) -> list[dict[str, Any]]:
     headers = {"Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"}
     try:
         resp = http_get(source["url"], headers=headers, timeout=FEED_TIMEOUT)
-    except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
-        time.sleep(10)
+    except requests.exceptions.ConnectionError as exc:
+        if isinstance(exc, requests.exceptions.Timeout):
+            raise  # timeout: no se reintenta (ya se ha esperado FEED_TIMEOUT)
+        time.sleep(3)  # error de conexión rápido: un reintento
         resp = http_get(source["url"], headers=headers, timeout=FEED_TIMEOUT)
     alerts = []
     for it in parse_feed(resp.content):
