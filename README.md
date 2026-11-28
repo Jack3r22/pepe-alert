@@ -149,35 +149,15 @@ Por qué la recomiendo: Cloudflare Pages conectado a Git hace un *build* en cada
 
 Vigila el contador de builds en **Pages → tu proyecto → Deployments**. Si te acercas a 500 al mes, pasa a la opción A o C.
 
-#### Opción C · GitHub Pages
+#### Opción C · GitHub Pages (incluida en el workflow)
 
-1. **Settings → Pages → Source: GitHub Actions**.
-2. Añade este job al final de `.github/workflows/update.yml` (al mismo nivel que `update:`):
+El workflow ya trae el job `deploy-pages`, que publica `public/` cada vez que cambian los datos o el código. Solo hay que activarlo una vez:
 
-   ```yaml
-     deploy-pages:
-       needs: update
-       if: needs.update.outputs.changed == 'true' || github.event_name != 'schedule'
-       runs-on: ubuntu-latest
-       permissions:
-         pages: write
-         id-token: write
-         contents: read
-       environment:
-         name: github-pages
-         url: ${{ steps.deploy.outputs.page_url }}
-       steps:
-         - uses: actions/checkout@v4
-           with:
-             ref: main
-         - uses: actions/upload-pages-artifact@v3
-           with:
-             path: public
-         - id: deploy
-           uses: actions/deploy-pages@v4
-   ```
+1. **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+2. **Actions → "Actualizar datos del panel" → Run workflow** para el primer despliegue.
+3. La web queda en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPO/`.
 
-GitHub Pages ignora `public/_headers`. La web añade `?t=…` a cada petición de `data.json`, así que la caché no es un problema.
+Requiere repositorio **público** en el plan gratuito de GitHub. GitHub Pages ignora `public/_headers`; la web añade `?t=…` a cada petición de `data.json`, así que la caché no es un problema. Si usas Cloudflare (opciones A o B), el job de Pages no molesta, aunque puedes borrarlo.
 
 ### Paso 3 · Dominio propio (opcional)
 

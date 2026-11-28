@@ -83,3 +83,32 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy public --project-name=${{ vars.CF_PAGES_PROJECT }} --branch=main --commit-dirty=true
+
+  # ── Despliegue en GitHub Pages ───────────────────────────────────────────
+  # Requiere activar Pages una vez: Settings → Pages → Source: "GitHub Actions".
+  # Solo despliega cuando cambian los datos o el código (no en cada cron).
+  # Los commits del bot no lanzan workflows, por eso el despliegue va aquí.
+  deploy-pages:
+    needs: update
+    if: needs.update.outputs.changed == 'true' || github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Checkout (incluye el data.json recién subido)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Empaquetar public/
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - name: Publicar
+        id: deploy
+        uses: actions/deploy-pages@v4
