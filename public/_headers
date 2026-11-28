@@ -10,6 +10,19 @@
 /data.json
   Cache-Control: no-cache, must-revalidate
 
+# Las páginas HTML tampoco se cachean: si el navegador guardase una portada antigua,
+# pediría JS/CSS de otra versión (app.js y styles.css ya van versionados con ?v=).
+/
+  Cache-Control: no-cache, must-revalidate
+/index.html
+  Cache-Control: no-cache, must-revalidate
+/estado/*
+  Cache-Control: no-cache, must-revalidate
+/privacidad/*
+  Cache-Control: no-cache, must-revalidate
+/suscripcion/*
+  Cache-Control: no-cache, must-revalidate
+
 # La copia en *.pages.dev no debe indexarse: la URL buena es el dominio propio
 # (SITE_URL). Evita contenido duplicado en Google.
 https://:project.pages.dev/*

@@ -74,7 +74,9 @@
   function writeLS(key, value) {
     try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* modo privado, etc. */ }
   }
-  const $ = (id) => document.getElementById(id);
+  // Si falta un elemento (p. ej. HTML de otra versión en la caché del navegador),
+  // se devuelve un nodo inerte en lugar de null para que el panel no se caiga entero.
+  const $ = (id) => document.getElementById(id) || (console.warn(`Falta #${id}`), document.createElement('div'));
 
   /** Crea un elemento de forma segura. children: string | Node | array. */
   function h(tag, attrs = {}, children = []) {
