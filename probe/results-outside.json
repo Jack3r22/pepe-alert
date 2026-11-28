@@ -1,0 +1,57 @@
+{
+ "index": {
+  "code": 200,
+  "len": 37799,
+  "title": "Pulso IT · Estado de servicios cloud y alertas CVE en España",
+  "challenge": false,
+  "cf-mitigated": null,
+  "server": "cloudflare"
+ },
+ "assets": {
+  "icon.svg": {
+   "code": 200,
+   "ct": "image/svg+xml",
+   "len": 252,
+   "cache": "public, max-age=14400, must-revalidate",
+   "challenge": false
+  },
+  "manifest.webmanifest": {
+   "code": 200,
+   "ct": "application/manifest+json",
+   "len": 638,
+   "cache": "public, max-age=0, must-revalidate",
+   "challenge": false
+  },
+  "styles.css?v=456f4e6fd4": {
+   "code": 200,
+   "ct": "text/css; charset=utf-8",
+   "len": 25749,
+   "cache": "public, max-age=14400, must-revalidate",
+   "challenge": false
+  },
+  "app.js?v=f181a86f50": {
+   "code": 200,
+   "ct": "application/javascript",
+   "len": 64232,
+   "cache": "public, max-age=14400, must-revalidate",
+   "challenge": false
+  },
+  "data.json": {
+   "code": 200,
+   "ct": "application/json",
+   "len": 114839,
+   "cache": "no-cache, must-revalidate",
+   "challenge": false
+  }
+ },
+ "http": {
+  "code": 301,
+  "location": "https://pulsoit.galgo-node.win/",
+  "len": 167
+ },
+ "data": {
+  "generated_at": "2026-11-28T19:03:12Z",
+  "cloud": 39,
+  "alerts": 83
+ }
+}
