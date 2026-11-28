@@ -1,0 +1,11 @@
+{
+ "/": "no-cache, must-revalidate",
+ "assets": [
+  "styles.css?v=456f4e6fd4",
+  "app.js?v=7c0715cccd"
+ ],
+ "estado/dgt/": "no-cache, must-revalidate",
+ "data.json": "no-cache, must-revalidate",
+ "styles.css?v=456f4e6fd4": "public, max-age=14400, must-revalidate",
+ "app.js?v=7c0715cccd": "public, max-age=14400, must-revalidate"
+}
