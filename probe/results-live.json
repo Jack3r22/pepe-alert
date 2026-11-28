@@ -1,0 +1,8 @@
+{
+ "index_code": 200,
+ "assets": [
+  "styles.css?v=8151d353c2",
+  "app.js?v=878e75585b"
+ ],
+ "browser": "node:internal/process/promises:394\n    triggerUncaughtException(err, true /* fromPromise */);\n    ^\n\npage.textContent: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#overall')\n\n    at /tmp/t.js:7:66 {\n  name: 'TimeoutError'\n}\n\nNode.js v24.22.3\n"
+}
