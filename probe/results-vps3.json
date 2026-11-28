@@ -1,0 +1,125 @@
+{
+ "clouding": {
+  "notes": [
+   "https://clouding.io/ -> 200 https://clouding.io/",
+   "https://help.clouding.io/ -> 403 https://help.clouding.io/hc/es"
+  ],
+  "links": {}
+ },
+ "stackscale": {
+  "notes": [
+   "https://www.stackscale.com/es/ -> 200 https://www.stackscale.com/es/"
+  ],
+  "links": {}
+ },
+ "gigas": {
+  "notes": [
+   "https://gigas.com/es/ -> 404 https://gigas.com/es/",
+   "https://gigas.com/ -> 200 https://gigas.com/"
+  ],
+  "links": {
+   "https://status.gigas.com/": "Estado del servicio"
+  }
+ },
+ "arsys": {
+  "notes": [
+   "https://www.arsys.es/ -> 200 https://www.arsys.es/",
+   "https://www.arsys.es/soporte -> 200 https://www.arsys.es/soporte"
+  ],
+  "links": {
+   "https://www.arsys-status.es/": ""
+  }
+ },
+ "dinahosting": {
+  "notes": [
+   "https://dinahosting.com/ -> 200 https://dinahosting.com/",
+   "https://dinahosting.com/ayuda -> 200 https://dinahosting.com/ayuda/"
+  ],
+  "links": {}
+ },
+ "cdmon": {
+  "notes": [
+   "https://www.cdmon.com/es/ -> 200 https://www.cdmon.com/es/"
+  ],
+  "links": {
+   "https://www.cdmon.com/es/status": "Estado del servicio"
+  }
+ },
+ "webempresa": {
+  "notes": [
+   "https://www.webempresa.com/ -> 200 https://www.webempresa.com/"
+  ],
+  "links": {
+   "https://www.webempresa.com/hosting/garantia-tiempo-de-actividad.html": "99,9% Garantía Uptime"
+  }
+ },
+ "hostinet": {
+  "notes": [
+   "https://www.hostinet.com/ -> 200 https://www.hostinet.com/"
+  ],
+  "links": {}
+ },
+ "dondominio": {
+  "notes": [
+   "https://www.dondominio.com/ -> 200 https://www.dondominio.com/es/"
+  ],
+  "links": {}
+ },
+ "loading": {
+  "notes": [
+   "https://www.loading.es/ -> 200 https://www.loading.es/"
+  ],
+  "links": {}
+ },
+ "hostalia": {
+  "notes": [
+   "https://www.hostalia.com/ -> 200 https://www.hostalia.com/"
+  ],
+  "links": {}
+ },
+ "nominalia": {
+  "notes": [
+   "https://www.nominalia.com/ -> 200 https://www.nominalia.com/"
+  ],
+  "links": {
+   "https://www.nominalia.com/asistencia/cat/incidencia-en-curso/": "Estado del Servicio"
+  }
+ },
+ "neodigit": {
+  "notes": [
+   "https://www.neodigit.net/ -> 200 https://neodigit.net/"
+  ],
+  "links": {}
+ },
+ "axarnet": {
+  "notes": [
+   "https://www.axarnet.es/ -> 200 https://axarnet.es/"
+  ],
+  "links": {}
+ },
+ "raiola": {
+  "notes": [
+   "https://raiolanetworks.com/ -> 200 https://raiolanetworks.com/"
+  ],
+  "links": {}
+ },
+ "contabo": {
+  "notes": [
+   "https://contabo-status.com/ -> 200 https://contabo-status.com/"
+  ],
+  "links": {
+   "https://contabo-status.com/rss": "",
+   "_scripts": [
+    "lib/jquery.js",
+    "lib/tabs.js"
+   ],
+   "_api": []
+  }
+ },
+ "acens": {
+  "notes": [
+   "https://www.acens.com/ -> 200 https://www.acens.com/"
+  ],
+  "links": {}
+ }
+}
