@@ -1,0 +1,33 @@
+{
+ "dig_pulsoit": [
+  "pulso-it.pages.dev.",
+  "172.66.47.82",
+  "172.66.44.174"
+ ],
+ "dig_pagesdev": [
+  "172.66.44.174",
+  "172.66.47.82"
+ ],
+ "cert": {
+  "san": [
+   [
+    "DNS",
+    "pulsoit.galgo-node.win"
+   ]
+  ],
+  "issuer": "Google Trust Services"
+ },
+ "index": {
+  "code": 200,
+  "title": "Pulso IT · Estado de servicios cloud y alertas CVE en España",
+  "challenge": false,
+  "api_meta": "https://pulso-it-cron.albaweb.workers.dev"
+ },
+ "app.js?v=051092cef2": 200,
+ "data.json": 200,
+ "api": {
+  "code": 400,
+  "cors": "https://pulsoit.galgo-node.win",
+  "body": "{\"ok\":false,\"error\":\"Escribe un correo válido.\"}"
+ }
+}
