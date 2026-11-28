@@ -1,0 +1,371 @@
+{
+ "m365": {
+  "scripts": [
+   "/dist/vendor_appInsights.13b07a6c660381cb4274.js",
+   "/dist/vendor.741d9b174738623b4b9a.js",
+   "/dist/app.040640ac14b52e81f96c.js"
+  ],
+  "workloads": [
+   "m365Card",
+   "OneDriveConsumer",
+   "CopilotConsumer",
+   "OfficeOnlineConsumer"
+  ],
+  "api_paths": [
+   "api/feed/mac",
+   "api/feed/ppac",
+   "api/posts/azure",
+   "api/posts/m365Consumer",
+   "api/posts/mac",
+   "api/posts/ppac"
+  ],
+  "posts/m365": [
+   400,
+   "m365 is not a valid service name."
+  ],
+  "posts/M365": [
+   400,
+   "M365 is not a valid service name."
+  ],
+  "posts/office365": [
+   400,
+   "office365 is not a valid service name."
+  ],
+  "posts/O365": [
+   400,
+   "O365 is not a valid service name."
+  ],
+  "posts/microsoft365": [
+   400,
+   "microsoft365 is not a valid service name."
+  ],
+  "posts/m365Enterprise": [
+   400,
+   "m365Enterprise is not a valid service name."
+  ],
+  "posts/Enterprise": [
+   400,
+   "Enterprise is not a valid service name."
+  ],
+  "posts/m365Business": [
+   400,
+   "m365Business is not a valid service name."
+  ],
+  "posts/admin": [
+   400,
+   "admin is not a valid service name."
+  ],
+  "consumer_services": [
+   [
+    "Microsoft 365 (Consumer)",
+    "M365Consumer",
+    "Operational"
+   ],
+   [
+    "Microsoft Copilot",
+    "CopilotConsumer",
+    "Operational"
+   ],
+   [
+    "Microsoft Lists",
+    "ConsumerList",
+    "Operational"
+   ],
+   [
+    "Microsoft Teams Free",
+    "TeamsforLife",
+    "Operational"
+   ],
+   [
+    "Microsoft To-Do",
+    "microsofttodo",
+    "Operational"
+   ],
+   [
+    "Microsoft Whiteboard",
+    "Whiteboard",
+    "Operational"
+   ],
+   [
+    "Office for the web (Consumer)",
+    "OfficeOnlineConsumer",
+    "Operational"
+   ],
+   [
+    "OneDrive",
+    "OneDriveConsumer",
+    "Operational"
+   ],
+   [
+    "Outlook.com",
+    "Outlook.com",
+    "Operational"
+   ],
+   [
+    "Phone Link",
+    "YourPhone",
+    "Operational"
+   ]
+  ]
+ },
+ "arsys-home": {
+  "code": 200,
+  "final": "https://www.arsys.es/"
+ },
+ "arsys-cp": {
+  "error": "HTTPSConnectionPool(host='cp.arsys.es', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='cp.arsys.es'"
+ },
+ "arsys-panel2": {
+  "error": "HTTPSConnectionPool(host='panel.arsys.es', port=443): Max retries exceeded with url: /login (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CER"
+ },
+ "arsys-areacliente": {
+  "code": 404,
+  "final": "https://www.arsys.es/area-cliente"
+ },
+ "acens-panel": {
+  "error": "HTTPSConnectionPool(host='panel.acens.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='panel.ac"
+ },
+ "acens-cliente": {
+  "error": "HTTPSConnectionPool(host='clientes.acens.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='clien"
+ },
+ "plesk-web": {
+  "code": 200,
+  "final": "https://www.plesk.com/"
+ },
+ "ionos-es-home": {
+  "code": 200,
+  "final": "https://www.ionos.es/"
+ },
+ "feeds": {
+  "fortinet": {
+   "code": 200,
+   "ctype": "text/xml",
+   "final": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
+   "n_items": 50,
+   "titles": [
+    "Java4Shell Vulnerability - CVE-2026-114938",
+    "NGINX vulnerabilities",
+    "Improper certificate validation in RADIUS protocol",
+    "Improper neutralization of special elements used in a template engine i",
+    "Improper neutralization of special elements used in an OS command"
+   ],
+   "dates": [
+    "Sat, 28 Nov 2026 09:00:12 -0700",
+    "Wed, 18 Nov 2026 00:00:00 -0700",
+    "Fri, 20 Nov 2026 00:00:00 -0700"
+   ],
+   "sample_desc": "<![CDATA[<p> <strong> CVSSv3 Score: </strong> 8.1 </p> <p> CVE-2026-114938Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle ",
+   "head": ""
+  },
+  "paloalto": {
+   "code": 200,
+   "ctype": "application/xml; charset=utf-8",
+   "final": "https://security.paloaltonetworks.com/rss.xml",
+   "n_items": 25,
+   "titles": [
+    "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networ",
+    "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+    "PAN-SA-2026-0005 Informational Bulletin: Precautionary Fixes for Non-Exploitable OSS CVEs in PAN-OS (Severity: INFORMATI",
+    "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severit",
+    "CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability (Severity: MEDIUM)"
+   ],
+   "dates": [
+    "2026-11-24T23:10:00.000Z",
+    "2026-11-24T23:10:00.000Z",
+    "2026-11-24T19:00:00.000Z"
+   ],
+   "sample_desc": "",
+   "head": ""
+  },
+  "cisco": {
+   "code": 200,
+   "ctype": "application/xml;charset=utf-8",
+   "final": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+   "n_items": 50,
+   "titles": [
+    "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+    "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+    "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
+    "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+    "Vulnerability in PHP Affecting Cisco Products: November 2026"
+   ],
+   "dates": [
+    "2026-11-27 20:04:26.0",
+    "2026-11-25 21:11:32.0",
+    "2026-11-25 18:29:45.0"
+   ],
+   "sample_desc": " &lt;p&gt;On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&lt;/p&gt; &lt;p&gt;These vulnerabilities were identified by the following CVEs:&lt;/p&gt; &lt;ul&gt; &lt;li&",
+   "head": ""
+  },
+  "sonicwall": {
+   "code": 200,
+   "ctype": "text/html",
+   "final": "https://psirt.global.sonicwall.com/rss",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><script async src=\"https://www.googletagmanager.com/gtag/js?id=G-2LB8BB4DWG\"></script><s"
+  },
+  "sonicwall2": {
+   "code": 200,
+   "ctype": "text/html",
+   "final": "https://psirt.global.sonicwall.com/vuln-list/rss",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><script async src=\"https://www.googletagmanager.com/gtag/js?id=G-2LB8BB4DWG\"></script><s"
+  },
+  "synology": {
+   "code": 200,
+   "ctype": "text/html; charset=utf-8",
+   "final": "https://www.synology.com/en-global/security/advisory",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" data-lang-code=\"en-global\" data-user-country=\"us\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n\t<meta name=\"viewport\""
+  },
+  "synology2": {
+   "code": 404,
+   "ctype": "text/html; charset=utf-8",
+   "final": "https://www.synology.com/en-global/security_advisory",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" data-lang-code=\"en-global\" data-user-country=\"us\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n\t<meta name=\"viewport\""
+  },
+  "qnap": {
+   "code": 404,
+   "ctype": "text/html",
+   "final": "https://www.qnap.com/en/security-advisories/rss",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<meta name=\"robots\" content=\"noindex, nofollow\">\n<title>Redirectin"
+  },
+  "qnap2": {
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "final": "https://www.qnap.com/en/security-advisory/rss",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": ""
+  },
+  "mikrotik": {
+   "code": 200,
+   "ctype": "text/html; charset=utf-8",
+   "final": "https://mikrotik.com/supportsec",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n        <link rel=\"alternate\" type=\"application/rss+xml\" "
+  },
+  "veeam": {
+   "code": 200,
+   "ctype": "application/xml;charset=utf-8",
+   "final": "https://www.veeam.com/kb_rss.xml",
+   "n_items": 20,
+   "titles": [
+    "Release Information for Veeam Backup for Microsoft 365 8.6 and Cumulative Patches",
+    "Build Numbers and Versions of Veeam Backup for Microsoft 365",
+    "Veeam Backup for Microsoft 365 Upgrade Paths",
+    "Support Statement — Veeam Backup for Salesforce and 2026 Salesforce Certificate Changes",
+    "Support Statement — Restoring Backups Replicated by HPE StoreOnce cyber vault"
+   ],
+   "dates": [
+    "2026-11-25T20:20:02Z",
+    "2026-11-20T00:00:00Z",
+    "2026-11-20T00:00:00Z"
+   ],
+   "sample_desc": "",
+   "head": ""
+  },
+  "ubiquiti": {
+   "code": 400,
+   "ctype": "application/json; charset=utf-8",
+   "final": "https://community.ui.com/rss/releases/Security-Advisory-Bulletins",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "{\"errors\":[{\"message\":\"This operation has been blocked as a potential Cross-Site Request Forgery (CSRF). Please either specify a 'content-type' header (with a type that is not one of application/x-www"
+  },
+  "sophos": {
+   "code": 200,
+   "ctype": "application/rss+xml; charset=utf-8",
+   "final": "https://www.sophos.com/en-us/security-advisories/feed",
+   "n_items": 10,
+   "titles": [
+    "Advisory: 1Password Backend Systems Security Incident",
+    "Advisory: NGINX Vulnerabilities - nginx2root (CVE-2026-123007 and others)",
+    "Advisory: Linux Kernel TCP Vulnerability - NoisyTCP (CVE-2026-99288)",
+    "Advisory: Ghostscript Sandbox Bypass Vulnerability - Upload2Shell (CVE-2026-125396)",
+    "Advisory: PHP2Shell Vulnerabilities (CVE-2026-109618, CVE-2026-109619)"
+   ],
+   "dates": [
+    "Wed, 25 Nov 2026 00:00:00 GMT",
+    "Mon, 23 Nov 2026 00:00:00 GMT",
+    "Mon, 23 Nov 2026 00:00:00 GMT"
+   ],
+   "sample_desc": "<![CDATA[<div><strong>Severity:</strong> Informational</div><div><strong>First Published:</strong> <time datetime=\"2026-11-25\">Wed, 25 Nov 2026 00:00:00 GMT</time></div><div><strong>Updated:</strong> <time datetime=\"2026-11-25\">Wed, 25 Nov 2026 00:00:00 GMT</time></div><div><strong>Publication ID:</strong> sophos-sa-20261125-1password-security-incident</div><div><strong>Article Version:</strong> 1",
+   "head": ""
+  },
+  "watchguard": {
+   "code": 404,
+   "ctype": "text/html; charset=utf-8",
+   "final": "https://www.watchguard.com/wgrd-psirt/advisories/rss",
+   "n_items": 0,
+   "titles": [],
+   "dates": [],
+   "sample_desc": "",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n          <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('conse"
+  },
+  "ivanti": {
+   "code": 200,
+   "ctype": "text/xml; charset=utf-8",
+   "final": "https://www.ivanti.com/blog/topics/security-advisory/rss",
+   "n_items": 19,
+   "titles": [
+    "November 2026 Security Update",
+    "October 2026 Security Update",
+    "September 2026 Security Update",
+    "August 2026 Security Update",
+    "July 2026 Security Update"
+   ],
+   "dates": [
+    "Tue, 10 Nov 2026 15:33:07 Z",
+    "Tue, 13 Oct 2026 14:33:02 Z",
+    "Tue, 08 Sep 2026 14:28:03 Z"
+   ],
+   "sample_desc": "&lt;p&gt;Security is foundational to how Ivanti builds, tests, and supports our products. We continue to strengthen our secure product development practices through vulnerability discovery, responsible disclosure processes, security testing, threat-informed hardening, and coordinated response programs. Additionally, we recognize the importance of clear, timely communication when security issues ar",
+   "head": ""
+  },
+  "proxmox": {
+   "code": 200,
+   "ctype": "application/rss+xml; charset=utf-8",
+   "final": "https://forum.proxmox.com/forums/announcements.7/index.rss",
+   "n_items": 20,
+   "titles": [
+    "Proxmox Virtual Environment 9.3 released!",
+    "Proxmox announces global 24/7 enterprise support and launches Proxmox North America Inc.",
+    "Proxmox Virtual Environment now available for 64-bit ARM (arm64)!",
+    "New Debug Symbol (dbgsym) Package Repository",
+    "Proxmox Mail Gateway 9.1 released!"
+   ],
+   "dates": [
+    "Sat, 28 Nov 2026 09:03:08 +0000",
+    "Wed, 25 Nov 2026 14:42:22 +0000",
+    "Wed, 02 Sep 2026 16:28:18 +0000"
+   ],
+   "sample_desc": "",
+   "head": ""
+  }
+ }
+}
