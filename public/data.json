@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "cloud_groups": [
   "Microsoft 365 y Google Workspace",
   "Nube pública (regiones UE)",
@@ -8,7 +8,79 @@
   "Acceso remoto y RMM",
   "Colaboración y desarrollo"
  ],
- "generated_at": "2026-11-28T09:40:48Z",
+ "known_tags": [
+  "Adobe",
+  "Android",
+  "AnyDesk",
+  "Apache",
+  "Apple",
+  "Aruba",
+  "Bitdefender",
+  "Check Point",
+  "Chrome",
+  "Cisco",
+  "Citrix",
+  "Compresores",
+  "cPanel",
+  "CrowdStrike",
+  "Debian",
+  "Defender",
+  "Edge",
+  "Entra ID",
+  "ERP",
+  "ESET",
+  "Exchange",
+  "Explotada",
+  "Firefox",
+  "Fortinet",
+  "Fraude/Phishing",
+  "Google Workspace",
+  "Hardware",
+  "Hyper-V",
+  "Ivanti",
+  "Kaspersky",
+  "Linux",
+  "Meraki",
+  "Microsoft",
+  "MikroTik",
+  "nginx",
+  "NinjaOne",
+  "Office/M365",
+  "OneDrive",
+  "OpenSSH/SSL",
+  "OPNsense",
+  "Pagos",
+  "Palo Alto",
+  "pfSense",
+  "Plesk",
+  "PrestaShop",
+  "Proxmox",
+  "QNAP",
+  "Ransomware",
+  "Red Hat",
+  "RustDesk",
+  "ScreenConnect",
+  "SentinelOne",
+  "SharePoint",
+  "SonicWall",
+  "Sophos",
+  "Synology",
+  "Teams",
+  "TeamViewer",
+  "TP-Link",
+  "Ubiquiti",
+  "Ubuntu",
+  "Veeam",
+  "VMware",
+  "WatchGuard",
+  "Windows Server",
+  "WireGuard",
+  "WordPress",
+  "Zyxel"
+ ],
+ "history_since": "2026-11-28T10:08:44Z",
+ "history_days": 7,
+ "generated_at": "2026-11-28T10:08:44Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -222,10 +294,8 @@
    "severity": "critical",
    "summary": "Afecta a: SolarWinds Serv-U 2026.3 y versiones anteriores, en Linux y Windows. El impacto máximo corresponde a las instalaciones en Linux. — SolarWinds ha publicado 2 vulnerabilidades de severidad crítica en Serv-U para Linux. Un atacante remoto que ya disponga de privilegios elevados en Serv-U podría obtener los del usuario root y tomar el control del servidor Linux. SolarWinds también identific…",
    "cves": [],
-   "tags": [
-    "Microsoft"
-   ],
-   "pyme": true,
+   "tags": [],
+   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -882,10 +952,8 @@
    "severity": "critical",
    "summary": "Afecta a: ONYX Thrive, ONYX PosterShop y ONYX RIPCenter 25.5 para Windows. ONYX Data Access para Windows, en su versión actualmente distribuida. Versiones anteriores de estos productos, según Onyx Graphics. — Onyx Graphics, en coordinación con el equipo de seguridad de Canon EMEA, ha publicado información sobre 2 vulnerabilidades de severidad crítica en Java, componente incluido en sus productos.…",
    "cves": [],
-   "tags": [
-    "Microsoft"
-   ],
-   "pyme": true,
+   "tags": [],
+   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -2240,7 +2308,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 404,
+   "latency_ms": 389,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2262,7 +2330,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 362,
+   "latency_ms": 334,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2273,7 +2341,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 771,
+   "latency_ms": 745,
    "since": "2026-11-27T00:28:06Z",
    "detail": ""
   },
@@ -2284,7 +2352,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 27,
+   "latency_ms": 56,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2295,7 +2363,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 71,
+   "latency_ms": 80,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2306,7 +2374,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 237,
+   "latency_ms": 208,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2317,7 +2385,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 354,
+   "latency_ms": 341,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2328,7 +2396,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 874,
+   "latency_ms": 873,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2339,7 +2407,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 514,
+   "latency_ms": 497,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2350,7 +2418,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 721,
+   "latency_ms": 698,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2361,7 +2429,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 477,
+   "latency_ms": 219,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2372,7 +2440,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 184,
+   "latency_ms": 105,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2383,7 +2451,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 94,
+   "latency_ms": 102,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2394,7 +2462,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 91,
+   "latency_ms": 69,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2405,7 +2473,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 28,
+   "latency_ms": 80,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2416,7 +2484,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 101,
+   "latency_ms": 164,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2427,7 +2495,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 526,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2438,7 +2506,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 640,
+   "latency_ms": 652,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2449,7 +2517,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 212,
+   "latency_ms": 280,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2460,7 +2528,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 423,
+   "latency_ms": 450,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2471,7 +2539,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1108,
+   "latency_ms": 1313,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   }
@@ -2784,5 +2852,47 @@
    "transient": false
   }
  ],
- "fingerprint": "477764c9ee8ee9b91752d4b834b650e413ad787fb98c1eeabfc891e79e395c41"
+ "history": [
+  {
+   "id": "ovhcloud@2026-11-28T10:08:44Z",
+   "svc": "ovhcloud",
+   "name": "OVHcloud",
+   "kind": "cloud",
+   "group": "CDN, DNS y hosting",
+   "status": "degraded",
+   "start": "2026-11-28T10:08:44Z",
+   "end": null,
+   "detail": "[Global][Web Hosting] - All Clusters incident notification",
+   "components": [
+    "Hosting web"
+   ]
+  },
+  {
+   "id": "eset@2026-11-28T10:08:44Z",
+   "svc": "eset",
+   "name": "ESET",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "maintenance",
+   "start": "2026-11-28T10:08:44Z",
+   "end": null,
+   "detail": "[ESET Business Account, ESET MSP Administrator, ESET PROTECT Hub] planned maintenance",
+   "components": [
+    "ESET Inspect (UE)"
+   ]
+  },
+  {
+   "id": "zoom@2026-11-28T10:08:44Z",
+   "svc": "zoom",
+   "name": "Zoom",
+   "kind": "cloud",
+   "group": "Colaboración y desarrollo",
+   "status": "maintenance",
+   "start": "2026-11-28T10:08:44Z",
+   "end": null,
+   "detail": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
+   "components": []
+  }
+ ],
+ "fingerprint": "5e41682776ef2ce01909d7dd89086f210ab327e8ad71f31b9a25b7fd057c2a4b"
 }
