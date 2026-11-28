@@ -830,6 +830,8 @@ def collect_statuspage(p: dict[str, Any]) -> dict[str, Any]:
         indicators.append(_SP_INDICATOR.get(data.get("status", {}).get("indicator", ""), "unknown"))
         descriptions.append(data.get("status", {}).get("description", ""))
         for i in data.get("incidents", []):
+            if (i.get("status") or "").lower() in ("resolved", "postmortem", "completed"):
+                continue  # index.json incluye también las incidencias recientes ya cerradas
             incidents_raw.append((i, base, "incident"))
         for m in data.get("scheduled_maintenances", []):
             if m.get("status") in ("in_progress", "verifying"):
@@ -997,6 +999,8 @@ def collect_uptime_kuma(p: dict[str, Any]) -> dict[str, Any]:
     for grp in page.get("publicGroupList", []):
         monitors = grp.get("monitorList", [])
         statuses = [latest.get(str(m.get("id")), "unknown") for m in monitors]
+        if all(x == "unknown" for x in statuses):
+            continue  # grupo sin latidos publicados: no se muestra
         st, detail = aggregate([x for x in statuses if x != "unknown"])
         components.append({"name": clean_text(grp.get("name"), 60), "status": st, "detail": detail})
         for m, mst in zip(monitors, statuses):
