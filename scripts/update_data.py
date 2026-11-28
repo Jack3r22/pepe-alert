@@ -46,7 +46,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUTPUT = ROOT / "public" / "data.json"
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 HTTP_TIMEOUT = 15            # segundos por petición
 # Los RSS de INCIBE a veces tardan mucho. No se alarga más: en un repo privado
 # GitHub cobra cada ejecución redondeando al minuto, y si INCIBE no responde a
@@ -55,6 +55,8 @@ FEED_TIMEOUT = 35
 SOURCE_GRACE_RUNS = 3        # fallos seguidos antes de marcar una fuente en rojo
 SLOW_MS = 3000               # por encima -> "degradado"
 HEARTBEAT_HOURS = 6          # reescribir aunque no haya cambios cada N horas
+HISTORY_DAYS = 7             # días de historial de caídas que se guardan en data.json
+HISTORY_MAX_EVENTS = 600
 ALERT_MAX_AGE_DAYS = 30      # antigüedad máxima de alertas mostradas
 MAX_ALERTS = 200
 KEV_MAX_AGE_DAYS = 30
@@ -129,7 +131,8 @@ KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulner
 PYME_KEYWORDS: dict[str, str] = {
     # clave (regex, minúsculas) -> etiqueta mostrada
     # Microsoft y Google
-    r"\bmicrosoft\b|\bwindows\b": "Microsoft",
+    # "Windows" a secas no cuenta: muchos productos de terceros dicen "para Linux y Windows".
+    r"\bmicrosoft\b|\bwindows (server|1[01]|smb|kernel|defender|hyper-v)\b|\bwin32k\b": "Microsoft",
     r"\bwindows server\b": "Windows Server",
     r"\bexchange\b": "Exchange",
     r"\bsharepoint\b": "SharePoint",
@@ -1032,6 +1035,59 @@ def guarded(source_id: str, name: str, fn: Callable[[], Any]) -> tuple[Any, dict
         return None, {"id": source_id, "name": name, "ok": False, "error": msg}
 
 
+def update_history(previous: dict[str, Any], cloud: list[dict[str, Any]],
+                   checks: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
+    """Historial de caídas sin base de datos: se guarda en el propio data.json.
+
+    Un evento se abre cuando un servicio deja de estar operativo y se cierra en
+    la primera ejecución en la que vuelve a estarlo. La precisión es la del cron
+    (unos 30 min). "Sin datos" (fuente caída) no abre ni cierra nada.
+    """
+    services = [{
+        "id": c["id"], "name": c["name"], "kind": "cloud", "group": c.get("group", ""), "status": c["status"],
+        "detail": (c["incidents"][0]["title"] if c.get("incidents") else c.get("description", "")),
+        "components": [x["name"] for x in c.get("components", []) if x["status"] not in ("operational", "unknown")],
+    } for c in cloud] + [{
+        "id": c["id"], "name": c["name"], "kind": "check", "group": c.get("group", ""), "status": c["status"],
+        "detail": c.get("detail", ""), "components": [],
+    } for c in checks]
+
+    t = iso(now)
+    events = [dict(e) for e in previous.get("history", [])]
+    open_by_svc = {e["svc"]: e for e in events if not e.get("end")}
+    for svc in services:
+        st = svc["status"]
+        if st == "unknown":
+            continue
+        ev = open_by_svc.get(svc["id"])
+        if st == "operational":
+            if ev:
+                ev["end"] = t
+            continue
+        if ev is None:
+            ev = {"id": f"{svc['id']}@{t}", "svc": svc["id"], "name": svc["name"], "kind": svc["kind"],
+                  "group": svc["group"], "status": st, "start": t, "end": None,
+                  "detail": clean_text(svc["detail"], 200), "components": sorted(svc["components"])}
+            events.append(ev)
+            open_by_svc[svc["id"]] = ev
+        else:
+            if STATUS_ORDER.index(st) < STATUS_ORDER.index(ev["status"]):
+                ev["status"] = st  # se guarda el peor estado alcanzado
+            ev["components"] = sorted(set(ev["components"]) | set(svc["components"]))
+            if not ev.get("detail") and svc["detail"]:
+                ev["detail"] = clean_text(svc["detail"], 200)
+
+    current = {svc["id"] for svc in services}
+    for e in events:  # servicios retirados de la configuración
+        if not e.get("end") and e["svc"] not in current:
+            e["end"] = t
+
+    cutoff = now - timedelta(days=HISTORY_DAYS)
+    events = [e for e in events if not e.get("end") or (parse_date(e["end"]) or now) >= cutoff]
+    events.sort(key=lambda e: e["start"], reverse=True)
+    return events[:HISTORY_MAX_EVENTS]
+
+
 def fingerprint(data: dict[str, Any]) -> str:
     """Huella de lo 'relevante': ignora marcas de tiempo y latencias."""
     stable = {k: v for k, v in data.items() if k not in ("generated_at", "fingerprint")}
@@ -1126,9 +1182,14 @@ def build(previous: dict[str, Any]) -> dict[str, Any]:
 
     cloud.sort(key=lambda c: (CLOUD_GROUPS.index(c["group"]) if c["group"] in CLOUD_GROUPS else len(CLOUD_GROUPS),
                               STATUS_ORDER.index(c["status"]), c["name"].lower()))
+    history = update_history(previous, cloud, checks, now)
     return {
         "schema_version": SCHEMA_VERSION,
         "cloud_groups": CLOUD_GROUPS,
+        # Etiquetas de fabricante que el panel ofrece en "Mi Stack".
+        "known_tags": sorted(set(PYME_KEYWORDS.values()) | {"Explotada", "Ransomware"}, key=str.lower),
+        "history_since": previous.get("history_since") or iso(now),
+        "history_days": HISTORY_DAYS,
         "generated_at": iso(now),
         "heartbeat_hours": HEARTBEAT_HOURS,
         "is_sample": False,
@@ -1137,6 +1198,7 @@ def build(previous: dict[str, Any]) -> dict[str, Any]:
         "cloud": cloud,
         "checks": checks,
         "sources": sources,
+        "history": history,
     }
 
 

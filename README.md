@@ -91,6 +91,40 @@ Cada alerta se clasifica por severidad (leyendo la "Importancia" de INCIBE, la s
 | Bizum, Movistar/Telefónica Empresas, Vodafone, MasOrange | Sin estado público ni endpoint que indique si el servicio funciona | No cubiertos |
 | CCN-CERT | Bloquea con 403 las IPs de GitHub Actions | Desactivado; se puede activar con un runner en España |
 
+## Uso del panel
+
+### Mi Stack
+
+Cada técnico elige con **Mi Stack** (botón de la cabecera o tecla `S`) los proveedores, las comprobaciones HTTP y los fabricantes que usa. Con el stack activo, todo se calcula solo sobre lo que ha elegido: estado global, KPI, alertas, historial y avisos de escritorio. Si una parte se deja vacía (por ejemplo, ningún fabricante), esa parte no se filtra.
+
+El stack se guarda en el navegador (`localStorage`) y en la URL, así que basta con copiar el enlace para compartirlo con el equipo:
+
+```text
+https://TU_USUARIO.github.io/pepe-alert/?servicios=cloudflare,m365-public,aeat,outlook&cve=Fortinet,Veeam,Microsoft
+```
+
+`servicios` lleva los identificadores de proveedores y comprobaciones (los `id` de `update_data.py`) y `cve` lleva las etiquetas de fabricante. Quien abra el enlace verá ese stack, y se le guardará en su navegador.
+
+### Avisos para el equipo
+
+- **Servicio caído**: botón **Copiar aviso** en la tarjeta o en la comprobación HTTP. Genera un texto con el estado, desde cuándo, los componentes afectados y el enlace al estado oficial.
+- **CVE**: botones **Copiar** y **Compartir** en cada alerta. El texto incluye el enlace `#alerta=…`, que abre el panel con esa alerta resaltada aunque los filtros de quien lo reciba la oculten. En el móvil, **Compartir** abre el menú del sistema (WhatsApp, Teams…).
+- Las alertas publicadas en las últimas 24 h llevan la insignia **Nuevo · 24 h**, y se pueden filtrar con **Solo últimas 24 h**.
+
+### Historial de caídas (7 días)
+
+El script guarda en `data.json` cuándo cada servicio deja de estar operativo y cuándo se recupera, sin base de datos. En el panel hay:
+
+- Una tira por servicio con sus incidencias hora a hora durante la última semana.
+- El campo **"¿Qué estaba caído el…?"**: pones la fecha y hora en que un usuario dice que no pudo entrar, y el panel te dice qué servicios tenían incidencias en ese momento.
+- Un botón **Copiar** en cada evento, para pegarlo como justificación en el ticket.
+
+La comprobación es cada 30 minutos, así que las horas de inicio y fin son aproximadas (±30 min).
+
+### Avisos de escritorio
+
+Se activan con el icono de la campana. Avisan de caídas, servicios degradados, recuperaciones y CVE críticos nuevos de tu stack mientras el panel esté abierto en alguna pestaña, aunque sea en segundo plano. Como los datos se generan cada 30 min, un aviso puede llegar con ese retraso. No funcionan con el navegador cerrado.
+
 ---
 
 ## Despliegue paso a paso
