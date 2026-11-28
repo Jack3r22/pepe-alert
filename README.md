@@ -49,10 +49,19 @@ Cada tarjeta muestra indicadores de los componentes que importan (por ejemplo DN
 | Nube pública (UE) | AWS | España (eu-south-2), Irlanda (eu-west-1), Frankfurt (eu-central-1) y servicios globales |
 | | Microsoft Azure | Spain Central, West Europe, North Europe, Germany West Central y global |
 | | Google Cloud | Madrid (europe-southwest1), Frankfurt, Bélgica y multirregión UE |
-| CDN, DNS y hosting | Cloudflare | DNS, CDN, WAF, Zero Trust, Tunnels y nodos de Madrid y Barcelona |
+| VPS, hosting y servidores | IONOS | Hosting web, VPS y Cloud Server, dedicados, correo, DNS/SSL, panel y Microsoft 365 de IONOS |
+| | Arsys | Estado global e incidencias |
 | | OVHcloud | Hosting web, correo, DNS, dominios, VPS, dedicados y backbone |
 | | IONOS Cloud (IaaS) | Logroño, Frankfurt y API/panel |
+| | UpCloud | Madrid (servidores, red, almacenamiento, BBDD y Kubernetes) y Frankfurt |
+| | Akamai Cloud (Linode) | Madrid (cómputo, almacenamiento, LKE) y Frankfurt |
+| | Hostinger | Hosting compartido y Cloud en centros de datos de la UE, VPS, correo y hPanel |
+| | Scaleway | Instancias, París, Ámsterdam, Dedibox y Web Hosting |
+| | Sered | CPD de Aire Networks en Madrid y Talavera, y área de clientes |
+| | Factoría Digital | Monitores de su página Uptime Kuma (nodos de hosting, correo…) |
+| | Raiola Networks, Hetzner, Contabo, Nominalia | Incidencias abiertas en su feed RSS/Atom |
 | | cPanel | Verificación de licencias, actualizaciones y Manage2 |
+| CDN y DNS | Cloudflare | DNS, CDN, WAF, Zero Trust, Tunnels y nodos de Madrid y Barcelona |
 | Perímetro y seguridad | FortiCloud, Palo Alto (cloud), WatchGuard Cloud (EMEA), Cisco Meraki (Europa), Ubiquiti (UniFi), ESET, Bitdefender GravityZone, SentinelOne | Servicios cloud de gestión, actualizaciones y consolas, en regiones europeas cuando el proveedor las separa |
 | Acceso remoto y RMM | TeamViewer, AnyDesk, NinjaOne | Conexiones, consolas e instancia UE |
 | Colaboración | GitHub, Atlassian, Zoom, Dropbox, DigitalOcean, Docker Hub, Slack | Estado global |
@@ -85,7 +94,11 @@ Cada alerta se clasifica por severidad (leyendo la "Importancia" de INCIBE, la s
 | CrowdStrike, Kaspersky, SonicWall, Aruba, TP-Link Omada, ScreenConnect, RustDesk | No publican página de estado con API pública | Sus vulnerabilidades llegan por INCIBE, KEV y las etiquetas |
 | Sophos Central | Su página de estado bloquea peticiones automáticas | Avisos de seguridad de Sophos (PSIRT) |
 | SonicWall, Synology, QNAP, MikroTik, WatchGuard, Ubiquiti (avisos) | No tienen feed RSS de avisos utilizable | INCIBE y KEV |
-| IONOS hosting, Dinahosting, Arsys, Acens, Plesk | Sin página de estado pública | Comprobación HTTP de su panel o web; Plesk solo por CVE |
+| Clouding.io | Su página de estado no responde a las IPs de GitHub Actions | Probar desde un VPS en España |
+| Vultr, Kamatera | Su página de estado tiene un desafío anti-bots de Cloudflare | No cubiertos |
+| Gigas | El certificado TLS de su página de estado no valida | No cubierto (no se desactiva la verificación TLS) |
+| cdmon, Oracle Cloud | Página de estado sin API ni RSS | No cubiertos |
+| Dinahosting, Stackscale, Webempresa, Hostinet, DonDominio, Loading, Hostalia, Neodigit, Axarnet, Acens, Plesk | No publican página de estado | Comprobación HTTP del panel o la web de algunos; Plesk solo por CVE |
 | Sistema RED / SILTRA | No responde a IPs de fuera de España | Solo con un runner propio en España (`EXTRA_CHECKS`) |
 | Red SARA | Red interna entre administraciones, sin endpoint público | DEHú y Cl@ve dependen de ella |
 | Bizum, Movistar/Telefónica Empresas, Vodafone, MasOrange | Sin estado público ni endpoint que indique si el servicio funciona | No cubiertos |
@@ -231,6 +244,7 @@ Aparecerá la tarjeta "Microsoft 365 (tu tenant)" con un indicador por servicio 
 
 - **Fabricantes de interés**: diccionario `PYME_KEYWORDS`. Añade los que tengas en tu parque (p. ej. `r"\bstormshield\b": "Stormshield"`).
 - **Fuentes RSS**: lista `SECURITY_FEEDS` (cualquier RSS 2.0, RSS 1.0 o Atom).
+- **Otros formatos de página de estado**: las de Uptime Kuma se añaden a `UPTIME_KUMA_PAGES` (URL y *slug* de la página) y los feeds RSS/Atom de incidencias a `INCIDENT_FEEDS` (URL, horas que una entrada cuenta como activa y expresión que indica "resuelta").
 - **Proveedores**: cualquier página de estado hecha con Atlassian Statuspage se añade a `STATUSPAGE_PROVIDERS` (si existe `https://…/api/v2/summary.json`, vale). Con `watch` eliges qué componentes cuentan: cada entrada es `[etiqueta, regex]` y la regex se compara con `Grupo > Componente` tal y como aparece en `summary.json`. Si un indicador sale como **"Sin datos"**, el proveedor ha renombrado ese componente y hay que ajustar la regex.
 - **Bitdefender**: el panel vigila las instancias cloud 1 y 2. Si tu consola está en otra (RBX, SysEleven…), cambia la regex.
 - **Regiones**: `AWS_REGIONS`, `AZURE_REGIONS` y `GCP_LOCATIONS`.

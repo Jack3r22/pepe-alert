@@ -36,6 +36,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -213,20 +214,23 @@ PYME_KEYWORDS: dict[str, str] = {
 # Grupos en los que se ordenan las tarjetas del panel.
 G_PRODUCTIVIDAD = "Microsoft 365 y Google Workspace"
 G_NUBE = "Nube pública (regiones UE)"
-G_RED = "CDN, DNS y hosting"
+G_RED = "CDN y DNS"
+G_VPS = "VPS, hosting y servidores"
 G_SEGURIDAD = "Perímetro, red y seguridad"
 G_REMOTO = "Acceso remoto y RMM"
 G_OTROS = "Colaboración y desarrollo"
-CLOUD_GROUPS = [G_PRODUCTIVIDAD, G_NUBE, G_RED, G_SEGURIDAD, G_REMOTO, G_OTROS]
+CLOUD_GROUPS = [G_PRODUCTIVIDAD, G_NUBE, G_VPS, G_RED, G_SEGURIDAD, G_REMOTO, G_OTROS]
 
 # Proveedores con API pública de Atlassian Statuspage (/api/v2/summary.json).
 #   base:  URL de la página de estado (o lista de URLs si el proveedor tiene varias).
+#   endpoint: por defecto api/v2/summary.json; index.json es un resumen más ligero
+#          (sin detalle de componentes) para páginas lentas.
 #   watch: [etiqueta, regex] -> solo cuentan los componentes que encajan con la regex
 #          (se compara con "Grupo > Componente"). Así una caída de la tienda online
 #          o del blog del proveedor no pone su tarjeta en rojo. Sin watch se usa el
 #          indicador global de la página.
 STATUSPAGE_PROVIDERS: list[dict[str, Any]] = [
-    # CDN, DNS y hosting
+    # CDN y DNS
     {"id": "cloudflare", "name": "Cloudflare", "group": G_RED, "base": "https://www.cloudflarestatus.com", "watch": [
         ["DNS", r"^Cloudflare Sites and Services > (Authoritative DNS|DNS Updates|Recursive DNS|DNS Root Servers)$"],
         ["CDN", r"^Cloudflare Sites and Services > (CDN/Cache|Network)$"],
@@ -236,7 +240,19 @@ STATUSPAGE_PROVIDERS: list[dict[str, Any]] = [
         ["Nodo Madrid (MAD)", r"\(MAD\)$"],
         ["Nodo Barcelona (BCN)", r"\(BCN\)$"],
     ]},
-    {"id": "ovhcloud", "name": "OVHcloud", "group": G_RED, "base": [
+    # VPS, hosting y servidores (comprobado desde GitHub Actions, noviembre de 2026)
+    {"id": "ionos", "name": "IONOS (hosting, VPS y correo)", "group": G_VPS, "base": "https://www.ionos-status.com", "watch": [
+        ["Hosting web", r"^Hosting > (Web Hosting|Web Hosting Windows|Wordpress Hosting|Wordpress Pro)$"],
+        ["VPS y Cloud Server", r"^Server & Cloud > (VPS|Virtual Server|Cloud Server|Cloud Panel)$"],
+        ["Dedicados", r"^Server & Cloud > (Dedicated Server|Managed Dedicated Server)$"],
+        ["Correo", r"^Email > (Webmail|Sending Emails|Receiving Emails|Microsoft Exchange)$"],
+        ["DNS y SSL", r"^Domains > (DNS|SSL)$"],
+        ["Panel y login", r"^IONOS > (IONOS Login|IONOS Control Panel)$"],
+        ["Microsoft 365 (IONOS)", r"^Office > Microsoft 365$"],
+    ]},
+    # Arsys: su summary.json tarda más de 25 s; index.json da el estado global y las incidencias.
+    {"id": "arsys", "name": "Arsys", "group": G_VPS, "base": "https://www.arsys-status.es", "endpoint": "index.json"},
+    {"id": "ovhcloud", "name": "OVHcloud", "group": G_VPS, "base": [
         "https://web-cloud.status-ovhcloud.com",
         "https://bare-metal-servers.status-ovhcloud.com",
         "https://network.status-ovhcloud.com",
@@ -249,12 +265,44 @@ STATUSPAGE_PROVIDERS: list[dict[str, Any]] = [
         ["Dedicados", r"^Dedicated Servers \|\|"],
         ["Backbone", r"Infrastructure \|\| (Backbone|Network Core)$"],
     ]},
-    {"id": "ionos-cloud", "name": "IONOS Cloud (IaaS)", "group": G_RED, "base": "https://status.ionos.cloud", "watch": [
+    {"id": "ionos-cloud", "name": "IONOS Cloud (IaaS)", "group": G_VPS, "base": "https://status.ionos.cloud", "watch": [
         ["Logroño (ES/VIT)", r"^Location ES/VIT >"],
         ["Frankfurt (DE/FRA)", r"^Location DE/FRA(/2)? >"],
         ["API y panel", r"^APIs and Frontends >"],
     ]},
-    {"id": "cpanel", "name": "cPanel (servicios de licencia)", "group": G_RED, "base": "https://status.cpanel.net", "watch": [
+    {"id": "upcloud", "name": "UpCloud", "group": G_VPS, "base": "https://status.upcloud.com", "watch": [
+        ["Madrid · servidores", r"^ES-MAD1 - Spain > ES-MAD1: Cloud Servers$"],
+        ["Madrid · red", r"^ES-MAD1 - Spain > ES-MAD1: (Network Connections|NAT Gateways|VPN Gateways|Managed Load Balancer)$"],
+        ["Madrid · almacenamiento", r"^ES-MAD1 - Spain > ES-MAD1: (Storage Backends|File Storage)$"],
+        ["Madrid · BBDD y Kubernetes", r"^ES-MAD1 - Spain > ES-MAD1: (Managed Databases|Managed Kubernetes)$"],
+        ["Frankfurt", r"^DE-FRA1 - Germany > DE-FRA1:"],
+    ]},
+    {"id": "linode", "name": "Akamai Cloud (Linode)", "group": G_VPS, "base": "https://status.linode.com", "watch": [
+        ["Madrid · cómputo", r"^Regions > ES-MAD \(Madrid\)$"],
+        ["Madrid · almacenamiento", r"ES-MAD \(Madrid\) (Block Storage|Object Storage|Backups)$"],
+        ["Madrid · LKE y NodeBalancers", r"ES-MAD \(Madrid\) (Linode Kubernetes Engine|NodeBalancers)$"],
+        ["Frankfurt", r"^Regions > EU-Central \(Frankfurt\)$"],
+    ]},
+    {"id": "hostinger", "name": "Hostinger", "group": G_VPS, "base": "https://statuspage.hostinger.com", "watch": [
+        ["Hosting compartido (UE)", r"^Hostinger Shared Hosting > (NL|LT|UK|FR|DE)-"],
+        ["Cloud Hosting (UE)", r"^Hostinger Cloud Hosting > (NL|LT|UK|FR|DE)-"],
+        ["VPS", r"VPS"],
+        ["Correo", r"^Hostinger Email >"],
+        ["hPanel y área de cliente", r"^Core Services > (Client Portal|Hostinger Websites|Billing System)$"],
+    ]},
+    {"id": "scaleway", "name": "Scaleway", "group": G_VPS, "base": "https://status.scaleway.com", "watch": [
+        ["Instancias", r"^Elements - Products > Instances$"],
+        ["París (fr-par)", r"^Elements - AZ > fr-par"],
+        ["Ámsterdam (nl-ams)", r"^Elements - AZ > nl-ams"],
+        ["Dedibox", r"^Dedibox - Products > (Dedibox|Dedibox VPS|Dedibox Console)$"],
+        ["Web Hosting", r"> Web Hosting$"],
+    ]},
+    {"id": "sered", "name": "Sered", "group": G_VPS, "base": "https://status.sered.net", "watch": [
+        ["CPD Aire Networks Madrid", r"AireNetworks Madrid$"],
+        ["CPD Aire Networks Talavera", r"Aire Networks Talavera$"],
+        ["Área de clientes", r"> Area de clientes$"],
+    ]},
+    {"id": "cpanel", "name": "cPanel (servicios de licencia)", "group": G_VPS, "base": "https://status.cpanel.net", "watch": [
         ["Verificación de licencias", r"> verify\.cpanel\.net$"],
         ["Actualizaciones", r"> (httpupdate|securedownloads)\.cpanel\.net$"],
         ["Manage2 / SSO", r"> (manage2\.cpanel\.net|auth\.sso\.cpanel\.net)$"],
@@ -325,6 +373,38 @@ STATUSPAGE_PROVIDERS: list[dict[str, Any]] = [
 # (bloquea peticiones automáticas), SonicWall, Aruba, TP-Link Omada, ScreenConnect,
 # RustDesk, Plesk, IONOS hosting, Dinahosting, Arsys, Acens, Redsys, Bizum y las
 # operadoras. Los que tienen panel o pasarela pública se vigilan con HTTP_CHECKS.
+
+# Páginas de estado hechas con Uptime Kuma (/api/status-page/<slug>). Cada grupo
+# de monitores de la página se muestra como un indicador.
+UPTIME_KUMA_PAGES: list[dict[str, Any]] = [
+    {"id": "factoriadigital", "name": "Factoría Digital", "group": G_VPS,
+     "base": "https://status.factoriadigital.com", "slug": "sistemas"},
+]
+
+# Feeds RSS/Atom de incidencias (Cachet, páginas propias…). Una entrada cuenta como
+# incidencia activa si se actualizó hace menos de active_hours, su título no indica
+# que está resuelta (resolved_re) y, si trae "End: <fecha>", esa fecha no ha pasado.
+INCIDENT_FEEDS: list[dict[str, Any]] = [
+    {"id": "raiola", "name": "Raiola Networks", "group": G_VPS, "url": "https://status.raiolanetworks.com/rss",
+     "page": "https://status.raiolanetworks.com", "active_hours": 24 * 7,
+     "resolved_re": r"^\[(Fixed|Resolved|Solucionado|Resuelto)\]"},
+    {"id": "hetzner", "name": "Hetzner", "group": G_VPS, "url": "https://status.hetzner.com/en.atom",
+     "page": "https://status.hetzner.com", "active_hours": 48,
+     "resolved_re": r"\b(resolved|completed|finished|behoben|abgeschlossen)\b"},
+    {"id": "contabo", "name": "Contabo", "group": G_VPS, "url": "https://contabo-status.com/rss",
+     "page": "https://contabo-status.com", "active_hours": 48,
+     "resolved_re": r"\b(resolved|solved|fixed|completed)\b"},
+    # Nominalia publica avisos como entradas de blog, sin marca de "resuelto": solo cuentan 24 h.
+    {"id": "nominalia", "name": "Nominalia", "group": G_VPS,
+     "url": "https://www.nominalia.com/asistencia/cat/incidencia-en-curso/feed/",
+     "page": "https://www.nominalia.com/asistencia/cat/incidencia-en-curso/", "active_hours": 24},
+]
+# Sin página de estado consultable desde GitHub Actions (comprobado): Clouding.io
+# (bloquea las IPs de GitHub; probar desde un VPS en España), Vultr y Kamatera
+# (desafío anti-bots de Cloudflare), Gigas (certificado TLS no válido), cdmon
+# (página generada con JavaScript, sin API), Oracle Cloud (sin API ni RSS) y
+# Dinahosting, Stackscale, Webempresa, Hostinet, DonDominio, Loading, Hostalia,
+# Neodigit, Axarnet y Acens (no publican página de estado).
 
 # Google Workspace: productos que se muestran como indicadores en la tarjeta.
 GOOGLE_WORKSPACE_URL = "https://www.google.com/appsstatus/dashboard/incidents.json"
@@ -514,6 +594,10 @@ def _child_text(elem: ET.Element, *names: str) -> str | None:
         if _local(child.tag) in names:
             if child.text and child.text.strip():
                 return child.text.strip()
+            if len(child) and _local(child.tag) != "link":  # Atom <content type="xhtml"><div>…
+                text = " ".join(t.strip() for t in child.itertext() if t.strip())
+                if text:
+                    return text
             # Atom <link href="..."/>
             if _local(child.tag) == "link" and child.get("href"):
                 if child.get("rel", "alternate") == "alternate":
@@ -699,12 +783,15 @@ def aggregate(statuses: list[str]) -> tuple[str, str]:
     if not statuses:
         return "unknown", "Ningún componente coincide (¿ha cambiado el nombre en la página del proveedor?)"
     bad = [s for s in statuses if s != "operational"]
-    detail = f"{len(bad)} de {len(statuses)} componentes con incidencias" if bad else f"{len(statuses)} componentes operativos"
+    detail = (f"{len(bad)} de {len(statuses)} componente(s) con incidencias" if bad
+              else f"{len(statuses)} componente(s) operativo(s)")
     if not bad:
         return "operational", detail
     if all(s == "maintenance" for s in bad):
         return "maintenance", detail
     status = worst([s for s in bad if s != "maintenance"])
+    if status == "major_outage" and len(bad) < len(statuses):
+        status = "partial_outage"  # "Caído" solo si fallan todos los componentes del indicador
     if len(statuses) > 5 and len(bad) / len(statuses) < 0.2 and status in ("partial_outage", "major_outage"):
         status = "degraded"
     return status, detail
@@ -734,7 +821,7 @@ def collect_statuspage(p: dict[str, Any]) -> dict[str, Any]:
     bases = p["base"] if isinstance(p["base"], list) else [p["base"]]
     comps, incidents_raw, indicators, descriptions = [], [], [], []
     for base in bases:
-        data = http_get(f"{base.rstrip('/')}/api/v2/summary.json").json()
+        data = http_get(f"{base.rstrip('/')}/{p.get('endpoint', 'api/v2/summary.json')}").json()
         groups = {c["id"]: c["name"] for c in data.get("components", []) if c.get("group")}
         for c in data.get("components", []):
             if not c.get("group"):
@@ -896,6 +983,76 @@ def collect_gcp() -> dict[str, Any]:
                 worst([c["status"] for c in chips]),
                 f"{len(incidents)} incidencia(s) en regiones vigiladas" if incidents else "Sin incidencias en regiones vigiladas",
                 incidents, chips)
+
+
+_KUMA_STATUS = {1: "operational", 0: "major_outage", 2: "degraded", 3: "maintenance"}
+
+
+def collect_uptime_kuma(p: dict[str, Any]) -> dict[str, Any]:
+    base = p["base"].rstrip("/")
+    page = http_get(f"{base}/api/status-page/{p['slug']}").json()
+    beats = http_get(f"{base}/api/status-page/heartbeat/{p['slug']}").json().get("heartbeatList", {})
+    latest = {str(mid): _KUMA_STATUS.get((hb[-1] or {}).get("status"), "unknown") for mid, hb in beats.items() if hb}
+    components, incidents = [], []
+    for grp in page.get("publicGroupList", []):
+        monitors = grp.get("monitorList", [])
+        statuses = [latest.get(str(m.get("id")), "unknown") for m in monitors]
+        st, detail = aggregate([x for x in statuses if x != "unknown"])
+        components.append({"name": clean_text(grp.get("name"), 60), "status": st, "detail": detail})
+        for m, mst in zip(monitors, statuses):
+            if mst not in ("operational", "unknown"):
+                incidents.append({"title": f"{grp.get('name')}: {m.get('name')}", "status": _STATUS_ES.get(mst, mst),
+                                  "impact": mst, "url": f"{base}/status/{p['slug']}"})
+    for inc in [page.get("incident")] + list(page.get("incidents") or []):
+        if isinstance(inc, dict) and inc.get("title"):
+            incidents.insert(0, {"title": clean_text(f"{inc['title']}: {inc.get('content', '')}", 200), "status": "aviso",
+                                 "impact": "degraded", "url": f"{base}/status/{p['slug']}"})
+    status = worst([c["status"] for c in components if c["status"] != "unknown"])
+    bad = [c["name"] for c in components if c["status"] not in ("operational", "unknown")]
+    return card(p["id"], p["name"], p.get("group", G_OTROS), f"{base}/status/{p['slug']}", status,
+                f"Afectado: {', '.join(bad)}" if bad else "Todos los monitores operativos", incidents, components)
+
+
+_STATUS_ES = {"major_outage": "caído", "partial_outage": "caída parcial", "degraded": "degradado", "maintenance": "mantenimiento"}
+_FEED_END_RE = re.compile(r"\bEnd:\s*(\d{4}-\d{2}-\d{2}T[\d:.]+(?:Z|[+-]\d{2}:?\d{2})?)", re.IGNORECASE)
+_FEED_START_RE = re.compile(r"\bStart:\s*(\d{4}-\d{2}-\d{2}T[\d:.]+(?:Z|[+-]\d{2}:?\d{2})?)", re.IGNORECASE)
+
+
+def collect_incident_feed(p: dict[str, Any]) -> dict[str, Any]:
+    items = parse_feed(http_get(p["url"], timeout=FEED_TIMEOUT).content)
+    now = now_utc()
+    cutoff = now - timedelta(hours=p.get("active_hours", 48))
+    resolved = re.compile(p.get("resolved_re", r"$^"), re.IGNORECASE)
+    incidents = []
+    for it in items:
+        if not it["published"] or it["published"] < cutoff or resolved.search(it["title"]):
+            continue
+        body = clean_text(it["summary_raw"], 4000)
+        end = _FEED_END_RE.search(body)
+        if end and (parse_date(end.group(1)) or now) <= now:
+            continue  # ya terminó
+        start = _FEED_START_RE.search(body)
+        if start and (parse_date(start.group(1)) or now) > now:
+            continue  # mantenimiento programado que aún no ha empezado
+        text = f"{it['title']} {body[:500]}"
+        if re.search(r"maint|wartung|mantenimiento", text, re.IGNORECASE):
+            impact = "maintenance"
+        elif re.search(r"outage|down\b|failure|unavailable|ausfall|caíd|caid|no disponible|ddos", text, re.IGNORECASE):
+            impact = "partial_outage"
+        else:
+            impact = "degraded"
+        incidents.append({"title": it["title"], "status": abs_es(it["published"]), "impact": impact,
+                          "url": safe_url(it["link"]) or p.get("page")})
+    status = worst([i["impact"] for i in incidents])
+    return card(p["id"], p["name"], p.get("group", G_OTROS), p.get("page"), status,
+                f"{len(incidents)} incidencia(s) abierta(s)" if incidents else "Sin incidencias abiertas", incidents)
+
+
+def abs_es(dt: datetime | None) -> str:
+    """Fecha corta en hora peninsular para textos de incidencias."""
+    if not dt:
+        return ""
+    return dt.astimezone(ZoneInfo("Europe/Madrid")).strftime("act. %d/%m %H:%M")
 
 
 def collect_slack() -> dict[str, Any]:
@@ -1108,7 +1265,9 @@ def build(previous: dict[str, Any]) -> dict[str, Any]:
         ("aws", "AWS", G_NUBE, collect_aws),
         ("gcp", "Google Cloud (GCP)", G_NUBE, collect_gcp),
         ("slack", "Slack", G_OTROS, collect_slack),
-    ] + [(p["id"], p["name"], p.get("group", G_OTROS), (lambda p=p: collect_statuspage(p))) for p in STATUSPAGE_PROVIDERS]
+    ] + [(p["id"], p["name"], p.get("group", G_OTROS), (lambda p=p: collect_statuspage(p))) for p in STATUSPAGE_PROVIDERS] \
+      + [(p["id"], p["name"], p.get("group", G_OTROS), (lambda p=p: collect_uptime_kuma(p))) for p in UPTIME_KUMA_PAGES] \
+      + [(p["id"], p["name"], p.get("group", G_OTROS), (lambda p=p: collect_incident_feed(p))) for p in INCIDENT_FEEDS]
     if M365_TENANT_ID and M365_CLIENT_ID and M365_CLIENT_SECRET:
         cloud_jobs.insert(0, ("m365", "Microsoft 365 (tu tenant)", G_PRODUCTIVIDAD, collect_m365))
 
