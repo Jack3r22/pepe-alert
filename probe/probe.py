@@ -1,18 +1,19 @@
-"""Sondeo: la web publicada pide app.js versionado y carga los servicios en un navegador real."""
-import json, re, subprocess, requests
+"""Sondeo: la API de avisos por correo responde (sin crear suscripciones)."""
+import json, requests
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
 out = {}
-h = requests.get("https://pulsoit.galgo-node.win/", headers={"User-Agent": "Mozilla/5.0 Chrome/131"}, timeout=20)
-out["index_code"] = h.status_code
-out["assets"] = re.findall(r'(?:src|href)="((?:app\.js|styles\.css)[^"]*)"', h.text)
-js = """
-const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();const errs=[];
-p.on('pageerror',e=>errs.push(e.message));
-await p.goto('https://pulsoit.galgo-node.win/',{waitUntil:'networkidle'});
-await p.waitForSelector('#cloud [id^=svc-]',{timeout:20000}).catch(()=>{});
-const r={cards:await p.$$eval('#cloud [id^=svc-]',d=>d.length),checks:await p.$$eval('#checks [id^=svc-]',d=>d.length),
- alerts:await p.$$eval('#alerts li',d=>d.length),overall:await p.textContent('#overall'),updated:await p.textContent('#updated'),errs};
-console.log(JSON.stringify(r));await b.close()})()"""
-open("/tmp/t.js", "w").write(js)
-r = subprocess.run(["node", "/tmp/t.js"], capture_output=True, text=True, cwd="/tmp")
-out["browser"] = r.stdout.strip() or r.stderr[-800:]
-json.dump(out, open("probe/results-live.json", "w"), ensure_ascii=False, indent=1)
+for base in ["https://pulso-it-cron.albaweb.workers.dev", "https://pulsoit.galgo-node.win"]:
+    r = {}
+    try:
+        x = requests.post(f"{base}/api/subscribe", json={"email": "no-es-un-correo", "consent": True}, headers=UA, timeout=20)
+        r["subscribe_invalido"] = (x.status_code, x.text[:120])
+        x = requests.get(f"{base}/api/internal/subscribers", headers=UA, timeout=20)
+        r["interno_sin_token"] = (x.status_code, x.text[:80])
+        x = requests.post(f"{base}/api/confirm", json={"t": "inventado"}, headers=UA, timeout=20)
+        r["confirm_falso"] = (x.status_code, x.text[:100])
+        x = requests.get(f"{base}/privacidad/", headers=UA, timeout=20) if "galgo" in base else None
+        if x is not None: r["privacidad"] = x.status_code
+    except Exception as e:
+        r["error"] = f"{type(e).__name__}: {e}"
+    out[base] = r
+json.dump(out, open("probe/results-mailapi.json", "w"), ensure_ascii=False, indent=1)
