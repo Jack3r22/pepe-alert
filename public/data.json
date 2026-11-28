@@ -3,7 +3,8 @@
  "cloud_groups": [
   "Microsoft 365 y Google Workspace",
   "Nube pública (regiones UE)",
-  "CDN, DNS y hosting",
+  "VPS, hosting y servidores",
+  "CDN y DNS",
   "Perímetro, red y seguridad",
   "Acceso remoto y RMM",
   "Colaboración y desarrollo"
@@ -80,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-28T10:08:44Z",
+ "generated_at": "2026-11-28T10:38:26Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,10 +91,10 @@
   "alerts_critical_7d": 11,
   "kev_7d": 18,
   "services_down": 0,
-  "services_degraded": 3,
-  "services_total": 49,
+  "services_degraded": 4,
+  "services_total": 61,
   "sources_failed": 0,
-  "sources_total": 34
+  "sources_total": 46
  },
  "alerts": [
   {
@@ -1785,7 +1786,7 @@
   {
    "id": "ovhcloud",
    "name": "OVHcloud",
-   "group": "CDN, DNS y hosting",
+   "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "degraded",
    "description": "Afectado: Hosting web",
@@ -1793,37 +1794,37 @@
     {
      "name": "Hosting web",
      "status": "degraded",
-     "detail": "1 de 40 componentes con incidencias"
+     "detail": "1 de 40 componente(s) con incidencias"
     },
     {
      "name": "Correo",
      "status": "operational",
-     "detail": "12 componentes operativos"
+     "detail": "12 componente(s) operativo(s)"
     },
     {
      "name": "DNS",
      "status": "operational",
-     "detail": "34 componentes operativos"
+     "detail": "34 componente(s) operativo(s)"
     },
     {
      "name": "Dominios",
      "status": "operational",
-     "detail": "5 componentes operativos"
+     "detail": "5 componente(s) operativo(s)"
     },
     {
      "name": "VPS",
      "status": "operational",
-     "detail": "105 componentes operativos"
+     "detail": "105 componente(s) operativo(s)"
     },
     {
      "name": "Dedicados",
      "status": "operational",
-     "detail": "48 componentes operativos"
+     "detail": "48 componente(s) operativo(s)"
     },
     {
      "name": "Backbone",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": [
@@ -1842,55 +1843,97 @@
    ]
   },
   {
-   "id": "cloudflare",
-   "name": "Cloudflare",
-   "group": "CDN, DNS y hosting",
-   "url": "https://www.cloudflarestatus.com",
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.arsys-status.es",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Actualización de seguridad de WordPress 7.1.5: tus sitios web están protegidos",
+     "status": "resolved",
+     "impact": "degraded",
+     "url": "https://stspg.io/cvsdwnt4w8mp"
+    },
+    {
+     "title": "Mantenimiento de seguridad de plataformas con PHP",
+     "status": "resolved",
+     "impact": "degraded",
+     "url": "https://stspg.io/4qnwrv6sfp1n"
+    },
+    {
+     "title": "Manteniemiento programado: Webmaker",
+     "status": "completed",
+     "impact": "maintenance",
+     "url": "https://stspg.io/jxvqjs34mbxq"
+    },
+    {
+     "title": "Envío de correo hacia Google y Microsoft",
+     "status": "resolved",
+     "impact": "degraded",
+     "url": "https://stspg.io/jk56qcxxnd8k"
+    },
+    {
+     "title": "Actualización de WordPress 7.1.4: tus sitios web están protegidos",
+     "status": "resolved",
+     "impact": "degraded",
+     "url": "https://stspg.io/0f512qt8xjtm"
+    },
+    {
+     "title": "Tiempo de espera al chat y al teléfono superior al habitual",
+     "status": "resolved",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/cshsy58znd29"
+    }
+   ]
+  },
+  {
+   "id": "linode",
+   "name": "Akamai Cloud (Linode)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.linode.com",
    "status": "operational",
    "description": "Servicios vigilados operativos",
    "components": [
     {
-     "name": "DNS",
+     "name": "Madrid · cómputo",
      "status": "operational",
-     "detail": "4 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
-     "name": "CDN",
+     "name": "Madrid · almacenamiento",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "3 componente(s) operativo(s)"
     },
     {
-     "name": "WAF",
+     "name": "Madrid · LKE y NodeBalancers",
      "status": "operational",
-     "detail": "4 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
-     "name": "Zero Trust",
+     "name": "Frankfurt",
      "status": "operational",
-     "detail": "6 componentes operativos"
-    },
-    {
-     "name": "Tunnels",
-     "status": "operational",
-     "detail": "1 componentes operativos"
-    },
-    {
-     "name": "Nodo Madrid (MAD)",
-     "status": "operational",
-     "detail": "1 componentes operativos"
-    },
-    {
-     "name": "Nodo Barcelona (BCN)",
-     "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     }
    ],
    "incidents": []
   },
   {
+   "id": "contabo",
+   "name": "Contabo",
+   "group": "VPS, hosting y servidores",
+   "url": "https://contabo-status.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "cpanel",
    "name": "cPanel (servicios de licencia)",
-   "group": "CDN, DNS y hosting",
+   "group": "VPS, hosting y servidores",
    "url": "https://status.cpanel.net",
    "status": "operational",
    "description": "Servicios vigilados operativos",
@@ -1898,17 +1941,145 @@
     {
      "name": "Verificación de licencias",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "Actualizaciones",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "Manage2 / SSO",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "factoriadigital",
+   "name": "Factoría Digital",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.factoriadigital.com/status/sistemas",
+   "status": "operational",
+   "description": "Todos los monitores operativos",
+   "components": [
+    {
+     "name": "Nodos Hosting Compartido",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Nodos Hosting Elásticos",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Nodos VPS",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Servidores DNS",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Servidores de copias de seguridad",
+     "status": "unknown",
+     "detail": "Ningún componente coincide (¿ha cambiado el nombre en la página del proveedor?)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "hostinger",
+   "name": "Hostinger",
+   "group": "VPS, hosting y servidores",
+   "url": "https://statuspage.hostinger.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Hosting compartido (UE)",
+     "status": "operational",
+     "detail": "6 componente(s) operativo(s)"
+    },
+    {
+     "name": "Cloud Hosting (UE)",
+     "status": "operational",
+     "detail": "6 componente(s) operativo(s)"
+    },
+    {
+     "name": "VPS",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Correo",
+     "status": "operational",
+     "detail": "9 componente(s) operativo(s)"
+    },
+    {
+     "name": "hPanel y área de cliente",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "ionos",
+   "name": "IONOS (hosting, VPS y correo)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.ionos-status.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Hosting web",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "VPS y Cloud Server",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Dedicados",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Correo",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "DNS y SSL",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Panel y login",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Microsoft 365 (IONOS)",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -1916,7 +2087,7 @@
   {
    "id": "ionos-cloud",
    "name": "IONOS Cloud (IaaS)",
-   "group": "CDN, DNS y hosting",
+   "group": "VPS, hosting y servidores",
    "url": "https://status.ionos.cloud",
    "status": "operational",
    "description": "Servicios vigilados operativos",
@@ -1924,17 +2095,188 @@
     {
      "name": "Logroño (ES/VIT)",
      "status": "operational",
-     "detail": "10 componentes operativos"
+     "detail": "10 componente(s) operativo(s)"
     },
     {
      "name": "Frankfurt (DE/FRA)",
      "status": "operational",
-     "detail": "20 componentes operativos"
+     "detail": "20 componente(s) operativo(s)"
     },
     {
      "name": "API y panel",
      "status": "operational",
-     "detail": "5 componentes operativos"
+     "detail": "5 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "nominalia",
+   "name": "Nominalia",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.nominalia.com/asistencia/cat/incidencia-en-curso/",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "raiola",
+   "name": "Raiola Networks",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.raiolanetworks.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "scaleway",
+   "name": "Scaleway",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.scaleway.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Instancias",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "París (fr-par)",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Ámsterdam (nl-ams)",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Dedibox",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Web Hosting",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[Serverless Containers] - [nl-ams] - a few requests might end up in 5xx (or connection closed)",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/sfkf7c1zpglb"
+    }
+   ]
+  },
+  {
+   "id": "sered",
+   "name": "Sered",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.sered.net",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "CPD Aire Networks Madrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "CPD Aire Networks Talavera",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Área de clientes",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "upcloud",
+   "name": "UpCloud",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.upcloud.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Madrid · servidores",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · red",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · almacenamiento",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · BBDD y Kubernetes",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "operational",
+     "detail": "10 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "group": "CDN y DNS",
+   "url": "https://www.cloudflarestatus.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "DNS",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "CDN",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "WAF",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Zero Trust",
+     "status": "operational",
+     "detail": "6 componente(s) operativo(s)"
+    },
+    {
+     "name": "Tunnels",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Nodo Madrid (MAD)",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Nodo Barcelona (BCN)",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -1950,22 +2292,22 @@
     {
      "name": "ESET PROTECT (UE)",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "ESET Inspect (UE)",
      "status": "maintenance",
-     "detail": "1 de 2 componentes con incidencias"
+     "detail": "1 de 2 componente(s) con incidencias"
     },
     {
      "name": "LiveGrid",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "Business Account / Hub",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": [
@@ -1994,17 +2336,17 @@
     {
      "name": "Consola",
      "status": "operational",
-     "detail": "3 componentes operativos"
+     "detail": "3 componente(s) operativo(s)"
     },
     {
      "name": "Comunicación con endpoints",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "Agentes (BEST)",
      "status": "operational",
-     "detail": "3 componentes operativos"
+     "detail": "3 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2020,17 +2362,17 @@
     {
      "name": "Dashboard / API",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "Conectividad",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "Equipos (AP, switch, MX)",
      "status": "operational",
-     "detail": "4 componentes operativos"
+     "detail": "4 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2056,27 +2398,27 @@
     {
      "name": "Prisma Access",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "Strata Cloud Manager",
      "status": "operational",
-     "detail": "20 componentes operativos"
+     "detail": "20 componente(s) operativo(s)"
     },
     {
      "name": "Content Updates",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "WildFire UE",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "URL Filtering / DNS Security",
      "status": "operational",
-     "detail": "29 componentes operativos"
+     "detail": "29 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2092,12 +2434,12 @@
     {
      "name": "Endpoint Security",
      "status": "operational",
-     "detail": "9 componentes operativos"
+     "detail": "9 componente(s) operativo(s)"
     },
     {
      "name": "Consola",
      "status": "operational",
-     "detail": "9 componentes operativos"
+     "detail": "9 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2113,17 +2455,17 @@
     {
      "name": "UniFi Remote Access",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "Cuenta UI / SSO",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "UniFi Hosting / Teleport",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2139,22 +2481,22 @@
     {
      "name": "WatchGuard Cloud",
      "status": "operational",
-     "detail": "4 componentes operativos"
+     "detail": "4 componente(s) operativo(s)"
     },
     {
      "name": "Gestión de Firebox",
      "status": "operational",
-     "detail": "3 componentes operativos"
+     "detail": "3 componente(s) operativo(s)"
     },
     {
      "name": "AuthPoint (MFA)",
      "status": "operational",
-     "detail": "8 componentes operativos"
+     "detail": "8 componente(s) operativo(s)"
     },
     {
      "name": "Endpoint Security",
      "status": "operational",
-     "detail": "3 componentes operativos"
+     "detail": "3 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2170,12 +2512,12 @@
     {
      "name": "Red Europa",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "Cuenta y portal",
      "status": "operational",
-     "detail": "2 componentes operativos"
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2191,7 +2533,7 @@
     {
      "name": "Instancia UE",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2207,17 +2549,17 @@
     {
      "name": "Conexiones",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "Management Console",
      "status": "operational",
-     "detail": "1 componentes operativos"
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "Remote Management",
      "status": "operational",
-     "detail": "3 componentes operativos"
+     "detail": "3 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2308,7 +2650,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 389,
+   "latency_ms": 439,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2319,7 +2661,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 669,
+   "latency_ms": 664,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2330,7 +2672,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 334,
+   "latency_ms": 204,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2341,7 +2683,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 745,
+   "latency_ms": 831,
    "since": "2026-11-27T00:28:06Z",
    "detail": ""
   },
@@ -2352,7 +2694,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 56,
+   "latency_ms": 59,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2363,7 +2705,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 80,
+   "latency_ms": 314,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2374,7 +2716,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 208,
+   "latency_ms": 246,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2385,7 +2727,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 341,
+   "latency_ms": 406,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2396,7 +2738,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 873,
+   "latency_ms": 881,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2407,7 +2749,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 497,
+   "latency_ms": 527,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2418,7 +2760,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 698,
+   "latency_ms": 708,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2429,7 +2771,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 219,
+   "latency_ms": 195,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2440,7 +2782,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 117,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2451,7 +2793,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 116,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2462,7 +2804,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 69,
+   "latency_ms": 76,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2473,7 +2815,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 80,
+   "latency_ms": 39,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2484,7 +2826,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 164,
+   "latency_ms": 100,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2495,7 +2837,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 526,
+   "latency_ms": 510,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2506,7 +2848,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 652,
+   "latency_ms": 655,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2517,7 +2859,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 280,
+   "latency_ms": 179,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2528,7 +2870,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 450,
+   "latency_ms": 507,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -2539,7 +2881,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1313,
+   "latency_ms": 1027,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   }
@@ -2672,6 +3014,24 @@
    "transient": false
   },
   {
+   "id": "ionos",
+   "name": "Estado IONOS (hosting, VPS y correo)",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "arsys",
+   "name": "Estado Arsys",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
    "id": "ovhcloud",
    "name": "Estado OVHcloud",
    "ok": true,
@@ -2683,6 +3043,51 @@
   {
    "id": "ionos-cloud",
    "name": "Estado IONOS Cloud (IaaS)",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "upcloud",
+   "name": "Estado UpCloud",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "linode",
+   "name": "Estado Akamai Cloud (Linode)",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "hostinger",
+   "name": "Estado Hostinger",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "scaleway",
+   "name": "Estado Scaleway",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "sered",
+   "name": "Estado Sered",
    "ok": true,
    "error": null,
    "fails": 0,
@@ -2850,9 +3255,66 @@
    "fails": 0,
    "failing_since": null,
    "transient": false
+  },
+  {
+   "id": "factoriadigital",
+   "name": "Estado Factoría Digital",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "raiola",
+   "name": "Estado Raiola Networks",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "hetzner",
+   "name": "Estado Hetzner",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "contabo",
+   "name": "Estado Contabo",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
+  },
+  {
+   "id": "nominalia",
+   "name": "Estado Nominalia",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   }
  ],
  "history": [
+  {
+   "id": "arsys@2026-11-28T10:38:26Z",
+   "svc": "arsys",
+   "name": "Arsys",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-11-28T10:38:26Z",
+   "end": null,
+   "detail": "Actualización de seguridad de WordPress 7.1.5: tus sitios web están protegidos",
+   "components": []
+  },
   {
    "id": "ovhcloud@2026-11-28T10:08:44Z",
    "svc": "ovhcloud",
@@ -2894,5 +3356,5 @@
    "components": []
   }
  ],
- "fingerprint": "5e41682776ef2ce01909d7dd89086f210ab327e8ad71f31b9a25b7fd057c2a4b"
+ "fingerprint": "62a3982a16c8ff50eb7d35b9d86d71cc38e50315425e1bf12a14273cffd5ca43"
 }
