@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-27T18:48:15Z",
+ "generated_at": "2026-11-28T01:50:57Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
-  "alerts_total": 64,
+  "alerts_total": 62,
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 7,
   "kev_7d": 18,
@@ -1162,45 +1162,6 @@
    "pyme": true,
    "kev": false,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-97229",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "GitLab Community Edition and Enterprise Edition: GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
-   "published": "2026-10-29T00:00:00Z",
-   "severity": "high",
-   "summary": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring com…",
-   "cves": [
-    "CVE-2026-97229"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-76418",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software: Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76418",
-   "published": "2026-10-29T00:00:00Z",
-   "severity": "critical",
-   "summary": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BO…",
-   "cves": [
-    "CVE-2026-76418"
-   ],
-   "tags": [
-    "Cisco",
-    "Explotada"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -1214,9 +1175,9 @@
     "Ahmedabad, India - (AMD)",
     "Albuquerque, United States - (ABQ)",
     "Arica, Chile - (ARI)",
-    "Almaty, Kazakhstan - (ALA)",
     "Annaba, Algeria - (AAE)",
-    "Canberra, Australia - (CBR)"
+    "Canberra, Australia - (CBR)",
+    "Belo Horizonte, Brazil - (CNF)"
    ],
    "incidents": [
     {
@@ -1333,7 +1294,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 620,
+   "latency_ms": 377,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1344,7 +1305,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 776,
+   "latency_ms": 719,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1355,7 +1316,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1081,
+   "latency_ms": 765,
    "since": "2026-11-27T00:28:06Z",
    "detail": ""
   },
@@ -1366,7 +1327,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 129,
+   "latency_ms": 94,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1377,7 +1338,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 525,
+   "latency_ms": 545,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1388,7 +1349,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 556,
+   "latency_ms": 388,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1399,7 +1360,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1295,
+   "latency_ms": 837,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1410,7 +1371,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 940,
+   "latency_ms": 519,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1421,7 +1382,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 779,
+   "latency_ms": 498,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -1432,7 +1393,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 262,
+   "latency_ms": 181,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1443,7 +1404,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 167,
+   "latency_ms": 128,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -1454,7 +1415,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 253,
+   "latency_ms": 117,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   }
@@ -1545,5 +1506,5 @@
    "error": null
   }
  ],
- "fingerprint": "065ca2797caf0835fb2d754813d8a6b0ce4edec237b95c8b53c6247619980702"
+ "fingerprint": "cf870842336e8c7a52b578f3f6230d1dcf5af3dd771296e3c3ef2df74d03729d"
 }
