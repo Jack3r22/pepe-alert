@@ -84,6 +84,15 @@ jobs:
           CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
         run: python scripts/build_site.py --out dist
 
+      - name: Crear el proyecto de Cloudflare Pages (solo la primera vez)
+        if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
+        continue-on-error: true  # si ya existe, wrangler falla y se ignora
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create ${{ vars.CF_PAGES_PROJECT }} --production-branch=main
+
       - name: Desplegar en Cloudflare Pages
         if: vars.CF_PAGES_PROJECT != '' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
         uses: cloudflare/wrangler-action@v3
@@ -94,11 +103,13 @@ jobs:
 
   # ── Despliegue en GitHub Pages ───────────────────────────────────────────
   # Requiere activar Pages una vez: Settings → Pages → Source: "GitHub Actions".
+  # Si se usa Cloudflare Pages (variable CF_PAGES_PROJECT), este job no se
+  # ejecuta, para no publicar la misma web en dos sitios (contenido duplicado).
   # Solo despliega cuando cambian los datos o el código (no en cada cron).
   # Los commits del bot no lanzan workflows, por eso el despliegue va aquí.
   deploy-pages:
     needs: update
-    if: needs.update.outputs.changed == 'true' || github.event_name != 'schedule'
+    if: vars.CF_PAGES_PROJECT == '' && (needs.update.outputs.changed == 'true' || github.event_name != 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

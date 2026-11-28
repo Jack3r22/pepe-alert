@@ -9,3 +9,8 @@
 # Los datos cambian cada pocos minutos: que el navegador revalide siempre.
 /data.json
   Cache-Control: no-cache, must-revalidate
+
+# La copia en *.pages.dev no debe indexarse: la URL buena es el dominio propio
+# (SITE_URL). Evita contenido duplicado en Google.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex

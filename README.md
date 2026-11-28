@@ -168,22 +168,35 @@ El cron viene configurado **cada 30 minutos** (unas 1.440 ejecuciones al mes). C
 
 #### Opción A · Cloudflare Pages con Direct Upload desde Actions (recomendada)
 
-El propio workflow sube `public/` a Cloudflare **solo cuando `data.json` cambia** (o cuando cambias el código).
+El propio workflow genera la web (`scripts/build_site.py`) y la sube a Cloudflare **solo cuando `data.json` cambia** (o cuando cambias el código). La primera vez crea el proyecto él solo.
 
 Por qué la recomiendo: Cloudflare Pages conectado a Git hace un *build* en cada push, y el plan gratuito tiene **500 builds al mes**. Con alertas nuevas y cambios de estado puedes pasar de 15–25 commits al día, y llegarías al límite. Los despliegues por Direct Upload no pasan por el sistema de builds de Cloudflare. Aun así, revisa la [página de límites de Pages](https://developers.cloudflare.com/pages/platform/limits/) por si cambian las condiciones.
 
-1. En Cloudflare: **Workers & Pages → Create → Pages → Upload assets**, ponle un nombre (p. ej. `pulso-it`) y sube la carpeta `public/` una vez para crear el proyecto. También puedes hacerlo por consola:
-
-   ```bash
-   npx wrangler pages project create pulso-it --production-branch=main
-   ```
-
-2. Crea un API token: **My Profile → API Tokens → Create Token → Custom token** con el permiso **Account · Cloudflare Pages · Edit**.
-3. Copia tu **Account ID** (aparece en la portada del dashboard, columna derecha).
-4. En GitHub, **Settings → Secrets and variables → Actions**:
+1. Crea un API token: **My Profile → API Tokens → Create Token → Custom token** con el permiso **Account · Cloudflare Pages · Edit** (solo ese).
+2. Copia tu **Account ID** (aparece en la portada del dashboard, columna derecha, o en **Workers & Pages**).
+3. En GitHub, **Settings → Secrets and variables → Actions**:
    - *Secrets*: `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`.
-   - *Variables*: `CF_PAGES_PROJECT` = `pulso-it`.
-5. Ejecuta el workflow a mano. La web quedará en `https://pulso-it.pages.dev`.
+   - *Variables*: `CF_PAGES_PROJECT` = `pulso-it` y `SITE_URL` = la URL final con barra al final (p. ej. `https://pulsoit.tudominio.com/`).
+4. **Actions → "Actualizar datos del panel" → Run workflow**. La web queda en `https://pulso-it.pages.dev`.
+
+Con `CF_PAGES_PROJECT` definida, el job de GitHub Pages deja de ejecutarse. Si lo tenías activo, desactívalo en **Settings → Pages** para no tener la web publicada en dos sitios.
+
+**Dominio propio** (por ejemplo, un subdominio de un dominio que ya tengas en Cloudflare):
+
+1. **Workers & Pages → pulso-it → Custom domains → Set up a custom domain** y escribe el subdominio. Si el dominio está en Cloudflare, el registro DNS (CNAME a `pulso-it.pages.dev`) se crea solo. Si no, créalo tú en tu proveedor de DNS.
+2. Espera a que el certificado aparezca como **Active** (unos minutos).
+3. Comprueba que `SITE_URL` coincide exactamente con ese subdominio y relanza el workflow, para que `canonical`, `sitemap.xml` y Open Graph lo usen.
+
+La copia en `*.pages.dev` sigue funcionando, pero `public/_headers` le añade `X-Robots-Tag: noindex` para que Google solo indexe tu dominio.
+
+**Indexar en Google:**
+
+1. En [Search Console](https://search.google.com/search-console) añade una propiedad de tipo **Dominio** con tu dominio raíz. Cubre todos los subdominios y se verifica con un registro TXT. Si el dominio está en Cloudflare, Search Console ofrece verificarlo automáticamente.
+2. En **Sitemaps** envía `https://TU_SUBDOMINIO/sitemap.xml`.
+3. En **Inspección de URLs** pega la portada y pulsa **Solicitar indexación**. Haz lo mismo con dos o tres páginas de `estado/` (por ejemplo, Microsoft 365 o IONOS).
+4. La primera indexación suele tardar entre unos días y un par de semanas. El informe **Rendimiento** de Search Console te dirá por qué búsquedas apareces.
+
+**Ver las visitas:** en **Workers & Pages → pulso-it → Metrics → Web Analytics** pulsa **Enable**. Cloudflare inyecta el script automáticamente en cada despliegue, sin cookies, y no hace falta la variable `CF_ANALYTICS_TOKEN`.
 
 #### Opción B · Cloudflare Pages conectado a Git (la más sencilla)
 
