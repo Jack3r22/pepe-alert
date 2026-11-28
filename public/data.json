@@ -8,12 +8,12 @@
   "Acceso remoto y RMM",
   "Colaboración y desarrollo"
  ],
- "generated_at": "2026-11-28T09:13:37Z",
+ "generated_at": "2026-11-28T09:17:49Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
-  "alerts_total": 121,
+  "alerts_total": 83,
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 11,
   "kev_7d": 18,
@@ -658,28 +658,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:8c171e133dd79325",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "NGINX vulnerabilities",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
-   "published": "2026-11-20T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.1 CVE-2026-123007 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.9.5 - 1.30.6.CVE-2026-123633 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.19.7 - 1.30.6.CVE-2026-121810 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.25.0 - 1.30.6.CVE-2026-123634 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.…",
-   "cves": [
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "tags": [
-    "nginx"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-sophos:f99694d49b9e706e",
    "source_id": "psirt-sophos",
    "source": "Sophos · Avisos de seguridad",
@@ -795,23 +773,6 @@
    ],
    "pyme": true,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:0a4e345faf9e78e1",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Java4Shell Vulnerability - CVE-2026-114938",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
-   "published": "2026-11-18T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.1 CVE-2026-114938Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3.…",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -1033,78 +994,10 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:7c9b097279629d28",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper certificate validation in RADIUS protocol",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-247",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.5 An Improper Certificate Validation vulnerability [CWE-295] in FortiSASE Sovereign, FortiManager, Fortianalyzer, FortiManager Cloud and FortiAnalyzer Cloud RADIUS protocol may allow a MITM attacker to impersonate the radius server via a rogue RADIUS server. Revised on 2026-11-24 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:606ff32dee2eb6e0",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in a template engine i",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-225",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.4 An Improper Neutralization of Special Elements Used in a Template Engine vulnerability [CWE-1336] in FortiManager and FortiManager Cloud may allow a low privileged Device Manager admin to obtain super admin privilege on managed FortiGates via injecting malicious commands. Revised on 2026-11-24 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:f5915e73d75ea8a3",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an OS command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-246",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability (CWE-78) in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud system-ha plugin may allow an authenticated attacker to execute unauthorized commands via a crafted HTTP request. Revised on 2026-11-24 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:5e0d01c5146e4eff",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an SQL command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-221",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.8 An improper neutralization of special elements used in an SQL Command ('SQL Injection') vulnerability [CWE-89] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager and FortiManager Cloud may allow an authenticated attacker to execute unauthorized code or commands via crafted JSON-RPC requests. Revised on 2026-11-24 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-fortinet:1950601a212e9d7a",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Unauthenticated adjacent command execution via HA",
+   "title": "FortiOS: Unauthenticated adjacent command execution via HA",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-273",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1121,7 +1014,7 @@
    "id": "psirt-fortinet:71b0c32dec7a1b6e",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Numeric truncation error",
+   "title": "FortiOS, FortiSASE: Numeric truncation error",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-268",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1135,59 +1028,10 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:197cc527b68bc8c6",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "SSLVPN Improper Certificate Validation",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-193",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.7 An improper certificate validation vulnerability [CWE-295] in FortiOS SSLVPN may allow a remote and unauthenticated attacker to perform a Man-in-the-Middle attack on the communication channel between the SSLVPN web portal and the backend destination website. Revised on 2026-11-12 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:a6ac3bf529d79f94",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Allocation of resources without limits or throttling in fastapi",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-258",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.5 An Allocation of Resources Without Limits or Throttling vulnerability [CWE-770] in FortiAuthenticator may allow an unauthenticated attacker to exhaust system resources, potentially resulting in a denial of service (DoS). Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:fe0eff567231c413",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Arbitrary file write and delete in JSON API",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-190",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.3 An improper limitation of a pathname to a restricted directory ('Path Traversal') vulnerability [CWE-22] in FortiManager and FortiAnalyzer API may allow an authenticated attacker whose profile only has read permission to write and delete files from the underlying filesystem via crafted HTTP or HTTPs requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-fortinet:6cae00c8cdf85ac2",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Authentication bypass",
+   "title": "FortiAuthenticator: Authentication bypass",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-271",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1202,7 +1046,7 @@
    "id": "psirt-fortinet:e46783521108e90b",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Authentication bypass by primary weakness",
+   "title": "FortiOS, FortiSASE: Authentication bypass by primary weakness",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-267",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1216,44 +1060,10 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:259b98ef7a7752f2",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Authentication bypass by spoofing",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-229",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.2 An authentication bypass by spoofing vulnerability (CWE-290) in FortiAnalyzer, FortiAnalyzer Cloud, FortiAnalyzer-BigData, FortiManager, FortiManager Cloud, FortiSASE-Sovereign fortilogd may allow an attacker to disrupt the HA state. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:35bdc28ba72fec5e",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Authorization bypass through user-controlled key",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-235",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.2 An Authorization Bypass Through User-Controlled Key vulnerability [CWE-639] in FortiManager may allow a remote authenticated attacker with admin permission to elevate their privileges to root via crafted HTTP requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-fortinet:8b340288ec21e55e",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Authorization bypass through user-controlled key",
+   "title": "FortiMail: Authorization bypass through user-controlled key",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-208",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1267,61 +1077,10 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:c271eef02f1aa53c",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Authorization bypass through user-controlled key",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-204",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.1 An Authorization Bypass Through User-Controlled Key vulnerability [CWE-639] in FortiMail may allow an authenticated remote attacker to delete arbitrary directories as root, or to access or delete other users' calendar and mailbox data across tenant domains, via crafted HTTP requests to the webmail and administrative interfaces. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:63973d620d3e41bc",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Authorization bypass through user-controlled key",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-211",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.5 An Authorization Bypass Through User-Controlled Key vulnerability [CWE-639] in FortiMail may allow an unauthenticated attacker to release or delete quarantined messages for arbitrary mailboxes via a crafted quarantine release request. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:89818b66d53639e1",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Authorization bypass through user-controlled key in GUI",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-228",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.7 An Authorization Bypass Through User-Controlled Key vulnerability [cwe-639] in FortiManager, FortiManager Cloud and FortiSase-Sovereign GUI may allow an authenticated attacker to execute commands outside of the expected scope via specially crafted HTTP request. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-fortinet:6e512442d6adaa00",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Authorization bypass through user-controlled key in dmserver",
+   "title": "FortiManager, FortiAnalyzer: Authorization bypass through user-controlled key in dmserver",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-244",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1338,7 +1097,7 @@
    "id": "psirt-fortinet:5afe2fbf8ce5dfba",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "FGFM elevation before registration password is verified",
+   "title": "FortiManager: FGFM elevation before registration password is verified",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-275",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1352,112 +1111,10 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:07079c61743d4af0",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Heap-based buffer overflow",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-232",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 A Heap-based Buffer Overflow vulnerability [CWE-122] in FortiManager, FortiManager Cloud, FortiAnalyzer and FortiAnalyzer Cloud may allow an authenticated administrator to execute unauthorized code or commands or cause a denial of service via specially crafted JSON-RPC requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:e17864e7f5efa316",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Heap-based buffer overflow",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-223",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 A Heap-based Buffer Overflow vulnerability [CWE-122] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud may allow an authenticated attacker with admin privileges to execute unauthorized code or commands via a crafted request. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:0ded75ff9f4677b5",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper authentication in releasecontrol",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-212",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.2 An Improper Authentication vulnerability [CWE-287] in FortiMail may allow an unauthenticated attacker to escalate privileges and release or delete quarantined messages for arbitrary mailboxes via a crafted quarantine release requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:7e8895bdc613b436",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper control of generation of code",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-230",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 A Code Injection vulnerability [CWE-94] in FortiManager, FortiManager Cloud, FortiAnalyzer and FortiAnalyzer Cloud may allow an authenticated administrator to execute unauthorized code or commands via specially crafted requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:1d92b3ece0bbe48e",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper control of generation of code in GUI",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-227",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An Improper Control of Generation of Code ('Code Injection') vulnerability [CWE-94] and a Buffer Copy without Checking Size of Input ('Classic Buffer Overflow') vulnerability [CWE-120] in FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud may allow a remote authenticated attacker to execute unauthorized code or commands via crafted HTTP requests. Revised on…",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:f49d6199c051e2ff",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper limitation of a pathname to a restricted directory",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-237",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An Improper Limitation of a Pathname to a Restricted Directory vulnerability [CWE-22] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud may allow an authenticated attacker with admin privileges to execute unauthorized code or commands via crafted requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-fortinet:82c8b572835df661",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Improper limitation of a pathname to a restricted directory",
+   "title": "FortiMail: Improper limitation of a pathname to a restricted directory",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-199",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
@@ -1471,312 +1128,14 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:6f930802dd3592d9",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper limitation of a pathname to a restricted directory",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-236",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An External Control of File Name or Path vulnerability [CWE-22] and an Improper Neutralization of Special Elements vulnerability [CWE-74] in FortiManager, FortiManager Cloud, FortiAnalyzer, and FortiAnalyzer Cloud may allow an authenticated administrator to read or write arbitrary files or execute unauthorized code or commands via specially crafted requests to the GUI. Revised o…",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:b4510af3645de8e4",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper limitation of a pathname to a restricted directory",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-205",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.5 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability [CWE-22] in FortiMai may allow an unauthenticated attacker to execute unauthorized commands via crafted requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:f9b2879d2a84da5b",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper limitation of a pathname to a restricted directory in apache_mod",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-250",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 A Path Traversal vulnerability [CWE-22] in FortiManager, FortiManager Cloud, FortiAnalyzer and FortiAnalyzer Cloud may allow an authenticated administrator to write arbitrary files via a specially crafted archive. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:96b6ed63f1914e95",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of argument delimiters in a command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-239",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An Improper Neutralization of Argument Delimiters in a Command ('Argument Injection') vulnerability[CWE-88] in FortiManager,FortiAnalyzer, FortiManager Cloud, FortiAnalyzer Cloud may allow an authenticated privileged admin user to execute unauthorized code or commands. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:ffb994189fb5055d",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements in output used by a downstream component in sshd",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-269",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.4 A Path Traversal vulnerability [cwe-24] in FortiOS, FortiSASE and FortiPam ssh daemon may allow an unauthenticated attacker to bypass authentication via specially crafted credentials. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:ef9fee20f117d57e",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in a command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-218",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.6 An Improper Neutralization of Argument Delimiters in a Command ('Argument Injection') [CWE-88] in FortiMail may allow an authenticated remote attacker with domain admin or admin privileges to delete users of other tenant domains on a paired FortiAuthenticator, execute arbitrary code as root or arbitrary CLI commands, and read or write arbitrary files as root via crafted HTTP req…",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:5a01a78ec38b9c33",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in a template engine",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-249",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 A Server-Side Template Injection vulnerability [CWE-1336] in FortiManager, FortiManager Cloud, FortiAnalyzer and FortiAnalyzer Cloud may allow an authenticated attacker with restricted privileges to execute unauthorized code or commands via a specially crafted request. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:e73d5044541d4202",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in a template engine in fortisoc",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-220",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 A Use of Externally-Controlled Format String [CWE-134] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud API may allow an authenticated attacker to execute unauthorized commands via specially crafted HTTP request Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:5fd488adae23e2ea",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an OS command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-198",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An improper neutralization of special elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] in FortiMail, FortiRecorder may allow an authenticated privileged attacker to execute unauthorized code or commands via a specifically crafted archive account configuration. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:2da3e5cf0541d86e",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an OS command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-197",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An Improper Neutralization of Special Elements used in an OS Command (“OS Command Injection”) vulnerability [CWE-78] in FortiMail may allow an authenticated administrator with system-time read-write access to execute unauthorized code or commands as root. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:d5e0cfde7f5d5622",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an OS command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-241",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An improper neutralization of special elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager and FortiManager Cloud may allow an authenticated privileged attacker to execute unauthorized code or commands via crafted report schedule name. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:464c40fe6b7a8466",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an OS command in webmail",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-196",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.8 An improper neutralization of special elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] in FortiMail, FortiRecorder and FortiVoice may allow an authenticated attacker to execute unauthorized code or commands via specifically crafted HTTP requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:b345ec1c92333ae2",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an SQL command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-233",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.1 An SQL Injection vulnerability [CWE-89] in FortiManager, FortiManager Cloud, FortiAnalyzer, FortiAnalyzer Cloud may allow an authenticated attacker to execute unauthorized SQL commands via specially crafted requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:1b48abdafaf81de4",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an SQL command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-256",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.8 An Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')[CWE-89] in FortiAuthenticator may allow an authenticated attacker to execute unauthorized SQL commands on the underlying database. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-fortinet:d88fbddcf2c8a7fa",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an SQL command",
+   "title": "FortiMail: Improper neutralization of special elements used in an SQL command",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-216",
    "published": "2026-11-10T07:00:00Z",
    "severity": "critical",
    "summary": "CVSSv3 Score: 9.4 An Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability [CWE-89] in FortiMail may allow an unauthenticated attacker to execute unauthorized code or commands via crafted requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:d3097e32d3dd536d",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an SQL command in collectoragent",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-266",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.3 An improper neutralization of special elements used in an sql command ('sql injection')[CWE-89] vulnerability may allow an authenticated attacker to execute unauthorized code or commands via http requests Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:0abfffdf62567699",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an ldap query",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-255",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 8.2 An Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection')[CWE-90] in FortiAuthenticator may allow an authenticated attacker to bypass authentication. Successful exploitation requires either a malicious/compromised upstream IdP, or an IdP configuration that allows the user to control the NameID (or the SAML attribute used as the username). Revised on…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:1fd85aacc194fcab",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an os command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-224",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An OS Command Injection vulnerability [CWE-78] in FortiManager, FortiManager Cloud, FortiAnalyzer and FortiAnalyzer Cloud may allow an authenticated administrator to execute unauthorized code or commands via specially crafted requests Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:9b87bc0836c4f5bb",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "Improper neutralization of special elements used in an os command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-210",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "high",
-   "summary": "CVSSv3 Score: 7.2 An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] in FortiMail may allow an authenticated administrator to execute unauthorized code or commands as root via specially crafted HTTP requests. Revised on 2026-11-10 00:00:00",
    "cves": [],
    "tags": [
     "Fortinet"
@@ -2880,7 +2239,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 703,
+   "latency_ms": 555,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2891,7 +2250,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1008,
+   "latency_ms": 822,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2902,7 +2261,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 669,
+   "latency_ms": 1114,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2913,7 +2272,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1052,
+   "latency_ms": 1031,
    "since": "2026-11-27T00:28:06Z",
    "detail": ""
   },
@@ -2924,7 +2283,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 589,
+   "latency_ms": 449,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -2935,7 +2294,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 733,
+   "latency_ms": 611,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2946,7 +2305,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 326,
+   "latency_ms": 313,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -2957,7 +2316,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 492,
+   "latency_ms": 503,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2968,7 +2327,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1258,
+   "latency_ms": 1204,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2979,7 +2338,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 722,
+   "latency_ms": 718,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -2990,7 +2349,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1018,
+   "latency_ms": 990,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -3001,7 +2360,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1212,
+   "latency_ms": 486,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -3012,7 +2371,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 376,
+   "latency_ms": 140,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -3023,7 +2382,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 121,
    "since": "2026-11-24T21:02:02Z",
    "detail": ""
   },
@@ -3034,7 +2393,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 142,
+   "latency_ms": 127,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -3045,7 +2404,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 118,
+   "latency_ms": 49,
    "since": "2026-11-28T09:11:08Z",
    "detail": ""
   },
@@ -3056,7 +2415,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 182,
+   "latency_ms": 150,
    "since": "2026-11-24T21:02:03Z",
    "detail": ""
   },
@@ -3067,7 +2426,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 824,
+   "latency_ms": 675,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -3078,7 +2437,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 972,
+   "latency_ms": 770,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -3089,7 +2448,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 539,
+   "latency_ms": 718,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -3100,7 +2459,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 703,
+   "latency_ms": 600,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   },
@@ -3111,7 +2470,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1168,
+   "latency_ms": 1266,
    "since": "2026-11-28T09:11:09Z",
    "detail": ""
   }
@@ -3121,8 +2480,8 @@
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=60)",
-   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 2,
    "failing_since": "2026-11-28T09:13:37Z",
    "transient": true
   },
@@ -3130,8 +2489,8 @@
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=60)",
-   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 2,
    "failing_since": "2026-11-28T09:13:37Z",
    "transient": true
   },
@@ -3424,5 +2783,5 @@
    "transient": false
   }
  ],
- "fingerprint": "20e30181ec5a83633e9c4a8c7b3ab02f3f4163e302ddfb1b24be5c02a9191363"
+ "fingerprint": "042d1e980e49e7f4c83523c59ab767b2afc97cd54d689a286a0e7864aaff04a5"
 }
