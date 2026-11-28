@@ -1006,6 +1006,56 @@
     writeLS(LS.notifiedCves, [...new Set([...(seen || []), ...fresh.map((a) => a.id)])].slice(-400));
   }
 
+  // ── Avisos por correo ─────────────────────────────────────────────────────
+  // El formulario solo existe si el despliegue tiene configurados el responsable del
+  // tratamiento y el contacto (build_site.py añade <meta name="pulso:email" content="on">).
+  const EMAIL_ON = document.querySelector('meta[name="pulso:email"]')?.content === 'on';
+
+  function renderEmailForm() {
+    if (!EMAIL_ON) return;
+    $('email-form').classList.remove('hidden');
+    const nS = stack.services.size, nT = stack.tags.size;
+    $('email-scope').textContent = nS || nT
+      ? `Recibirás por correo los cambios de tu Mi Stack: ${nS ? `${nS} servicio(s)` : 'todos los servicios'} y ${nT ? `${nT} fabricante(s)` : 'todos los CVE críticos'}. Para cambiarlo, edita Mi Stack y vuelve a suscribirte.`
+      : 'No tienes Mi Stack configurado: recibirás avisos de todos los servicios y de todos los CVE críticos. Puedes configurarlo antes con el botón Mi Stack.';
+  }
+
+  function emailMsg(text, kind) {
+    const el = $('email-msg');
+    el.textContent = text;
+    el.className = `rounded-md px-3 py-2 text-sm ${kind === 'ok'
+      ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+      : 'bg-red-500/10 text-red-700 dark:text-red-300'}`;
+  }
+
+  async function submitEmail(e) {
+    e.preventDefault();
+    const email = $('email-address').value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { emailMsg('Escribe un correo válido.', 'error'); return; }
+    if (!$('email-consent').checked) { emailMsg('Tienes que aceptar la política de privacidad.', 'error'); return; }
+    const prefs = { down: $('e-down').checked, recovered: $('e-recovered').checked, cve: $('e-cve').checked };
+    if (!prefs.down && !prefs.cve) { emailMsg('Elige al menos caídas o CVE críticos.', 'error'); return; }
+    const btn = $('email-submit');
+    btn.disabled = true;
+    try {
+      const res = await fetch('api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email, consent: true, prefs, website: $('email-website').value,
+          services: [...stack.services], tags: [...stack.tags],
+        }),
+      });
+      const body = await res.json().catch(() => ({}));
+      emailMsg(body.message || body.error || `Error ${res.status}`, res.ok && body.ok ? 'ok' : 'error');
+      if (res.ok && body.ok) $('email-address').value = '';
+    } catch {
+      emailMsg('No se pudo conectar. Comprueba tu conexión e inténtalo de nuevo.', 'error');
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
   // ── Filtros y eventos ─────────────────────────────────────────────────────
   function saveFilters() { writeLS(LS.filters, { ...filters, q: '' }); }
 
@@ -1041,7 +1091,8 @@
     $('stack-clear').addEventListener('click', () => { draft.services.clear(); draft.tags.clear(); renderStackDialog(); });
 
     // Avisos de escritorio
-    $('btn-notify').addEventListener('click', () => { renderNotifyDialog(); $('notify-dialog').showModal(); });
+    $('btn-notify').addEventListener('click', () => { renderNotifyDialog(); renderEmailForm(); $('notify-dialog').showModal(); });
+    $('email-form').addEventListener('submit', submitEmail);
     $('notify-toggle').addEventListener('click', toggleNotifications);
     $('notify-test').addEventListener('click', () => notify('Prueba de Pulso IT', 'Así se verán los avisos de caídas y CVE críticos.', null, 'test'));
     for (const k of ['down', 'degraded', 'recovered', 'cve']) {

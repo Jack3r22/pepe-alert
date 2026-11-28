@@ -1,0 +1,43 @@
+name: Correo de confirmación
+
+# Lo lanza el Worker de Cloudflare cuando alguien se suscribe en la web.
+# El "id" es una huella opaca: el correo nunca aparece en el repositorio ni en los logs.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Acción (confirmar)"
+        required: true
+        default: "confirmar"
+      id:
+        description: "Identificador opaco del alta pendiente"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mail-${{ inputs.id }}
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - run: pip install -r scripts/requirements.txt
+      - name: Enviar correo de confirmación
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ vars.SMTP_FROM }}
+          PULSO_API_TOKEN: ${{ secrets.PULSO_API_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          ID: ${{ inputs.id }}
+        run: python scripts/mailer.py confirmar --id "$ID"

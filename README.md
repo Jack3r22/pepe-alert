@@ -244,6 +244,34 @@ Por consola es equivalente: `cd cron-worker && npx wrangler deploy && npx wrangl
 
 Las ejecuciones lanzadas por el Worker solo despliegan la web si cambian los datos. La cabecera de la web muestra **"Comprobado: hace X min"** (consulta la última ejecución del workflow en la API pública de GitHub) y avisa si pasa más de hora y media sin comprobar o si la última ejecución falló.
 
+## Avisos por correo
+
+Cualquier visitante puede suscribirse desde la campana del panel: recibe por correo los cambios de **su Mi Stack** (caídas, recuperaciones y CVE críticos nuevos).
+
+**Cómo funciona**
+- El Worker (`cron-worker/worker.js`) atiende `pulsoit.galgo-node.win/api/*` y guarda las suscripciones en Cloudflare KV (`pulso-it-suscripciones`). **Los correos nunca se guardan en el repositorio**, que es público.
+- Doble confirmación: el alta queda pendiente hasta que la persona pulsa el botón del correo de confirmación. Si no confirma, se borra a las 48 h.
+- Los correos los envía GitHub Actions por SMTP con Google Workspace: `mail.yml` manda la confirmación y el workflow de actualización manda los avisos cuando cambian los datos. Ningún log muestra direcciones.
+- Los enlaces de confirmar y de darse de baja llevan a `/suscripcion/`, que actúa con un botón. Así los escáneres de enlaces del correo no confirman ni dan de baja por su cuenta. Cada aviso lleva además la cabecera `List-Unsubscribe` para darse de baja con un clic desde Gmail u Outlook.
+- Protección antiabuso: máximo 5 altas por IP y hora, 3 correos de confirmación por dirección y día, y un campo trampa para bots.
+- Las llamadas de máquina (GitHub Actions y la baja con un clic) usan la URL `workers.dev` del Worker, porque el Bot Fight Mode de la zona bloquea los clientes automáticos.
+
+**Configuración**
+
+| Dónde | Nombre | Valor |
+|---|---|---|
+| GitHub · Secret | `SMTP_USER` | Cuenta de Google Workspace que envía, p. ej. `alertas@tudominio` |
+| GitHub · Secret | `SMTP_PASSWORD` | Contraseña de aplicación de esa cuenta (requiere verificación en dos pasos) |
+| GitHub · Secret | `PULSO_API_TOKEN` | Token aleatorio, p. ej. `openssl rand -hex 32` |
+| Worker · Secret | `INTERNAL_TOKEN` | El mismo valor que `PULSO_API_TOKEN` |
+| GitHub · Variable | `PRIVACY_OWNER` | Nombre del responsable del tratamiento |
+| GitHub · Variable | `PRIVACY_CONTACT` | Correo de contacto para ejercer los derechos |
+| GitHub · Variable | `SMTP_FROM` (opcional) | Remitente, p. ej. `Pulso IT <alertas@tudominio>` |
+
+**El formulario no aparece hasta que existen `PRIVACY_OWNER` y `PRIVACY_CONTACT`**, porque la página `/privacidad/` los necesita. Revisa el texto de esa página (`privacy_page` en `scripts/build_site.py`) con tu asesor si lo necesitas: como titular de la web, el responsable del tratamiento eres tú.
+
+Google Workspace permite unos 2.000 correos al día por cuenta. Si un día hay muchos más suscriptores, conviene pasar a un servicio de envío como Resend o Amazon SES.
+
 ## SEO, analítica y Search Console
 
 ### Qué hace el despliegue

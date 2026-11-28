@@ -49,6 +49,9 @@ jobs:
       - name: Dependencias
         run: pip install -r scripts/requirements.txt
 
+      - name: Guardar la versión anterior de los datos (para los avisos por correo)
+        run: cp public/data.json /tmp/prev-data.json
+
       - name: Generar public/data.json
         env:
           # Comprobaciones HTTP propias (opcional): Settings → Secrets and variables → Actions → Variables
@@ -77,6 +80,17 @@ jobs:
           done
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
+      - name: Avisos por correo a los suscriptores
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true  # un fallo de correo no debe impedir el despliegue
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ vars.SMTP_FROM }}
+          PULSO_API_TOKEN: ${{ secrets.PULSO_API_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/mailer.py avisos --prev /tmp/prev-data.json --new public/data.json
+
       # ── Despliegue OPCIONAL en Cloudflare Pages vía Direct Upload ──────────
       # Solo se activa si defines la variable CF_PAGES_PROJECT y los secrets
       # CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID (ver README, opción A).
@@ -87,6 +101,9 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+          # Responsable y contacto de la política de privacidad: activan el formulario de avisos por correo
+          PRIVACY_OWNER: ${{ vars.PRIVACY_OWNER }}
+          PRIVACY_CONTACT: ${{ vars.PRIVACY_CONTACT }}
         run: python scripts/build_site.py --out dist
 
       - name: Crear el proyecto de Cloudflare Pages (solo la primera vez)
@@ -136,6 +153,9 @@ jobs:
           # Opcionales (Settings → Secrets and variables → Actions → Variables)
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+          # Responsable y contacto de la política de privacidad: activan el formulario de avisos por correo
+          PRIVACY_OWNER: ${{ vars.PRIVACY_OWNER }}
+          PRIVACY_CONTACT: ${{ vars.PRIVACY_CONTACT }}
         run: python3 scripts/build_site.py --out dist
       - name: Empaquetar la web
         uses: actions/upload-pages-artifact@v3

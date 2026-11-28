@@ -112,8 +112,105 @@ def asset_version(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()[:10] if path.exists() else "0"
 
 
+def privacy_ready() -> bool:
+    return bool(os.environ.get("PRIVACY_OWNER", "").strip() and os.environ.get("PRIVACY_CONTACT", "").strip())
+
+
+def privacy_page(site: str, css_ok: bool, extras: str) -> str:
+    owner = esc(os.environ.get("PRIVACY_OWNER", "").strip() or "[pendiente: nombre del responsable]")
+    contact = esc(os.environ.get("PRIVACY_CONTACT", "").strip() or "[pendiente: correo de contacto]")
+    p = 'class="text-sm leading-relaxed text-slate-300"'
+    h2 = 'class="mt-6 text-base font-semibold"'
+    body = f"""    <section class="space-y-2">
+      <h1 class="text-2xl font-semibold tracking-tight">Política de privacidad</h1>
+      <p class="text-sm text-slate-400">Versión del 28/11/2026. Se aplica a los avisos por correo de {BRAND}.</p>
+      <h2 {h2}>Responsable del tratamiento</h2>
+      <p {p}>{owner}. Contacto: {contact}.</p>
+      <h2 {h2}>Qué datos tratamos y para qué</h2>
+      <p {p}>Si te suscribes a los avisos por correo, guardamos tu dirección de correo, los servicios y fabricantes que eliges (tu «Mi Stack»),
+      los tipos de aviso que quieres recibir, las fechas de alta y confirmación y la versión de esta política que aceptaste.
+      Los usamos únicamente para enviarte avisos de caídas, recuperaciones y vulnerabilidades críticas que afecten a lo que has elegido.
+      No los usamos para publicidad ni los cedemos a terceros.</p>
+      <p {p}>Para evitar abusos del formulario, durante una hora guardamos una huella cifrada (no reversible) de la IP desde la que te suscribes.
+      No guardamos la IP en claro.</p>
+      <h2 {h2}>Base legal</h2>
+      <p {p}>Tu consentimiento (artículo 6.1.a del RGPD), que confirmas con el enlace que te enviamos por correo (doble confirmación).
+      Puedes retirarlo en cualquier momento con el enlace de baja de cualquier aviso.</p>
+      <h2 {h2}>Cuánto tiempo los conservamos</h2>
+      <p {p}>Hasta que te des de baja: en ese momento se borran tu correo y tus preferencias. Las altas que no se confirman se borran
+      automáticamente a las 48 horas.</p>
+      <h2 {h2}>Proveedores que intervienen</h2>
+      <p {p}>Cloudflare (alojamiento de la web y almacenamiento de las suscripciones), Google (envío de los correos con Google Workspace)
+      y GitHub (ejecución de los procesos automáticos que generan los avisos). Actúan como encargados del tratamiento. Algunos pueden tratar
+      datos fuera del Espacio Económico Europeo, en particular en Estados Unidos, con las garantías del Marco de Privacidad de Datos UE-EE. UU.
+      y las cláusulas contractuales tipo de la Comisión Europea.</p>
+      <h2 {h2}>Tus derechos</h2>
+      <p {p}>Puedes pedir el acceso, la rectificación, la supresión, la limitación, la oposición o la portabilidad de tus datos escribiendo a {contact}.
+      También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (aepd.es).</p>
+      <h2 {h2}>Cookies y almacenamiento local</h2>
+      <p {p}>{BRAND} no usa cookies propias de publicidad ni de seguimiento. Tus preferencias del panel (Mi Stack, filtros, tema) se guardan
+      solo en tu navegador (localStorage). La analítica de visitas de Cloudflare no usa cookies. Cloudflare puede usar cookies técnicas
+      de seguridad para proteger la web frente a bots.</p>
+    </section>"""
+    return page_shell(title=f"Política de privacidad | {BRAND}", description=f"Política de privacidad de los avisos por correo de {BRAND}.",
+                      canonical=f"{site}privacidad/" if site else "", site=site, depth="../", css_ok=css_ok, body=body,
+                      jsonld={"@context": "https://schema.org", "@type": "WebPage", "name": "Política de privacidad"}, extras=extras)
+
+
+def subscription_page(site: str, css_ok: bool, extras: str) -> str:
+    """Página de confirmación y baja. Actúa con un botón (POST), no al abrir el enlace,
+    para que los escáneres de enlaces del correo no confirmen ni den de baja por su cuenta."""
+    body = """    <section class="space-y-4 py-6">
+      <h1 id="sub-title" class="text-2xl font-semibold tracking-tight">Avisos por correo</h1>
+      <p id="sub-text" class="text-slate-300">Cargando…</p>
+      <button id="sub-btn" type="button" class="hidden rounded-md bg-sky-600 px-4 py-2 font-medium text-white hover:bg-sky-500 disabled:opacity-50"></button>
+      <p id="sub-result" class="hidden rounded-md px-3 py-2"></p>
+      <p><a class="text-sky-400 hover:underline" href="../">Volver al panel</a></p>
+    </section>
+    <script>
+    (() => {
+      const q = new URLSearchParams(location.search);
+      const action = q.get('accion'), token = q.get('t');
+      const $ = (id) => document.getElementById(id);
+      const conf = {
+        confirmar: { title: 'Confirmar suscripción', text: 'Pulsa el botón para empezar a recibir los avisos de tu stack por correo.', btn: 'Confirmar suscripción', api: '../api/confirm' },
+        baja: { title: 'Darte de baja', text: 'Pulsa el botón para dejar de recibir avisos. Se borrarán tu correo y tus preferencias.', btn: 'Darme de baja', api: '../api/unsubscribe' },
+      }[action];
+      if (!conf || !token) { $('sub-text').textContent = 'Este enlace no es válido. Si querías suscribirte, hazlo desde el icono de la campana del panel.'; return; }
+      $('sub-title').textContent = conf.title;
+      $('sub-text').textContent = conf.text;
+      const btn = $('sub-btn');
+      btn.textContent = conf.btn;
+      btn.classList.remove('hidden');
+      btn.addEventListener('click', async () => {
+        btn.disabled = true;
+        const out = $('sub-result');
+        try {
+          const res = await fetch(conf.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ t: token }) });
+          const body = await res.json().catch(() => ({}));
+          out.textContent = body.message || body.error || ('Error ' + res.status);
+          out.className = 'rounded-md px-3 py-2 ' + (res.ok && body.ok ? 'bg-emerald-500/10 text-emerald-300' : 'bg-red-500/10 text-red-300');
+          if (res.ok && body.ok) btn.classList.add('hidden'); else btn.disabled = false;
+        } catch {
+          out.textContent = 'No se pudo conectar. Inténtalo de nuevo.';
+          out.className = 'rounded-md bg-red-500/10 px-3 py-2 text-red-300';
+          btn.disabled = false;
+        }
+      });
+    })();
+    </script>"""
+    html_page = page_shell(title=f"Avisos por correo | {BRAND}", description="Confirmar o cancelar la suscripción a los avisos por correo.",
+                           canonical="", site=site, depth="../", css_ok=css_ok, body=body,
+                           jsonld={"@context": "https://schema.org", "@type": "WebPage"}, extras=extras)
+    return html_page.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
+
+
 def head_extras() -> str:
     parts = []
+    # Avisos por correo: el formulario solo se muestra si hay responsable y contacto
+    # para la política de privacidad.
+    if privacy_ready():
+        parts.append('<meta name="pulso:email" content="on">')
     # Repositorio del workflow: la web consulta su última ejecución ("Comprobado hace X").
     if repo := os.environ.get("GITHUB_REPOSITORY", "").strip():
         parts.append(f'<meta name="pulso:repo" content="{esc(repo)}">')
@@ -344,6 +441,11 @@ def main() -> int:
         (out / path / "index.html").write_text(page, encoding="utf-8")
         paths.append(path)
 
+    # Privacidad y suscripción
+    for path, page in (("privacidad/", privacy_page(site, css_ok, extras)), ("suscripcion/", subscription_page(site, css_ok, extras))):
+        (out / path).mkdir(parents=True, exist_ok=True)
+        (out / path / "index.html").write_text(page, encoding="utf-8")
+
     # 404
     body404 = """    <section class="space-y-3 py-10 text-center"><h1 class="text-2xl font-semibold">Página no encontrada</h1>
       <p class="text-slate-400">Puede que ese servicio ya no se vigile.</p>
@@ -357,7 +459,7 @@ def main() -> int:
     # sitemap y robots
     lastmod = (data.get("generated_at") or "")[:10]
     if site:
-        urls = [(site, "1.0")] + [(f"{site}{p}", "0.7") for p in paths]
+        urls = [(site, "1.0")] + [(f"{site}{p}", "0.7") for p in paths] + [(f"{site}privacidad/", "0.2")]
         sitemap = "\n".join(f"  <url><loc>{esc(u)}</loc><lastmod>{lastmod}</lastmod><changefreq>hourly</changefreq><priority>{pr}</priority></url>"
                             for u, pr in urls)
         (out / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap}\n</urlset>\n', encoding="utf-8")
