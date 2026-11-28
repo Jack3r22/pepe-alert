@@ -2,20 +2,20 @@ name: Sondeo temporal de páginas de estado
 on:
   push:
     branches: [probe-status]
-    paths: ["probe/probe.py", ".github/workflows/probe.yml"]
+    paths: ["probe/**", "scripts/**", ".github/workflows/probe.yml"]
 permissions:
   contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests==2.32.3
-      - run: python probe/probe.py
+      - run: python scripts/update_data.py --force --output probe/data-test.json 2>&1 | tee probe/run.log
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add probe/results*.json && git commit -m "probe: resultados" && git push
+          git add probe/ && git commit -m "probe: resultados" && git push
