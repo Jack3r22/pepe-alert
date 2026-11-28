@@ -60,6 +60,7 @@ USER_AGENT = "PanelSysAdmin/1.0 (monitorizacion pasiva; +https://github.com)"
 # Fuentes RSS/Atom de avisos de seguridad.
 #   default_severity: severidad si no se puede deducir del contenido.
 #   min_severity:     descarta lo que quede por debajo (útil en feeds de fabricante muy activos).
+#   products_re:      regex de productos a anteponer al título si este no los nombra.
 SECURITY_FEEDS: list[dict[str, str]] = [
     {
         "id": "incibe-cert",
@@ -79,7 +80,11 @@ SECURITY_FEEDS: list[dict[str, str]] = [
         "name": "Fortinet PSIRT",
         "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
         "default_severity": "medium",
-        "min_severity": "high",
+        # Fortinet publica ~45 avisos el segundo martes de cada mes: solo críticos.
+        # Los de severidad alta explotados llegan igualmente por CISA KEV.
+        "min_severity": "critical",
+        # Sus títulos no nombran el producto ("Authentication bypass"): se antepone.
+        "products_re": r"\bForti[A-Z][A-Za-z]+\b",
     },
     {
         "id": "psirt-paloalto",
@@ -614,9 +619,14 @@ def collect_feed(source: dict[str, Any]) -> list[dict[str, Any]]:
     for it in parse_feed(resp.content):
         summary = tidy_summary(clean_text(it["summary_raw"], 1200), it["title"])
         full = f"{it['title']} {clean_text(it['summary_raw'], 5000)}"
+        title = it["title"]
+        if source.get("products_re"):
+            products = list(dict.fromkeys(re.findall(source["products_re"], full)))[:3]
+            if products and not any(p.lower() in title.lower() for p in products):
+                title = f"{', '.join(products)}: {title}"
         alerts.append(build_alert(
             source,
-            title=it["title"],
+            title=title,
             url=it["link"],
             published=it["published"],
             summary=summary,
