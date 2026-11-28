@@ -1,0 +1,2355 @@
+{
+ "schema_version": 2,
+ "cloud_groups": [
+  "Microsoft 365 y Google Workspace",
+  "Nube pública (regiones UE)",
+  "CDN, DNS y hosting",
+  "Perímetro, red y seguridad",
+  "Acceso remoto y RMM",
+  "Colaboración y desarrollo"
+ ],
+ "generated_at": "2026-11-28T09:08:21Z",
+ "heartbeat_hours": 6,
+ "is_sample": false,
+ "summary": {
+  "overall": "degraded",
+  "alerts_total": 63,
+  "alerts_critical_24h": 1,
+  "alerts_critical_7d": 6,
+  "kev_7d": 18,
+  "services_down": 0,
+  "services_degraded": 3,
+  "services_total": 49,
+  "sources_failed": 1,
+  "sources_total": 34
+ },
+ "alerts": [
+  {
+   "id": "psirt-cisco:0face1e51f033238",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-11-27T20:04:26Z",
+   "severity": "critical",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerabili…",
+   "cves": [
+    "CVE-2026-113425"
+   ],
+   "tags": [
+    "Cisco",
+    "nginx"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-120705",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+   "published": "2026-11-27T00:00:00Z",
+   "severity": "high",
+   "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE…",
+   "cves": [
+    "CVE-2026-120705"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-129243",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+   "published": "2026-11-27T00:00:00Z",
+   "severity": "high",
+   "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code exe…",
+   "cves": [
+    "CVE-2026-129243"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-136716",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+   "published": "2026-11-27T00:00:00Z",
+   "severity": "high",
+   "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Priorit…",
+   "cves": [
+    "CVE-2026-136716"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-103406",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "critical",
+   "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Ba…",
+   "cves": [
+    "CVE-2026-103406"
+   ],
+   "tags": [
+    "Explotada",
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133469",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Vates Xen Orchestra: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s…",
+   "cves": [
+    "CVE-2026-133469"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2025-41450",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in No…",
+   "cves": [
+    "CVE-2025-41450"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2023-25914",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements…",
+   "cves": [
+    "CVE-2023-25914"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2023-25915",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (se…",
+   "cves": [
+    "CVE-2023-25915"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133324",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab Not Failing Securely Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see U…",
+   "cves": [
+    "CVE-2026-133324"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133275",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security…",
+   "cves": [
+    "CVE-2026-133275"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133311",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab Weak Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+   "cves": [
+    "CVE-2026-133311"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133303",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab XML Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in N…",
+   "cves": [
+    "CVE-2026-133303"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133323",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
+   "published": "2026-11-25T00:00:00Z",
+   "severity": "high",
+   "summary": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizi…",
+   "cves": [
+    "CVE-2026-133323"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:af9d595968719fe1",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
+   "published": "2026-11-24T23:10:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-123007",
+    "CVE-2026-123633"
+   ],
+   "tags": [
+    "Palo Alto",
+    "nginx"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-cisco:6307244eb165a3fa",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-11-24T19:47:02Z",
+   "severity": "critical",
+   "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory GHSA-fm2m-fjf5-v3cp . This vulnerability is being referenced as phpAfterShell . For information about Splunk products and…",
+   "cves": [
+    "CVE-2026-126714"
+   ],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-132224",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Optimizely Web Experimentation: Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
+   "published": "2026-11-24T00:00:00Z",
+   "severity": "high",
+   "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer webs…",
+   "cves": [
+    "CVE-2026-132224"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-131914",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
+   "published": "2026-11-24T00:00:00Z",
+   "severity": "high",
+   "summary": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. Acción requerida: Apply mitigations in accordance with vendor instruct…",
+   "cves": [
+    "CVE-2026-131914"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-132165",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Drupal Core: Drupal Core Remote Code Execution Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+   "published": "2026-11-24T00:00:00Z",
+   "severity": "high",
+   "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BO…",
+   "cves": [
+    "CVE-2026-132165"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-cisco:249c596b12296e6d",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-11-23T20:32:33Z",
+   "severity": "critical",
+   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content. For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulner…",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:628f4dbaf40bf0bb",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Múltiples vulnerabilidades en productos de Veeam",
+   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-productos-de-veeam-0",
+   "published": "2026-11-23T08:46:44Z",
+   "severity": "critical",
+   "summary": "Afecta a: Veeam Software Appliance 13.1 y Veeam Infrastructure Appliance 13.1. Equipos virtuales de Veeam Plug-In for AWS, Veeam Plug-In for Google Cloud y Veeam Plug-In for Microsoft Azure, hasta instalar la actualización de seguridad. Veeam Backup for Salesforce 3.2.1 instalado y administrado por la empresa. Veeam Data Cloud for Salesforce, Veeam Data Cloud for Microsoft Azure y Veeam Data Clou…",
+   "cves": [],
+   "tags": [
+    "Microsoft",
+    "Veeam"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-133968",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+   "published": "2026-11-23T00:00:00Z",
+   "severity": "high",
+   "summary": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL…",
+   "cves": [
+    "CVE-2026-133968"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-134624",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "N-able MailAssure: N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
+   "published": "2026-11-23T00:00:00Z",
+   "severity": "high",
+   "summary": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’…",
+   "cves": [
+    "CVE-2026-134624"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:b8e119c2458cab7b",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-114938",
+   "published": "2026-11-20T17:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:02883aec3e723658",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Ejecución de instrucciones no autorizadas en Spring Security",
+   "url": "https://www.incibe.es/empresas/avisos/ejecucion-de-instrucciones-no-autorizadas-en-spring-security",
+   "published": "2026-11-20T08:57:07Z",
+   "severity": "critical",
+   "summary": "Afecta a: Aplicaciones que utilizan alguna de estas versiones de Spring Security: 7.1.0 a 7.1.2 y 7.0.0 a 7.0.8. 6.5.0 a 6.5.12 y 6.4.0 a 6.4.19. 5.8.0 a 5.8.28, así como 5.7.26 y anteriores. Spring Security suele estar integrado en otra aplicación. Si la empresa utiliza una solución de un proveedor, este puede confirmar qué versión incorpora y si emplea la función afectada. — Spring ha publicado…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-sophos:f99694d49b9e706e",
+   "source_id": "psirt-sophos",
+   "source": "Sophos · Avisos de seguridad",
+   "title": "Advisory: Linux Kernel TCP Vulnerability (CVE-2026-98432)",
+   "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261102-linux-kernel-tcp",
+   "published": "2026-11-20T00:00:00Z",
+   "severity": "high",
+   "summary": "Severity: High CVE: CVE-2026-98432 First Published: Mon, 02 Nov 2026 16:00:00 GMT Updated: Fri, 20 Nov 2026 00:00:00 GMT Publication ID: sophos-sa-20261102-linux-kernel-tcp Article Version: 6",
+   "cves": [
+    "CVE-2026-98432"
+   ],
+   "tags": [
+    "Linux",
+    "Sophos"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-sophos:ec6b4f016432b423",
+   "source_id": "psirt-sophos",
+   "source": "Sophos · Avisos de seguridad",
+   "title": "Advisory: OpenJDK Base64 Vulnerability - Java4Shell (CVE-2026-114938)",
+   "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261118-java4shell",
+   "published": "2026-11-20T00:00:00Z",
+   "severity": "high",
+   "summary": "Severity: High CVE: CVE-2026-114938 First Published: Wed, 18 Nov 2026 09:40:00 GMT Updated: Fri, 20 Nov 2026 00:00:00 GMT Publication ID: sophos-sa-20261118-java4shell Article Version: 5",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "tags": [
+    "Sophos"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-129448",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Apache Roller: Apache Roller Deserialization of Untrusted Data Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
+   "published": "2026-11-20T00:00:00Z",
+   "severity": "critical",
+   "summary": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions. Acción requerida: Apply mitig…",
+   "cves": [
+    "CVE-2026-129448"
+   ],
+   "tags": [
+    "Apache",
+    "Explotada"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-123890",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Broadcom VMware vCenter: VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
+   "published": "2026-11-20T00:00:00Z",
+   "severity": "critical",
+   "summary": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Pr…",
+   "cves": [
+    "CVE-2026-123890"
+   ],
+   "tags": [
+    "Explotada",
+    "VMware"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2025-42884",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "SAP NetWeaver: SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884",
+   "published": "2026-11-20T00:00:00Z",
+   "severity": "high",
+   "summary": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BO…",
+   "cves": [
+    "CVE-2025-42884"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-76466",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Cisco Expressway Series: Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
+   "published": "2026-11-20T00:00:00Z",
+   "severity": "critical",
+   "summary": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…",
+   "cves": [
+    "CVE-2026-76466"
+   ],
+   "tags": [
+    "Cisco",
+    "Explotada"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2024-10441",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Synology DiskStation Manager (DSM): Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
+   "published": "2026-11-18T00:00:00Z",
+   "severity": "critical",
+   "summary": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in…",
+   "cves": [
+    "CVE-2024-10441"
+   ],
+   "tags": [
+    "Explotada",
+    "Ransomware",
+    "Synology"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": true
+  },
+  {
+   "id": "cisa-kev:CVE-2026-40217",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
+   "published": "2026-11-18T00:00:00Z",
+   "severity": "high",
+   "summary": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “F…",
+   "cves": [
+    "CVE-2026-40217"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-90817",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Vanderbilt University Research Electronic Data Capture (REDCap): Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
+   "published": "2026-11-18T00:00:00Z",
+   "severity": "high",
+   "summary": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processin…",
+   "cves": [
+    "CVE-2026-90817"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-90436",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Apache Axis: Apache Axis Unsafe Reflection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
+   "published": "2026-11-18T00:00:00Z",
+   "severity": "critical",
+   "summary": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised……",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "tags": [
+    "Apache",
+    "Explotada"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:2598daacf06b53d1",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Múltiples vulnerabilidades en equipos de red de Zyxel",
+   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-equipos-de-red-de-zyxel",
+   "published": "2026-11-17T08:44:15Z",
+   "severity": "critical",
+   "summary": "Afecta a: Versiones de firmware de estos modelos, según las tablas de Zyxel por vulnerabilidad . Equipos DSL/Ethernet (CPE): DX3300-T0, DX3300-T1, DX3301-T0, DX4510-B0, DX4510-B1, DX5401-B1, EE3301-00, EE5301-00, EE6510-10, EMG3525-T50B, EMG5523-T50B, EMG6726-B10A, EX2210-T0, EX3300-T0, EX3300-T1, EX3301-T0, EX3500-T0, EX3501-T0, EX3510-B0, EX3510-B1, EX3600-T0, EX5401-B1, EX5510-B0, EX5512-T0, E…",
+   "cves": [],
+   "tags": [
+    "Zyxel"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:7007289d4684e3b8",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Múltiples vulnerabilidades en productos de Onyx Graphics",
+   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-productos-de-onyx-graphics",
+   "published": "2026-11-17T08:44:14Z",
+   "severity": "critical",
+   "summary": "Afecta a: ONYX Thrive, ONYX PosterShop y ONYX RIPCenter 25.5 para Windows. ONYX Data Access para Windows, en su versión actualmente distribuida. Versiones anteriores de estos productos, según Onyx Graphics. — Onyx Graphics, en coordinación con el equipo de seguridad de Canon EMEA, ha publicado información sobre 2 vulnerabilidades de severidad crítica en Java, componente incluido en sus productos.…",
+   "cves": [],
+   "tags": [
+    "Microsoft"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-115731",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Perforce Puppet Enterprise: Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
+   "published": "2026-11-17T00:00:00Z",
+   "severity": "high",
+   "summary": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without stron…",
+   "cves": [
+    "CVE-2026-115731"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:5959367c75caf993",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Omisión de autenticación en SmarterMail de SmarterTools",
+   "url": "https://www.incibe.es/empresas/avisos/omision-de-autenticacion-en-smartermail-de-smartertools",
+   "published": "2026-11-16T12:41:54Z",
+   "severity": "critical",
+   "summary": "Afecta a: Instalaciones de SmarterMail anteriores a la compilación 9735 que utilicen contraseñas de aplicación. — Shaber Tseng ha informado sobre 1 vulnerabilidad de severidad crítica en SmarterMail de SmarterTools. El fallo podría permitir a un atacante acceder al servicio de correo sin autorización. Identificador INCIBE-2026-899 Solución: Actualizar SmarterMail a la compilación 9735 o posterior…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-114713",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "UnrealIRCd UnrealIRCd: UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713",
+   "published": "2026-11-13T00:00:00Z",
+   "severity": "high",
+   "summary": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL…",
+   "cves": [
+    "CVE-2026-114713"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-123039",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Check Point Multiple Products: Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
+   "published": "2026-11-13T00:00:00Z",
+   "severity": "critical",
+   "summary": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command t…",
+   "cves": [
+    "CVE-2026-123039"
+   ],
+   "tags": [
+    "Check Point",
+    "Explotada"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:52beed68275b7da3",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0014 Chromium: Monthly Vulnerability Update (November 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0014",
+   "published": "2026-11-11T17:00:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:00da923a12545537",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Validación incorrecta de entradas en AXIS Camera Station de Axis Communications",
+   "url": "https://www.incibe.es/empresas/avisos/validacion-incorrecta-de-entradas-en-axis-camera-station-de-axis-communications",
+   "published": "2026-11-11T08:41:01Z",
+   "severity": "critical",
+   "summary": "Afecta a: AXIS Camera Station Pro, versiones anteriores a 6.17. AXIS Camera Station 5, versiones anteriores a 5.59 SR 2. — Ryan Vinton, del programa de recompensas de AXIS Camera Station Pro, ha informado sobre una vulnerabilidad crítica que podría permitir a un atacante con permisos limitados comprometer el sistema de videovigilancia. Identificador INCIBE-2026-849 Solución: AXIS Camera Station P…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-124194",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Microsoft Office: Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
+   "published": "2026-11-10T00:00:00Z",
+   "severity": "critical",
+   "summary": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Re…",
+   "cves": [
+    "CVE-2026-124194"
+   ],
+   "tags": [
+    "Explotada",
+    "Microsoft",
+    "Office/M365"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-111793",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Openwave Messaging Limited Webtop Media Transcoder: Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793",
+   "published": "2026-11-10T00:00:00Z",
+   "severity": "high",
+   "summary": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based o…",
+   "cves": [
+    "CVE-2026-111793"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-20320",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Cisco BroadWorks: Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320",
+   "published": "2026-11-10T00:00:00Z",
+   "severity": "critical",
+   "summary": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) g…",
+   "cves": [
+    "CVE-2026-20320"
+   ],
+   "tags": [
+    "Cisco",
+    "Explotada"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-111560",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Barracuda Networks Multiple Products: Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
+   "published": "2026-11-10T00:00:00Z",
+   "severity": "high",
+   "summary": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted t…",
+   "cves": [
+    "CVE-2026-111560"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-116606",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Barracuda Networks Barracuda Email Security Gateway (ESG): Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
+   "published": "2026-11-10T00:00:00Z",
+   "severity": "high",
+   "summary": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560. Ac…",
+   "cves": [
+    "CVE-2026-116606"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-125350",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Google Chromium: Google Chromium Use-After-Free Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
+   "published": "2026-11-10T00:00:00Z",
+   "severity": "critical",
+   "summary": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Acción requerida: Apply mitigations in accordance with vend…",
+   "cves": [
+    "CVE-2026-125350"
+   ],
+   "tags": [
+    "Chrome",
+    "Edge",
+    "Explotada",
+    "Microsoft"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-11-09T21:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-cisco:4ec91830cee5b574",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Cisco Meraki Security Hardening Release: October 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
+   "published": "2026-11-09T17:55:54Z",
+   "severity": "critical",
+   "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, engineering teams conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities. These vulnerabilities were found during internal testing and are not known to be actively exploited. To assist customers in patching an…",
+   "cves": [],
+   "tags": [
+    "Cisco",
+    "Meraki",
+    "Teams"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-102895",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "GPUStack GPUStack: GPUStack Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895",
+   "published": "2026-11-09T00:00:00Z",
+   "severity": "high",
+   "summary": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compli…",
+   "cves": [
+    "CVE-2026-102895"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-123158",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "OpenBSD OpenSSH: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158",
+   "published": "2026-11-09T00:00:00Z",
+   "severity": "critical",
+   "summary": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow appli…",
+   "cves": [
+    "CVE-2026-123158"
+   ],
+   "tags": [
+    "Explotada",
+    "OpenSSH/SSL"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-116779",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "SignalWire FreeSwitch: SignalWire FreeSwitch Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779",
+   "published": "2026-11-09T00:00:00Z",
+   "severity": "high",
+   "summary": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (se…",
+   "cves": [
+    "CVE-2026-116779"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-123218",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "IBM Aspera Faspex: IBM Aspera Faspex Incorrect Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218",
+   "published": "2026-11-09T00:00:00Z",
+   "severity": "high",
+   "summary": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forens…",
+   "cves": [
+    "CVE-2026-123218"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-cisco:15e6400510fa110a",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerabilities in PHP Affecting Cisco Products: October 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-php-october26-Jj384Daq?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20PHP%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+   "published": "2026-11-06T14:21:13Z",
+   "severity": "critical",
+   "summary": "On October 21, the PHP Foundation announced the availability of a Critical PHP Security release addressing two critical vulnerabilities: CVE-2026-109618 - RCE via OOM corruption CVE-2026-109619 - RCE via stale global state For information about these vulnerabilities, see the advisories GHSA-w8hw-w9fx-j79w and GHSA-6wmf-4rv5-p3rp . These vulnerabilities are being referenced as PHP2shell. For infor…",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-19868",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "SonicWall SonicOS SSLVPN: SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868",
+   "published": "2026-11-06T00:00:00Z",
+   "severity": "critical",
+   "summary": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA). Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with…",
+   "cves": [
+    "CVE-2026-19868"
+   ],
+   "tags": [
+    "Explotada",
+    "SonicWall"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2024-27834",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Apple Multiple Products: Apple Multiple Products Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834",
+   "published": "2026-11-04T00:00:00Z",
+   "severity": "critical",
+   "summary": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance…",
+   "cves": [
+    "CVE-2024-27834"
+   ],
+   "tags": [
+    "Apple",
+    "Explotada"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:106b241f4c49cfd2",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Múltiples vulnerabilidades en Veeam Management Pack para Microsoft System Center",
+   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-veeam-management-pack-para-microsoft-system-center",
+   "published": "2026-11-03T13:24:42Z",
+   "severity": "critical",
+   "summary": "Afecta a: Veeam Management Pack para Microsoft System Center 9.1 y todas las compilaciones anteriores de la rama 9, incluidas las que tienen instalado el parche de compatibilidad con Veeam Backup & Replication 13. Las versiones sin soporte no se han probado, pero Veeam indica que deben considerarse vulnerables. — Veeam ha publicado 3 vulnerabilidades, 1 de severidad crítica y 2 altas, detectadas…",
+   "cves": [],
+   "tags": [
+    "Microsoft",
+    "Veeam"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-119977",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "WordPress WordPress Core: WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977",
+   "published": "2026-11-03T00:00:00Z",
+   "severity": "critical",
+   "summary": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with C…",
+   "cves": [
+    "CVE-2026-119977"
+   ],
+   "tags": [
+    "Explotada",
+    "WordPress"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-118527",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Ivanti Connect Secure: Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527",
+   "published": "2026-10-30T00:00:00Z",
+   "severity": "critical",
+   "summary": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA…",
+   "cves": [
+    "CVE-2026-118527"
+   ],
+   "tags": [
+    "Explotada",
+    "Ivanti"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-111357",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Ivanti Connect Secure: Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
+   "published": "2026-10-30T00:00:00Z",
+   "severity": "critical",
+   "summary": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…",
+   "cves": [
+    "CVE-2026-111357"
+   ],
+   "tags": [
+    "Explotada",
+    "Ivanti"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:2afe7336fd78c429",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "published": "2026-10-29T23:54:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  }
+ ],
+ "cloud": [
+  {
+   "id": "google-workspace",
+   "name": "Google Workspace",
+   "group": "Microsoft 365 y Google Workspace",
+   "url": "https://www.google.com/appsstatus/dashboard/",
+   "status": "operational",
+   "description": "Productos vigilados operativos",
+   "components": [
+    {
+     "name": "Gmail",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Google Drive",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Admin Console",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Classroom",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Google Meet",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Google Calendar",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Google Sign In",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "m365-public",
+   "name": "Microsoft 365 (aviso público)",
+   "group": "Microsoft 365 y Google Workspace",
+   "url": "https://status.cloud.microsoft/",
+   "status": "operational",
+   "description": "Sin incidencias generalizadas publicadas por Microsoft. Para ver Exchange, Teams, SharePoint, OneDrive y Entra ID por separado, configura Graph (README).",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "aws",
+   "name": "AWS",
+   "group": "Nube pública (regiones UE)",
+   "url": "https://health.aws.amazon.com/health/status",
+   "status": "operational",
+   "description": "Sin avisos recientes en regiones vigiladas",
+   "components": [
+    {
+     "name": "España",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Irlanda",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Global",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "gcp",
+   "name": "Google Cloud (GCP)",
+   "group": "Nube pública (regiones UE)",
+   "url": "https://status.cloud.google.com/",
+   "status": "operational",
+   "description": "Sin incidencias en regiones vigiladas",
+   "components": [
+    {
+     "name": "Madrid",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Bélgica",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Global / multirregión UE",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "group": "Nube pública (regiones UE)",
+   "url": "https://azure.status.microsoft/es-es/status",
+   "status": "operational",
+   "description": "Sin incidencias publicadas en regiones vigiladas",
+   "components": [
+    {
+     "name": "España Central",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Oeste",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Norte (Irlanda)",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Alemania",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Global",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "ovhcloud",
+   "name": "OVHcloud",
+   "group": "CDN, DNS y hosting",
+   "url": "https://web-cloud.status-ovhcloud.com",
+   "status": "degraded",
+   "description": "Afectado: Hosting web",
+   "components": [
+    {
+     "name": "Hosting web",
+     "status": "degraded",
+     "detail": "1 de 40 componentes con incidencias"
+    },
+    {
+     "name": "Correo",
+     "status": "operational",
+     "detail": "12 componentes operativos"
+    },
+    {
+     "name": "DNS",
+     "status": "operational",
+     "detail": "34 componentes operativos"
+    },
+    {
+     "name": "Dominios",
+     "status": "operational",
+     "detail": "5 componentes operativos"
+    },
+    {
+     "name": "VPS",
+     "status": "operational",
+     "detail": "105 componentes operativos"
+    },
+    {
+     "name": "Dedicados",
+     "status": "operational",
+     "detail": "48 componentes operativos"
+    },
+    {
+     "name": "Backbone",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[Global][Web Hosting] - All Clusters incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/xn8gdsby87zk"
+    },
+    {
+     "title": "[Global][Web Hosting] - Cloudweb maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/x7qylv744bcz"
+    }
+   ]
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "group": "CDN, DNS y hosting",
+   "url": "https://www.cloudflarestatus.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "DNS",
+     "status": "operational",
+     "detail": "4 componentes operativos"
+    },
+    {
+     "name": "CDN",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "WAF",
+     "status": "operational",
+     "detail": "4 componentes operativos"
+    },
+    {
+     "name": "Zero Trust",
+     "status": "operational",
+     "detail": "6 componentes operativos"
+    },
+    {
+     "name": "Tunnels",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Nodo Madrid (MAD)",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Nodo Barcelona (BCN)",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "cpanel",
+   "name": "cPanel (servicios de licencia)",
+   "group": "CDN, DNS y hosting",
+   "url": "https://status.cpanel.net",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Verificación de licencias",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Actualizaciones",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "Manage2 / SSO",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "group": "CDN, DNS y hosting",
+   "url": "https://status.ionos.cloud",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Logroño (ES/VIT)",
+     "status": "operational",
+     "detail": "10 componentes operativos"
+    },
+    {
+     "name": "Frankfurt (DE/FRA)",
+     "status": "operational",
+     "detail": "20 componentes operativos"
+    },
+    {
+     "name": "API y panel",
+     "status": "operational",
+     "detail": "5 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "eset",
+   "name": "ESET",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.eset.com",
+   "status": "maintenance",
+   "description": "Afectado: ESET Inspect (UE)",
+   "components": [
+    {
+     "name": "ESET PROTECT (UE)",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "ESET Inspect (UE)",
+     "status": "maintenance",
+     "detail": "1 de 2 componentes con incidencias"
+    },
+    {
+     "name": "LiveGrid",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Business Account / Hub",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[ESET Business Account, ESET MSP Administrator, ESET PROTECT Hub] planned maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/hht3548y7sz1"
+    },
+    {
+     "title": "[ESET Inspect] planned maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/kzcm0lzz33y7"
+    }
+   ]
+  },
+  {
+   "id": "bitdefender",
+   "name": "Bitdefender GravityZone",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.gravityzone.bitdefender.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Consola",
+     "status": "operational",
+     "detail": "3 componentes operativos"
+    },
+    {
+     "name": "Comunicación con endpoints",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "Agentes (BEST)",
+     "status": "operational",
+     "detail": "3 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "meraki",
+   "name": "Cisco Meraki (Europa)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.meraki.net",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Dashboard / API",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "Conectividad",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "Equipos (AP, switch, MX)",
+     "status": "operational",
+     "detail": "4 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "forticloud",
+   "name": "FortiCloud",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.forticloud.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "paloalto",
+   "name": "Palo Alto Networks (cloud)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.paloaltonetworks.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Prisma Access",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Strata Cloud Manager",
+     "status": "operational",
+     "detail": "20 componentes operativos"
+    },
+    {
+     "name": "Content Updates",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "WildFire UE",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "URL Filtering / DNS Security",
+     "status": "operational",
+     "detail": "29 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "sentinelone",
+   "name": "SentinelOne",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.sentinelone.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "9 componentes operativos"
+    },
+    {
+     "name": "Consola",
+     "status": "operational",
+     "detail": "9 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "ubiquiti",
+   "name": "Ubiquiti (UniFi)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.ui.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "UniFi Remote Access",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "Cuenta UI / SSO",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    },
+    {
+     "name": "UniFi Hosting / Teleport",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.watchguard.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "WatchGuard Cloud",
+     "status": "operational",
+     "detail": "4 componentes operativos"
+    },
+    {
+     "name": "Gestión de Firebox",
+     "status": "operational",
+     "detail": "3 componentes operativos"
+    },
+    {
+     "name": "AuthPoint (MFA)",
+     "status": "operational",
+     "detail": "8 componentes operativos"
+    },
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "3 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "anydesk",
+   "name": "AnyDesk",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.anydesk.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Red Europa",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Cuenta y portal",
+     "status": "operational",
+     "detail": "2 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "ninjaone",
+   "name": "NinjaOne",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.ninjaone.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Instancia UE",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "teamviewer",
+   "name": "TeamViewer",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.teamviewer.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Conexiones",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Management Console",
+     "status": "operational",
+     "detail": "1 componentes operativos"
+    },
+    {
+     "name": "Remote Management",
+     "status": "operational",
+     "detail": "3 componentes operativos"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.zoom.us",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/5h9vjfq5clpj"
+    }
+   ]
+  },
+  {
+   "id": "atlassian",
+   "name": "Atlassian (Jira/Confluence)",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.atlassian.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "digitalocean",
+   "name": "DigitalOcean",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.digitalocean.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "docker",
+   "name": "Docker Hub",
+   "group": "Colaboración y desarrollo",
+   "url": "https://www.dockerstatus.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.dropbox.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "group": "Colaboración y desarrollo",
+   "url": "https://www.githubstatus.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "slack",
+   "name": "Slack",
+   "group": "Colaboración y desarrollo",
+   "url": "https://slack-status.com",
+   "status": "operational",
+   "description": "Todos los servicios operativos",
+   "components": [],
+   "incidents": []
+  }
+ ],
+ "checks": [
+  {
+   "id": "aeat",
+   "name": "AEAT · Sede electrónica",
+   "group": "Administración",
+   "url": "https://sede.agenciatributaria.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 569,
+   "since": "2026-11-28T09:07:29Z",
+   "detail": ""
+  },
+  {
+   "id": "aeat-www1",
+   "name": "AEAT · SII / VERI*FACTU (www1)",
+   "group": "Administración",
+   "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
+   "status": "operational",
+   "http_code": 302,
+   "latency_ms": 925,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "seg-social",
+   "name": "Seguridad Social · Sede",
+   "group": "Administración",
+   "url": "https://sede.seg-social.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 1020,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "sepe",
+   "name": "SEPE · Sede",
+   "group": "Administración",
+   "url": "https://sede.sepe.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 1020,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "clave",
+   "name": "Cl@ve",
+   "group": "Administración",
+   "url": "https://clave.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 777,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "fnmt",
+   "name": "FNMT · Sede (certificados)",
+   "group": "Administración",
+   "url": "https://www.sede.fnmt.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 637,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "fnmt-ocsp",
+   "name": "FNMT · OCSP (validación)",
+   "group": "Administración",
+   "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
+   "status": "operational",
+   "http_code": 302,
+   "latency_ms": 297,
+   "since": "2026-11-28T09:07:29Z",
+   "detail": ""
+  },
+  {
+   "id": "dehu",
+   "name": "DEHú · Notificaciones",
+   "group": "Administración",
+   "url": "https://dehu.redsara.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 581,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "face",
+   "name": "FACe · Facturas",
+   "group": "Administración",
+   "url": "https://face.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 1159,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "boe",
+   "name": "BOE",
+   "group": "Administración",
+   "url": "https://www.boe.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 828,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "dgt",
+   "name": "DGT · Sede",
+   "group": "Administración",
+   "url": "https://sede.dgt.gob.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 935,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "redsys",
+   "name": "Redsys · TPV virtual (SIS)",
+   "group": "Pagos",
+   "url": "https://sis.redsys.es/sis/realizarPago",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 527,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "m365-login",
+   "name": "Microsoft Entra ID (login)",
+   "group": "Accesos cloud",
+   "url": "https://login.microsoftonline.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 170,
+   "since": "2026-11-28T09:07:29Z",
+   "detail": ""
+  },
+  {
+   "id": "outlook",
+   "name": "Outlook Web",
+   "group": "Accesos cloud",
+   "url": "https://outlook.office.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 109,
+   "since": "2026-11-28T09:07:29Z",
+   "detail": ""
+  },
+  {
+   "id": "teams-web",
+   "name": "Teams (web)",
+   "group": "Accesos cloud",
+   "url": "https://teams.microsoft.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 78,
+   "since": "2026-11-28T09:07:29Z",
+   "detail": ""
+  },
+  {
+   "id": "m365-portal",
+   "name": "Portal Microsoft 365",
+   "group": "Accesos cloud",
+   "url": "https://www.office.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 34,
+   "since": "2026-11-28T09:07:29Z",
+   "detail": ""
+  },
+  {
+   "id": "google-login",
+   "name": "Google (login)",
+   "group": "Accesos cloud",
+   "url": "https://accounts.google.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 162,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "ionos-panel",
+   "name": "IONOS · Área de cliente",
+   "group": "Hosting",
+   "url": "https://login.ionos.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 591,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "dinahosting-panel",
+   "name": "Dinahosting · Panel",
+   "group": "Hosting",
+   "url": "https://panel.dinahosting.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 770,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "ovh-manager",
+   "name": "OVHcloud · Manager",
+   "group": "Hosting",
+   "url": "https://www.ovh.com/manager/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 492,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "arsys-web",
+   "name": "Arsys · Web",
+   "group": "Hosting",
+   "url": "https://www.arsys.es/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 642,
+   "since": "2026-11-28T09:07:30Z",
+   "detail": ""
+  },
+  {
+   "id": "acens-web",
+   "name": "Acens · Web",
+   "group": "Hosting",
+   "url": "https://www.acens.com/",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 1402,
+   "since": "2026-11-28T09:07:31Z",
+   "detail": ""
+  }
+ ],
+ "sources": [
+  {
+   "id": "incibe-cert",
+   "name": "INCIBE-CERT · Avisos técnicos",
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+  },
+  {
+   "id": "incibe-empresas",
+   "name": "INCIBE · Avisos para empresas",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "psirt-fortinet",
+   "name": "Fortinet PSIRT",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "psirt-paloalto",
+   "name": "Palo Alto Networks PSIRT",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "psirt-cisco",
+   "name": "Cisco PSIRT",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "psirt-sophos",
+   "name": "Sophos · Avisos de seguridad",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "cisa-kev",
+   "name": "CISA KEV",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "m365-public",
+   "name": "Estado Microsoft 365 (aviso público)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "google-workspace",
+   "name": "Estado Google Workspace",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "azure",
+   "name": "Estado Microsoft Azure",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "aws",
+   "name": "Estado AWS",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "gcp",
+   "name": "Estado Google Cloud (GCP)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "slack",
+   "name": "Estado Slack",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "cloudflare",
+   "name": "Estado Cloudflare",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ovhcloud",
+   "name": "Estado OVHcloud",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ionos-cloud",
+   "name": "Estado IONOS Cloud (IaaS)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "cpanel",
+   "name": "Estado cPanel (servicios de licencia)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "forticloud",
+   "name": "Estado FortiCloud",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "paloalto",
+   "name": "Estado Palo Alto Networks (cloud)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "watchguard",
+   "name": "Estado WatchGuard Cloud (EMEA)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "meraki",
+   "name": "Estado Cisco Meraki (Europa)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ubiquiti",
+   "name": "Estado Ubiquiti (UniFi)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "eset",
+   "name": "Estado ESET",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "bitdefender",
+   "name": "Estado Bitdefender GravityZone",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "sentinelone",
+   "name": "Estado SentinelOne",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "teamviewer",
+   "name": "Estado TeamViewer",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "anydesk",
+   "name": "Estado AnyDesk",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ninjaone",
+   "name": "Estado NinjaOne",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "github",
+   "name": "Estado GitHub",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "atlassian",
+   "name": "Estado Atlassian (Jira/Confluence)",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "zoom",
+   "name": "Estado Zoom",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "dropbox",
+   "name": "Estado Dropbox",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "digitalocean",
+   "name": "Estado DigitalOcean",
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "docker",
+   "name": "Estado Docker Hub",
+   "ok": true,
+   "error": null
+  }
+ ],
+ "fingerprint": "cf7322a6b741cf515e04230974b15cddfbcbe3875802c3dd15620ced90838fe8"
+}
