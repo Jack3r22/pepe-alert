@@ -21,6 +21,7 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -103,6 +104,14 @@ TAILWIND_CDN = """<script src="https://cdn.tailwindcss.com"></script>
   <script>tailwind.config = { darkMode: 'class' };</script>"""
 
 
+CSS_VERSION = "0"  # se fija en main() tras compilar styles.css
+
+
+def asset_version(path: Path) -> str:
+    """Huella corta del contenido: cambia en cuanto cambia el fichero."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:10] if path.exists() else "0"
+
+
 def head_extras() -> str:
     parts = []
     # Repositorio del workflow: la web consulta su última ejecución ("Comprobado hace X").
@@ -129,7 +138,7 @@ def service_list(data: dict) -> list[dict]:
 
 def page_shell(*, title: str, description: str, canonical: str, site: str, depth: str,
                css_ok: bool, body: str, jsonld: dict, extras: str) -> str:
-    style = f'<link rel="stylesheet" href="{depth}styles.css">' if css_ok else TAILWIND_CDN
+    style = f'<link rel="stylesheet" href="{depth}styles.css?v={CSS_VERSION}">' if css_ok else TAILWIND_CDN
     canon = f'<link rel="canonical" href="{esc(canonical)}">\n  <meta property="og:url" content="{esc(canonical)}">' if site else ""
     image = f'<meta property="og:image" content="{esc(site)}og-image.png">\n  <meta name="twitter:image" content="{esc(site)}og-image.png">' if site else ""
     return f"""<!doctype html>
@@ -303,6 +312,8 @@ def main() -> int:
     services = service_list(data)
     extras = head_extras()
     css_ok = False if args.no_css else build_css(out)
+    global CSS_VERSION
+    CSS_VERSION = asset_version(out / "styles.css")
 
     # Inicio
     index = (out / "index.html").read_text(encoding="utf-8")
@@ -313,6 +324,11 @@ def main() -> int:
     if css_ok:
         index = re.sub(r"<!-- tailwind:start.*?<!-- tailwind:end -->", '<link rel="stylesheet" href="styles.css">', index, flags=re.S)
     index = index.replace("<!-- build:head -->", extras)
+    # Evita mezclar HTML nuevo con JS/CSS antiguo en la caché del navegador (las zonas
+    # de Cloudflare suelen forzar un "Browser Cache TTL" de horas): cada versión de
+    # app.js y styles.css se pide con una URL distinta.
+    index = index.replace('src="app.js"', f'src="app.js?v={asset_version(out / "app.js")}"')
+    index = index.replace('href="styles.css"', f'href="styles.css?v={asset_version(out / "styles.css")}"')
     index = index.replace("<!-- build:summary -->", summary_block(data, services))
     (out / "index.html").write_text(index, encoding="utf-8")
 
