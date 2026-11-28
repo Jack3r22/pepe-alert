@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-28T20:07:48Z",
+ "generated_at": "2026-11-28T22:07:41Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 11,
   "kev_7d": 18,
   "services_down": 0,
-  "services_degraded": 4,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2460,39 +2460,6 @@
    "incidents": []
   },
   {
-   "id": "teamviewer",
-   "name": "TeamViewer",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.teamviewer.com",
-   "status": "maintenance",
-   "description": "Afectado: Conexiones, Management Console",
-   "components": [
-    {
-     "name": "Conexiones",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
-    },
-    {
-     "name": "Management Console",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
-    },
-    {
-     "name": "Remote Management",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "Remote & Tensor : Scheduled Maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/fqjg2dl68rps"
-    }
-   ]
-  },
-  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2525,6 +2492,32 @@
      "name": "Instancia UE",
      "status": "operational",
      "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "teamviewer",
+   "name": "TeamViewer",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.teamviewer.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Conexiones",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Management Console",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Remote Management",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2615,7 +2608,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 820,
+   "latency_ms": 602,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2627,7 +2620,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1368,
+   "latency_ms": 1000,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2639,7 +2632,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 617,
+   "latency_ms": 1179,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2651,7 +2644,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 773,
+   "latency_ms": 735,
    "since": "2026-11-27T00:28:06Z",
    "detail": "",
    "fails": 0
@@ -2663,7 +2656,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 593,
+   "latency_ms": 559,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2675,7 +2668,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 900,
+   "latency_ms": 721,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2687,7 +2680,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 410,
+   "latency_ms": 324,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2699,7 +2692,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 613,
+   "latency_ms": 513,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2711,7 +2704,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1597,
+   "latency_ms": 1225,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2723,7 +2716,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 502,
+   "latency_ms": 629,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2735,7 +2728,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1276,
+   "latency_ms": 992,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2747,7 +2740,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1036,
+   "latency_ms": 448,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2759,7 +2752,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 772,
+   "latency_ms": 352,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2771,7 +2764,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 266,
+   "latency_ms": 145,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2783,7 +2776,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 563,
+   "latency_ms": 119,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2795,7 +2788,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 232,
+   "latency_ms": 126,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2807,7 +2800,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 182,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +2812,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 807,
+   "latency_ms": 681,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2831,7 +2824,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1315,
+   "latency_ms": 834,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2843,7 +2836,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 432,
+   "latency_ms": 594,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2855,7 +2848,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 876,
+   "latency_ms": 665,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2867,7 +2860,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1386,
+   "latency_ms": 1634,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3298,7 +3291,7 @@
    "group": "Acceso remoto y RMM",
    "status": "maintenance",
    "start": "2026-11-28T19:03:12Z",
-   "end": null,
+   "end": "2026-11-28T22:07:41Z",
    "detail": "Remote & Tensor : Scheduled Maintenance",
    "components": [
     "Conexiones",
@@ -3370,5 +3363,5 @@
    "components": []
   }
  ],
- "fingerprint": "935f4dee9f577a3303d095cae950d079c6b4b40c28ca821d2e6cccf0d578cb90"
+ "fingerprint": "d567d317905ecdc353af0a373d25bbbe35937c014a9e4ce221d390d195b8858f"
 }
