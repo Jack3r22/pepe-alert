@@ -1,0 +1,27 @@
+{
+ "api/posts/mac": {
+  "code": 200,
+  "ctype": "application/json; charset=utf-8",
+  "body": "{\"Id\":\"c07eb1a6-9b09-40fc-aa33-91b8638fb931\",\"AuthoredDateTime\":\"2026-11-14T05:42:35+00:00\",\"InternalDateTime\":\"2026-11-28T08:53:24+00:00\",\"LastUpdatedTime\":\"2026-11-28T09:03:00.6554114+00:00\",\"Title\":\"\",\"Message\":\"<div>This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference&nbsp;<a target=\\\"_blank\\\" href=\\\"https://www.twitter.com/MSFT365Status\\\">https://www.twitter.com/MSFT365Status</a>&nbsp;for additional insights into widespread, active incidents.</div>\",\"Status\":\"Available\"}"
+ },
+ "api/feed/mac": {
+  "code": 200,
+  "ctype": "application/rss+xml",
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<rss xmlns:a10=\"http://www.w3.org/2005/Atom\" version=\"2.0\">\r\n  <channel>\r\n    <title>Microsoft Admin Center Status</title>\r\n    <link>https://status.cloud.microsoft/</link>\r\n    <description>Microsoft Admin Center Status</description>\r\n    <lastBuildDate>Sat, 28 Nov 2026 09:03:55 Z</lastBuildDate>\r\n    <item>\r\n      <guid isPermaLink=\"false\">c07eb1a6-9b09-40fc-aa33-91b8638fb931</guid>\r\n      <link>https://status.cloud.microsoft/</link>\r\n      <title>Microsoft Admin Center</title>\r\n      <description>&lt;div&gt;This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference&amp;nbsp;&lt;a target=\"_blank\" href=\"https://www.twitter.com/MSFT365Status\"&gt;https://www.twitter.com/MSFT365Status&lt;/a&gt;&amp;nbsp;for additional insights into widespread, active incidents.&lt;/div&gt;</description>\r\n      <pubDate>Sat, 28 Nov 2026 09:03:00 Z</pubDate>\r\n      <status>Available</status>\r\n    </item>\r\n  </channel>\r\n</rss>"
+ },
+ "api/posts/azure": {
+  "code": 200,
+  "ctype": "application/json; charset=utf-8",
+  "body": "{\"Id\":null,\"AuthoredDateTime\":\"2026-11-28T09:03:00.8011072+00:00\",\"InternalDateTime\":\"0001-01-01T00:00:00+00:00\",\"LastUpdatedTime\":\"2026-11-28T09:03:00.8011072+00:00\",\"Title\":null,\"Message\":\"No Azure issues detected at this time. For more details, please visit the link below.\",\"Status\":\"Available\"}"
+ },
+ "api/posts/ppac": {
+  "code": 200,
+  "ctype": "application/json; charset=utf-8",
+  "body": "{\"Id\":\"9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1\",\"AuthoredDateTime\":\"2025-10-09T09:33:39+00:00\",\"InternalDateTime\":\"2026-11-28T08:53:26+00:00\",\"LastUpdatedTime\":\"2026-11-28T09:03:00.6387256+00:00\",\"Title\":\"\",\"Message\":\"<div><span>This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.</span></div>\",\"Status\":\"Available\"}"
+ },
+ "api/feed/ppac": {
+  "code": 200,
+  "ctype": "application/rss+xml",
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<rss xmlns:a10=\"http://www.w3.org/2005/Atom\" version=\"2.0\">\r\n  <channel>\r\n    <title>Power Platform Admin Center Status</title>\r\n    <link>https://status.cloud.microsoft/</link>\r\n    <description>Power Platform Admin Center Status</description>\r\n    <lastBuildDate>Sat, 28 Nov 2026 09:03:56 Z</lastBuildDate>\r\n    <item>\r\n      <guid isPermaLink=\"false\">9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1</guid>\r\n      <link>https://status.cloud.microsoft/</link>\r\n      <title>Power Platform Admin Center</title>\r\n      <description>&lt;div&gt;&lt;span&gt;This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.&lt;/span&gt;&lt;/div&gt;</description>\r\n      <pubDate>Sat, 28 Nov 2026 09:03:00 Z</pubDate>\r\n      <status>Available</status>\r\n    </item>\r\n  </channel>\r\n</rss>"
+ }
+}
