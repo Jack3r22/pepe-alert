@@ -1,0 +1,74 @@
+{
+ "dns": [
+  "104.21.40.52",
+  "172.67.176.117",
+  "2606:4700:3033::6815:2834",
+  "2606:4700:3037::ac43:b075"
+ ],
+ "cert": {
+  "subject": [
+   [
+    [
+     "commonName",
+     "pulsoit.galgo-node.win"
+    ]
+   ]
+  ],
+  "san": [
+   [
+    "DNS",
+    "pulsoit.galgo-node.win"
+   ]
+  ],
+  "issuer": [
+   [
+    [
+     "countryName",
+     "US"
+    ]
+   ],
+   [
+    [
+     "organizationName",
+     "Google Trust Services"
+    ]
+   ],
+   [
+    [
+     "commonName",
+     "WE1"
+    ]
+   ]
+  ],
+  "notAfter": "Feb 26 11:30:11 2027 GMT"
+ },
+ "https://pulsoit.galgo-node.win/": {
+  "code": 403,
+  "title": "Just a moment...",
+  "x-robots": null,
+  "server": "cloudflare",
+  "cf-ray": "a6191f480b16379e-IAD"
+ },
+ "https://pulsoit.galgo-node.win/estado/ionos/": {
+  "code": 403,
+  "title": "Just a moment...",
+  "x-robots": null,
+  "server": "cloudflare",
+  "cf-ray": "a6191f483a495187-IAD"
+ },
+ "https://pulsoit.galgo-node.win/sitemap.xml": {
+  "code": 403,
+  "title": "Just a moment...",
+  "x-robots": null,
+  "server": "cloudflare",
+  "cf-ray": "a6191f4868065328-IAD"
+ },
+ "https://pulso-it.pages.dev/": {
+  "code": 200,
+  "title": "Pulso IT · Estado de servicios cloud y alertas CVE en España",
+  "x-robots": "noindex",
+  "server": "cloudflare",
+  "cf-ray": "a6191f48acf150a5-IAD"
+ },
+ "dig": "104.21.40.52\n172.67.176.117\n"
+}
