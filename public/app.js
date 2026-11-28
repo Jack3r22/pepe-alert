@@ -12,7 +12,11 @@
   'use strict';
 
   const DATA_URL = 'data.json';
-  const REFRESH_MS = 5 * 60 * 1000;
+  // Las comprobaciones se lanzan a los :07 y :37 (Worker de Cloudflare) y tardan
+  // unos 2-3 min entre ejecutarse y desplegarse. La página se recarga justo después.
+  const CHECK_MINUTES = [7, 37];
+  const CHECK_DELAY_MIN = 4;
+  const FALLBACK_REFRESH_MS = 10 * 60 * 1000;
   const NEW_HOURS = 24;
   const TZ = 'Europe/Madrid';
   const LS = {
@@ -260,9 +264,25 @@
   }
 
   // ── Carga de datos ────────────────────────────────────────────────────────
+  /** Próxima comprobación programada (hora local; los minutos coinciden en cualquier zona con desfase de horas enteras). */
+  function nextCheck(from = new Date()) {
+    const d = new Date(from);
+    d.setSeconds(0, 0);
+    for (let i = 0; i < 120; i++) {
+      d.setMinutes(d.getMinutes() + 1);
+      if (CHECK_MINUTES.includes(d.getMinutes())) return d;
+    }
+    return d;
+  }
+
+  let reloadTimer;
+  function scheduleReload() {
+    clearTimeout(reloadTimer);
+    const at = +nextCheck() + CHECK_DELAY_MIN * 60_000;
+    reloadTimer = setTimeout(() => { if (!document.hidden || notifyCfg.enabled) load(); scheduleReload(); }, at - Date.now());
+  }
+
   async function load() {
-    const btn = $('btn-refresh');
-    btn.classList.add('animate-spin');
     try {
       const [res] = await Promise.all([fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' }), loadLastRun()]);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -272,8 +292,6 @@
       checkNotifications();
     } catch (err) {
       renderBanners(err);
-    } finally {
-      setTimeout(() => btn.classList.remove('animate-spin'), 400);
     }
   }
 
@@ -302,10 +320,11 @@
       h('span', {}, (stackActive() ? 'Mi Stack: ' : '') + OVERALL_LABEL[st]),
     );
     const up = $('updated');
+    const next = fmtTime.format(nextCheck());
     if (lastRun) {
-      up.textContent = `Comprobado: ${rel(lastRun.time)}`;
+      up.textContent = `Comprobado: ${rel(lastRun.time)} · próxima ${next}`;
       up.title = `Última comprobación: ${abs(lastRun.time)} (${lastRun.ok ? 'correcta' : 'con errores'}). `
-        + `Último cambio en los datos: ${abs(data.generated_at)}. Hora peninsular.`;
+        + `Último cambio en los datos: ${abs(data.generated_at)}. Se comprueba a los :07 y :37 de cada hora y la página se actualiza sola. Hora peninsular.`;
     } else {
       up.textContent = `Datos: ${rel(data.generated_at)}`;
       up.title = `Último cambio en los datos: ${abs(data.generated_at)} (hora peninsular). Solo se reescriben cuando cambia algo.`;
@@ -1002,7 +1021,6 @@
     q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { filters.q = q.value.trim(); data && renderAlerts(); }, 150); });
     src.addEventListener('change', () => { filters.src = src.value; saveFilters(); data && renderAlerts(); });
 
-    $('btn-refresh').addEventListener('click', load);
     $('btn-theme').addEventListener('click', toggleTheme);
     $('btn-stack').addEventListener('click', () => toggleStack());
     $('btn-stack-edit').addEventListener('click', openStackDialog);
@@ -1045,13 +1063,14 @@
       const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName);
       if (e.key === '/' && !typing) { e.preventDefault(); q.focus(); }
       else if (e.key === 'Escape' && document.activeElement === q) { q.value = ''; filters.q = ''; q.blur(); data && renderAlerts(); }
-      else if (!typing && e.key.toLowerCase() === 'r') load();
       else if (!typing && e.key.toLowerCase() === 't') toggleTheme();
       else if (!typing && e.key.toLowerCase() === 's') toggleStack();
     });
 
-    // Recarga periódica. Con los avisos activos también en segundo plano, para poder avisar.
-    setInterval(() => { if (!document.hidden || notifyCfg.enabled) load(); }, REFRESH_MS);
+    // Recarga justo después de cada comprobación programada, más una de respaldo
+    // por si el navegador congela los temporizadores (pestañas en segundo plano).
+    scheduleReload();
+    setInterval(() => { if (!document.hidden || notifyCfg.enabled) load(); }, FALLBACK_REFRESH_MS);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
     // Refresca los "hace X min" sin pedir datos.
     setInterval(() => { if (data && !document.hidden) { renderHeader(); renderBanners(); } }, 60_000);

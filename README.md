@@ -11,7 +11,7 @@
 ┌───────────────────────────────┐   commit   ┌──────────────────────────┐
 │ scripts/update_data.py        │──────────▶ │ public/index.html        │
 │  · RSS INCIBE / CCN-CERT      │  (solo si  │ public/app.js            │──▶ navegador
-│  · CISA KEV (JSON)            │   cambia   │ public/data.json         │    (refresca cada 5 min)
+│  · CISA KEV (JSON)            │   cambia   │ public/data.json         │    (se actualiza tras cada comprobación)
 │  · Statuspage, Google, Azure… │   algo)    └──────────────────────────┘
 │  · Comprobaciones HTTP        │
 └───────────────────────────────┘

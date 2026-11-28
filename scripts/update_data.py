@@ -55,6 +55,7 @@ HTTP_TIMEOUT = 15            # segundos por petición
 FEED_TIMEOUT = 35
 SOURCE_GRACE_RUNS = 3        # fallos seguidos antes de marcar una fuente en rojo
 SLOW_MS = 3000               # por encima -> "degradado"
+HTTP_CONFIRM_RUNS = 2        # fallos seguidos antes de marcar una comprobación HTTP como "Caído"
 HEARTBEAT_HOURS = 6          # reescribir aunque no haya cambios cada N horas
 HISTORY_DAYS = 7             # días de historial de caídas que se guardan en data.json
 HISTORY_MAX_EVENTS = 600
@@ -1146,12 +1147,21 @@ def run_http_check(check: dict[str, Any], previous: dict[str, Any] | None) -> di
         if attempt == 1:
             time.sleep(3)
 
+    # Un único fallo desde el runner (que está fuera de España) no basta: puede ser
+    # un corte puntual entre GitHub y el servidor. Se confirma en la siguiente ronda.
+    fails = 0
+    if status == "major_outage":
+        fails = int((previous or {}).get("fails", 0)) + 1
+        if fails < HTTP_CONFIRM_RUNS:
+            status = "degraded"
+            detail = f"{detail} · sin confirmar: se vuelve a comprobar en la próxima ronda"
+
     since = iso(now_utc())
     if previous and previous.get("status") == status and previous.get("since"):
         since = previous["since"]
     return {"id": check["id"], "name": check["name"], "group": check.get("group", "Otros"),
             "url": check["url"], "status": status, "http_code": code, "latency_ms": latency,
-            "since": since, "detail": detail}
+            "since": since, "detail": detail, "fails": fails}
 
 
 # ═════════════════════════════════════════════════════════════════════════════
