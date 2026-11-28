@@ -37,7 +37,7 @@
   let data = null;
   let lastVisit = 0;
   const filters = Object.assign(
-    { sev: '', src: '', q: '', pyme: false, kev: false },
+    { sev: '', src: '', q: '', pyme: false, kev: false, cloudBad: false },
     readLS(LS.filters, {}),
   );
 
@@ -199,27 +199,70 @@
     ]);
   }
 
+  function chip(c) {
+    const s = STATUS[c.status] || STATUS.unknown;
+    const bad = c.status !== 'operational';
+    return h('span', {
+      class: `inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[11px] ${bad
+        ? 'bg-slate-100 font-medium ' + s.text + ' dark:bg-slate-800'
+        : 'text-slate-500 dark:text-slate-400'}`,
+      title: `${c.name}: ${s.label}${c.detail ? ' · ' + c.detail : ''}`,
+    }, [h('span', { class: `h-1.5 w-1.5 shrink-0 rounded-full ${s.dot}` }), c.name]);
+  }
+
+  function cloudCard(c) {
+    const bad = c.status !== 'operational';
+    const comps = c.components || [];
+    const body = [];
+    if (comps.length) body.push(h('div', { class: 'flex flex-wrap gap-x-1 gap-y-0.5' }, comps.map(chip)));
+    if (bad && c.description && !comps.length) body.push(h('div', { class: 'text-xs text-slate-500' }, c.description));
+    if (c.note) body.push(h('div', { class: 'text-xs text-slate-500' }, c.note));
+    for (const i of c.incidents || []) {
+      body.push(h('div', { class: 'flex items-start gap-2 text-xs' }, [
+        h('span', { class: `mt-1 h-1.5 w-1.5 shrink-0 rounded-full ${(STATUS[i.impact] || STATUS.unknown).dot}` }),
+        extLink(i.url, 'min-w-0 hover:underline', [i.title, i.status ? h('span', { class: 'text-slate-500' }, ` · ${i.status}`) : null]),
+      ]));
+    }
+    return h('div', {
+      class: `min-w-0 rounded-lg border px-3 py-2 ${bad
+        ? 'border-slate-300 bg-slate-50 dark:border-slate-700 dark:bg-slate-800/60'
+        : 'border-slate-200 dark:border-slate-800'}`,
+      title: c.description || '',
+    }, [
+      h('div', { class: 'flex items-center justify-between gap-2' }, [
+        extLink(c.url, 'min-w-0 truncate text-sm font-medium hover:underline', c.name),
+        statusBadge(c.status),
+      ]),
+      body.length ? h('div', { class: 'mt-1.5 space-y-1' }, body) : null,
+    ]);
+  }
+
   function renderCloud() {
     const ok = data.cloud.filter((c) => c.status === 'operational').length;
     $('cloud-count').textContent = `${ok}/${data.cloud.length} OK`;
-    $('cloud').replaceChildren(...data.cloud.map((c) => {
-      const bad = c.status !== 'operational';
-      const details = [];
-      if (c.affected?.length) details.push(h('div', { class: 'text-xs text-slate-500' }, `Afectado: ${c.affected.join(', ')}`));
-      for (const i of c.incidents || []) {
-        details.push(h('div', { class: 'flex items-start gap-2 text-xs' }, [
-          h('span', { class: `mt-1 h-1.5 w-1.5 shrink-0 rounded-full ${(STATUS[i.impact] || STATUS.unknown).dot}` }),
-          extLink(i.url, 'hover:underline', [i.title, i.status ? h('span', { class: 'text-slate-500' }, ` · ${i.status}`) : null]),
-        ]));
-      }
-      return h('div', { class: `rounded-lg px-3 py-2 ${bad ? 'bg-slate-100 dark:bg-slate-800/60' : ''}` }, [
-        h('div', { class: 'flex items-center justify-between gap-2' }, [
-          extLink(c.url, 'truncate text-sm font-medium hover:underline', c.name),
-          statusBadge(c.status),
+    const onlyBad = $('f-cloud-bad').checked;
+    const order = data.cloud_groups || [];
+    const groups = new Map(order.map((g) => [g, []]));
+    for (const c of data.cloud) {
+      if (onlyBad && c.status === 'operational') continue;
+      const g = c.group || 'Otros';
+      if (!groups.has(g)) groups.set(g, []);
+      groups.get(g).push(c);
+    }
+    const sections = [...groups].filter(([, items]) => items.length).map(([name, items]) => {
+      const issues = items.filter((c) => !['operational', 'maintenance'].includes(c.status)).length;
+      const maint = items.filter((c) => c.status === 'maintenance').length;
+      return h('div', {}, [
+        h('div', { class: 'mb-2 flex items-baseline gap-2' }, [
+          h('h3', { class: 'text-xs font-semibold text-slate-600 dark:text-slate-300' }, name),
+          h('span', { class: `font-mono text-[11px] ${issues ? 'text-amber-600 dark:text-amber-400' : maint ? 'text-sky-600 dark:text-sky-400' : 'text-slate-500'}` },
+            [issues ? `${issues} con incidencias` : null, maint ? `${maint} en mantenimiento` : null].filter(Boolean).join(' · ') || 'todo operativo'),
         ]),
-        details.length ? h('div', { class: 'mt-1.5 space-y-1' }, details) : null,
+        h('div', { class: 'grid items-start gap-2 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4' }, items.map(cloudCard)),
       ]);
-    }));
+    });
+    $('cloud').replaceChildren(...(sections.length ? sections
+      : [h('p', { class: 'py-4 text-center text-sm text-slate-500' }, 'Ningún proveedor con incidencias.')]));
   }
 
   function renderChecks() {
@@ -290,10 +333,14 @@
     return h('span', { class: `rounded px-1.5 py-0.5 text-[11px] font-medium ${cls}` }, text);
   }
 
+  const ALERTS_PAGE = 25;
+  let showAllAlerts = false;
+
   function renderAlerts() {
-    const list = data.alerts.filter(matches);
-    $('alert-count').textContent = `${list.length}/${data.alerts.length}`;
-    if (!list.length) {
+    const all = data.alerts.filter(matches);
+    const list = showAllAlerts ? all : all.slice(0, ALERTS_PAGE);
+    $('alert-count').textContent = `${all.length}/${data.alerts.length}`;
+    if (!all.length) {
       $('alerts').replaceChildren(h('li', { class: 'py-8 text-center text-sm text-slate-500' },
         data.alerts.length ? 'Ninguna alerta coincide con los filtros.' : 'Sin alertas en los últimos 30 días.'));
       return;
@@ -323,22 +370,38 @@
         tags.length ? h('div', { class: 'mt-1.5 flex flex-wrap gap-1' }, tags) : null,
       ]);
     }));
+    if (all.length > ALERTS_PAGE) {
+      $('alerts').append(h('li', { class: 'pt-1 text-center' }, h('button', {
+        type: 'button',
+        class: 'rounded-md px-3 py-1.5 text-sm font-medium text-sky-600 ring-1 ring-inset ring-slate-300 hover:bg-slate-100 dark:text-sky-400 dark:ring-slate-700 dark:hover:bg-slate-800',
+        onclick: () => { showAllAlerts = !showAllAlerts; renderAlerts(); },
+      }, showAllAlerts ? 'Mostrar solo las 25 más recientes' : `Ver todas (${all.length})`)));
+    }
   }
 
   function renderSources() {
-    $('sources').replaceChildren(...data.sources.map((s) => h('span', {
-      class: `inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 ring-1 ring-inset ${s.ok
-        ? 'text-slate-600 ring-slate-300 dark:text-slate-400 dark:ring-slate-700'
-        : 'bg-red-500/10 text-red-700 ring-red-500/40 dark:text-red-300'}`,
-      title: s.ok ? 'Consultada correctamente' : `Error: ${s.error}`,
-    }, [h('span', { class: `h-1.5 w-1.5 rounded-full ${s.ok ? 'bg-emerald-500' : 'bg-red-500'}` }), s.name])));
+    $('sources').replaceChildren(...data.sources.map((s) => {
+      const state = s.ok ? 'ok' : s.transient ? 'transient' : 'error';
+      const cls = {
+        ok: 'text-slate-600 ring-slate-300 dark:text-slate-400 dark:ring-slate-700',
+        transient: 'bg-amber-500/10 text-amber-700 ring-amber-500/40 dark:text-amber-300',
+        error: 'bg-red-500/10 text-red-700 ring-red-500/40 dark:text-red-300',
+      }[state];
+      const dot = { ok: 'bg-emerald-500', transient: 'bg-amber-500', error: 'bg-red-500' }[state];
+      const title = state === 'ok' ? 'Consultada correctamente'
+        : `${state === 'transient' ? 'Fallo puntual' : 'Error'} desde ${abs(s.failing_since)}: ${s.error}`;
+      return h('span', { class: `inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 ring-1 ring-inset ${cls}`, title },
+        [h('span', { class: `h-1.5 w-1.5 rounded-full ${dot}` }), s.name.replace(/^Estado /, '')]);
+    }));
   }
 
   // ── Filtros y eventos ─────────────────────────────────────────────────────
   function saveFilters() { writeLS(LS.filters, { ...filters, q: '' }); }
 
   function bind() {
-    const q = $('q'), src = $('src'), pyme = $('f-pyme'), kev = $('f-kev');
+    const q = $('q'), src = $('src'), pyme = $('f-pyme'), kev = $('f-kev'), cloudBad = $('f-cloud-bad');
+    cloudBad.checked = filters.cloudBad;
+    cloudBad.addEventListener('change', () => { filters.cloudBad = cloudBad.checked; saveFilters(); data && renderCloud(); });
     pyme.checked = filters.pyme;
     kev.checked = filters.kev;
     let t;
