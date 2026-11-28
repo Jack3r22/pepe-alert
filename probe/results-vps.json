@@ -1,0 +1,1523 @@
+{
+ "clouding": {
+  "https://status.clouding.io": {
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='status.clouding.io', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
+  },
+  "https://clouding.io/status": {
+   "code": 404,
+   "final": "https://clouding.io/status",
+   "server": "cloudflare",
+   "title": "404",
+   "gen": [],
+   "api": {}
+  }
+ },
+ "stackscale": {
+  "https://status.stackscale.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.stackscale.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+  }
+ },
+ "gigas": {
+  "https://status.gigas.com": {
+   "error": "SSLError: HTTPSConnectionPool(host='status.gigas.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVeri"
+  },
+  "https://estado.gigas.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.gigas.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("
+  }
+ },
+ "cdmon": {
+  "https://estado.cdmon.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.cdmon.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("
+  },
+  "https://status.cdmon.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.cdmon.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("
+  }
+ },
+ "raiola": {
+  "https://status.raiolanetworks.com": {
+   "code": 200,
+   "final": "https://status.raiolanetworks.com/",
+   "server": "",
+   "title": "Estado de los servicios de Raiola Networks",
+   "gen": [
+    "cachet"
+   ],
+   "api": {
+    "/rss": {
+     "ct": "application/rss+xml; charset=UTF-8",
+     "len": 13100,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\"> <channel> <title><![CDATA[ Estado de los servicios de Raiola Networks RSS feed ]]></title> <link><![CDATA[ https://status.raiolanetworks.com/rss ]]></link> <description><![CDATA[ Revisa el estado en tiempo real de los servicios de alojamiento web de Raiola Networks. Consulta las incidencias actuales y ac"
+    }
+   }
+  },
+  "https://estado.raiolanetworks.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.raiolanetworks.com', port=443): Max retries exceeded with url: / (Caused by NameResolut"
+  },
+  "https://status.raiolanetworks.es": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.raiolanetworks.es', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
+  }
+ },
+ "webempresa": {
+  "https://status.webempresa.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.webempresa.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+  },
+  "https://estado.webempresa.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.webempresa.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+  }
+ },
+ "hostinet": {
+  "https://status.hostinet.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.hostinet.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
+  },
+  "https://estado.hostinet.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.hostinet.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
+  }
+ },
+ "dondominio": {
+  "https://status.dondominio.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.dondominio.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+  },
+  "https://estado.dondominio.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.dondominio.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+  }
+ },
+ "loading": {
+  "https://status.loading.es": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.loading.es', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
+  },
+  "https://estado.loading.es": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.loading.es', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
+  }
+ },
+ "hostalia": {
+  "https://status.hostalia.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.hostalia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
+  },
+  "https://estado.hostalia.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.hostalia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
+  }
+ },
+ "nominalia": {
+  "https://status.nominalia.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.nominalia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
+  }
+ },
+ "sered": {
+  "https://status.sered.net": {
+   "code": 200,
+   "final": "https://status.sered.net/",
+   "server": "AtlassianEdge",
+   "title": "Sered Status Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 2406,
+     "head": "{\"page\":{\"id\":\"ztnxp7m06xhf\",\"name\":\"Sered Status\",\"url\":\"https://status.sered.net\",\"time_zone\":\"Europe/Madrid\",\"updated_at\":\"2026-11-28T10:24:50.710+01:00\"},\"components\":[{\"id\":\"9363tjwxz3mf\",\"name\":\"SERED.NET\",\"status\":\"operational\",\"created_at\":\"2023-03-24T10:09:04.122+01:00\",\"updated_at\":\"2023-03-24T10:09:04.122+01:00\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":null,\"group_i",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "SERED.NET",
+      "Web Corporativa",
+      "Aire Networks Talavera",
+      "Area de clientes",
+      "Infrastuctura / CPD",
+      "AireNetworks Madrid"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 20279,
+     "head": "{ \"page\": { \"id\": \"ztnxp7m06xhf\", \"name\": \"Sered Status\", \"url\": \"https://status.sered.net\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"SERED.NET\",\"created_at\":\"2023-03-24T10:09:04.122+01:00\",\"updated_at\":\"2023-03-24T10:09:04.122+01:00\",\"position\":1,\"description\":null,\"showcase\":false,\"",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "SERED.NET",
+      "Infrastuctura / CPD"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 12068,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>Sered Status Status - Incident History</title> <link>https://status.sered.net</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 10:24:50 +0100</pubDate> <item> <title>PHP Security Mitigation</title> <description> &lt;p&gt; &l"
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 12209,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.sered.net,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.sered.net\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.sered.net/history.atom\"/> <title>Sered Status Status - Incident History</title> <updated>2026-11-28T10:24:50"
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 12209,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.sered.net,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.sered.net\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.sered.net/history.atom\"/> <title>Sered Status Status - Incident History</title> <updated>2026-11-28T10:24:50"
+    }
+   }
+  }
+ },
+ "neodigit": {
+  "https://status.neodigit.net": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.neodigit.net', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
+  },
+  "https://estado.neodigit.net": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.neodigit.net', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
+  }
+ },
+ "factoriadigital": {
+  "https://status.factoriadigital.com": {
+   "code": 200,
+   "final": "https://status.factoriadigital.com/status/sistemas",
+   "server": "nginx",
+   "title": "Estado de sistemas de FactoriaDigital",
+   "gen": [],
+   "api": {
+    "/rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 543,
+     "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?> <rss version=\"2.0\"> <channel> <title>Estado de sistemas de FactoriaDigital RSS Feed</title> <link>https://status.factoriadigital.com/status/sistemas</link> <description>Current status: All Systems Operational</description> <lastBuildDate>Sat, 28 Nov 2026 10:22:48 GMT</lastBuildDate> <docs>https://validator.w3.org/fe"
+    }
+   }
+  }
+ },
+ "axarnet": {
+  "https://status.axarnet.es": {
+   "error": "SSLError: HTTPSConnectionPool(host='status.axarnet.es', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1"
+  }
+ },
+ "ionos-es": {
+  "https://status.ionos.es": {
+   "error": "SSLError: HTTPSConnectionPool(host='status.ionos.es', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerif"
+  },
+  "https://www.ionos-status.com": {
+   "code": 200,
+   "final": "https://www.ionos-status.com/",
+   "server": "AtlassianEdge",
+   "title": "ionos.com Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 21108,
+     "head": "{\"page\":{\"id\":\"l4wxddfpxjw0\",\"name\":\"ionos.com\",\"url\":\"https://www.ionos-status.com\",\"time_zone\":\"America/New_York\",\"updated_at\":\"2026-11-28T04:24:35.231-05:00\"},\"components\":[{\"id\":\"9dypnyz2k946\",\"name\":\"Web Hosting\",\"status\":\"operational\",\"created_at\":\"2018-09-28T08:47:11.609-04:00\",\"updated_at\":\"2026-10-22T03:45:24.248-04:00\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":null,\"g",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "Web Hosting",
+      "Customer Hotline",
+      "MyWebsite (ordered after 09/06/2017)",
+      "ListLocal",
+      "Contract Activation",
+      "Online Store",
+      "Webmail",
+      "Microsoft 365",
+      "DNS",
+      "Email Archiving",
+      "IONOS",
+      "IONOS Login",
+      "Managed Dedicated Server",
+      "AI Receptionist",
+      "IONOS Control Panel",
+      "RankingCoach",
+      "HiDrive",
+      "Email",
+      "Registry Interface",
+      "Dedicated Server",
+      "Support Tool",
+      "MyWebsite (ordered before 09/06/2017)",
+      "Microsoft Exchange",
+      "Web Hosting Windows",
+      "IONOS Order Page",
+      "Sending Emails",
+      "E-Mail Marketing",
+      "Cloud Server",
+      "Cancellation Service",
+      "SSL",
+      "Google Workspace",
+      "Office",
+      "MyWebsite NOW",
+      "MyDefender",
+      "Wordpress Hosting",
+      "Receiving Emails",
+      "SEM Service",
+      "Billing Service",
+      "OX App Suite",
+      "Wordpress Pro",
+      "Website Builder",
+      "Virtual Server",
+      "IONOS Help Center",
+      "Online Storage & Backup",
+      "Domains",
+      "SiteAnalytics",
+      "VPS",
+      "Deploy Now",
+      "IONOS email migration",
+      "Website Builder",
+      "Cloud Backup",
+      "Mail client",
+      "Hosting",
+      "Cloud Panel",
+      "Server & Cloud",
+      "Nextcloud Workspace",
+      "eCommerce",
+      "Online Marketing",
+      "Contract Management",
+      "Customer Service",
+      "AI Tools",
+      "Partner Portal"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 42148,
+     "head": "{ \"page\": { \"id\": \"l4wxddfpxjw0\", \"name\": \"ionos.com\", \"url\": \"https://www.ionos-status.com\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"IONOS\",\"created_at\":\"2024-03-27T02:51:01.118-04:00\",\"updated_at\":\"2024-03-27T02:51:18.545-04:00\",\"position\":1,\"description\":null,\"showcase\":false,\"sta",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "IONOS",
+      "Email",
+      "Office",
+      "Online Storage & Backup",
+      "Domains",
+      "Website Builder",
+      "Hosting",
+      "Server & Cloud",
+      "eCommerce",
+      "Online Marketing",
+      "Contract Management",
+      "Customer Service",
+      "AI Tools",
+      "Partner Portal"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 34387,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>ionos.com Status - Incident History</title> <link>https://www.ionos-status.com</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 04:24:35 -0500</pubDate> <item> <title>Limited functionality of Support Tools</title> <descripti"
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 34604,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:www.ionos-status.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://www.ionos-status.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://www.ionos-status.com/history.atom\"/> <title>ionos.com Status - Incident History</title> <updated>2026-11-28"
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 34604,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:www.ionos-status.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://www.ionos-status.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://www.ionos-status.com/history.atom\"/> <title>ionos.com Status - Incident History</title> <updated>2026-11-28"
+    }
+   }
+  },
+  "https://status.ionos.de": {
+   "error": "SSLError: HTTPSConnectionPool(host='status.ionos.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerif"
+  }
+ },
+ "arsys": {
+  "https://estado.arsys.es": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.arsys.es', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\""
+  },
+  "https://status.arsys.net": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.arsys.net', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("
+  }
+ },
+ "dinahosting": {
+  "https://estado.dinahosting.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='estado.dinahosting.com', port=443): Max retries exceeded with url: / (Caused by NameResolution"
+  }
+ },
+ "vultr": {
+  "https://status.vultr.com": {
+   "code": 403,
+   "final": "https://status.vultr.com/",
+   "server": "cloudflare",
+   "title": "Just a moment...",
+   "gen": [],
+   "api": {}
+  }
+ },
+ "linode": {
+  "https://status.linode.com": {
+   "code": 200,
+   "final": "https://status.linode.com/",
+   "server": "AtlassianEdge",
+   "title": "Linode Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 92246,
+     "head": "{\"page\":{\"id\":\"8dn0wstr1chc\",\"name\":\"Linode\",\"url\":\"https://status.linode.com\",\"time_zone\":\"Etc/UTC\",\"updated_at\":\"2026-11-28T09:24:20.758Z\"},\"components\":[{\"id\":\"v8zpnn61fcdm\",\"name\":\"US-East (Newark)\",\"status\":\"operational\",\"created_at\":\"2014-03-13T15:47:50.476Z\",\"updated_at\":\"2026-11-25T18:49:43.313Z\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":null,\"group_id\":\"kb0cf2d0rryb\",\"",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "US-East (Newark)",
+      "Linode.com",
+      "US-East (Newark) Block Storage",
+      "US-East (Newark) NodeBalancers",
+      "US-East (Newark) Backups",
+      "US-East (Newark) Object Storage",
+      "US-East (Newark) Linode Kubernetes Engine",
+      "US-East (Newark)",
+      "Akamai Cloud Pulse (ACLP) - Alerts",
+      "Customer Security Advisory",
+      "Cloud Manager and API",
+      "US-Central (Dallas)",
+      "US-Central (Dallas) Block Storage",
+      "US-Central (Dallas) NodeBalancers",
+      "US-Central (Dallas) Backups",
+      "US-Central (Dallas) Linode Kubernetes Engine",
+      "US-Southeast (Atlanta) Object Storage",
+      "US-Central (Dallas)",
+      "Akamai Cloud Pulse (ACLP) - Logs",
+      "US-West (Fremont)",
+      "Hosted DNS Service",
+      "US-West (Fremont) Block Storage",
+      "US-West (Fremont) NodeBalancers",
+      "US-West (Fremont) Backups",
+      "US-West (Fremont) Linode Kubernetes Engine",
+      "US-IAD (Washington) Object Storage",
+      "US-West (Fremont)",
+      "Akamai Cloud Pulse (ACLP) - Metrics",
+      "US-Southeast (Atlanta)",
+      "US-Southeast (Atlanta) NodeBalancers",
+      "US-Southeast (Atlanta) Backups",
+      "Longview",
+      "US-Southeast (Atlanta) Block Storage",
+      "US-Southeast (Atlanta) Linode Kubernetes Engine",
+      "US-ORD (Chicago) Object Storage",
+      "US-Southeast (Atlanta)",
+      "EU-Central (Frankfurt) Object Storage",
+      "Managed Databases",
+      "US-IAD (Washington)",
+      "US-IAD (Washington) Backups",
+      "US-IAD (Washington) Block Storage",
+      "US-IAD (Washington) NodeBalancers",
+      "US-IAD (Washington) Linode Kubernetes Engine",
+      "US-IAD (Washington)",
+      "Regions",
+      "AP-South (Singapore) Object Storage",
+      "US-ORD (Chicago)",
+      "US-ORD (Chicago) Backups",
+      "US-ORD (Chicago) Block Storage",
+      "US-ORD (Chicago) NodeBalancers",
+      "US-ORD (Chicago) Linode Kubernetes Engine",
+      "US-ORD (Chicago)",
+      "Backups",
+      "CA-Central (Toronto)",
+      "CA-Central (Toronto) Block Storage",
+      "CA-Central (Toronto) NodeBalancers",
+      "CA-Central (Toronto) Backups",
+      "CA-Central (Toronto) Linode Kubernetes Engine",
+      "FR-PAR (Paris) Object Storage",
+      "CA-Central (Toronto)",
+      "EU-West (London)",
+      "Block Storage",
+      "EU-West (London) Block Storage",
+      "EU-West (London) NodeBalancers",
+      "EU-West (London) Backups",
+      "EU-West (London) Linode Kubernetes Engine",
+      "SE-STO (Stockholm) Object Storage",
+      "EU-West (London)",
+      "EU-Central (Frankfurt)",
+      "EU-Central (Frankfurt) Block Storage",
+      "NodeBalancers",
+      "EU-Central (Frankfurt)  NodeBalancers",
+      "EU-Central (Frankfurt) Backups",
+      "EU-Central (Frankfurt) Linode Kubernetes Engine",
+      "US-SEA (Seattle) Object Storage",
+      "EU-Central (Frankfurt)",
+      "Object Storage",
+      "FR-PAR (Paris)",
+      "FR-PAR (Paris) Backups",
+      "FR-PAR (Paris) Block Storage",
+      "FR-PAR (Paris) NodeBalancers",
+      "FR-PAR (Paris) Linode Kubernetes Engine",
+      "JP-OSA (Osaka) Object Storage",
+      "FR-PAR (Paris)",
+      "AP-South (Singapore)",
+      "AP-South (Singapore) Block Storage",
+      "AP-South (Singapore) NodeBalancers",
+      "AP-South (Singapore) Backups",
+      "Linode Kubernetes Engine",
+      "AP-South (Singapore) Linode Kubernetes Engine",
+      "IN-MAA (Chennai) Object Storage",
+      "AP-South (Singapore)",
+      "AP-Northeast-2 (Tokyo 2)",
+      "AP-Northeast-2 (Tokyo 2) NodeBalancers",
+      "AP-Northeast-2 (Tokyo 2) Backups",
+      "AP-Northeast-2 (Tokyo 2) Block Storage",
+      "AP-Northeast (Tokyo 2) Linode Kubernetes Engine",
+      "ID-CGK (Jakarta) Object Storage",
+      "Metadata Service",
+      "AP-Northeast-2 (Tokyo 2)",
+      "AP-West (Mumbai)",
+      "AP-West (Mumbai) Block Storage",
+      "AP-West (Mumbai) NodeBalancers",
+      "AP-West (Mumbai) Backups",
+      "AP-West (Mumbai) Linode Kubernetes Engine",
+      "BR-GRU (Sao Paulo) Object Storage",
+      "AP-West (Mumbai)",
+      "Observability",
+      "AP-Southeast (Sydney)",
+      "AP-Southeast (Sydney) NodeBalancers",
+      "AP-Southeast (Sydney) Backups",
+      "AP-Southeast (Sydney) Linode Kubernetes Engine",
+      "AP-Southeast (Sydney) Block Storage",
+      "ES-MAD (Madrid) Object Storage",
+      "AP-Southeast (Sydney)",
+      "Customer Service, Documentation and Community",
+      "SE-STO (Stockholm)",
+      "SE-STO (Stockholm) Backups",
+      "SE-STO (Stockholm) Block Storage",
+      "SE-STO (Stockholm) NodeBalancers"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 54449,
+     "head": "{ \"page\": { \"id\": \"8dn0wstr1chc\", \"name\": \"Linode\", \"url\": \"https://status.linode.com\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"Linode.com\",\"created_at\":\"2018-09-12T17:50:34.088Z\",\"updated_at\":\"2026-11-05T17:23:16.094Z\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":nu",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "Linode.com",
+      "Cloud Manager and API",
+      "Hosted DNS Service",
+      "Longview",
+      "Managed Databases",
+      "Regions",
+      "Backups",
+      "Block Storage",
+      "NodeBalancers",
+      "Object Storage",
+      "Linode Kubernetes Engine",
+      "Metadata Service",
+      "Observability",
+      "Customer Service, Documentation and Community"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 49356,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>Linode Status - Incident History</title> <link>https://status.linode.com</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 09:24:20 +0000</pubDate> <item> <title>Scheduled Maintenance for Linode Cloud Manager, API, CLI</title> "
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 48075,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.linode.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.linode.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.linode.com/history.atom\"/> <title>Linode Status - Incident History</title> <updated>2026-11-28T09:24:20Z</"
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 48075,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.linode.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.linode.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.linode.com/history.atom\"/> <title>Linode Status - Incident History</title> <updated>2026-11-28T09:24:20Z</"
+    }
+   }
+  }
+ },
+ "upcloud": {
+  "https://status.upcloud.com": {
+   "code": 200,
+   "final": "https://status.upcloud.com/",
+   "server": "AtlassianEdge",
+   "title": "UpCloud Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 59483,
+     "head": "{\"page\":{\"id\":\"k11q7x12bmjp\",\"name\":\"UpCloud\",\"url\":\"https://status.upcloud.com\",\"time_zone\":\"Etc/UTC\",\"updated_at\":\"2026-11-28T09:24:18.510Z\"},\"components\":[{\"id\":\"580b666ff72q\",\"name\":\"General\",\"status\":\"operational\",\"created_at\":\"2021-12-15T12:03:52.909Z\",\"updated_at\":\"2026-08-19T10:30:10.613Z\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":\"2021-12-15\",\"group_id\":null,\"page_id\":",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "General",
+      "AU-SYD1: Cloud Servers",
+      "DE-FRA1: Cloud Servers",
+      "ES-MAD1: Cloud Servers",
+      "FI-HEL1: Cloud Servers",
+      "FI-HEL2: Cloud Servers",
+      "NL-AMS1: Cloud Servers",
+      "PL-WAW1: Cloud Servers",
+      "SG-SIN1: Cloud Servers",
+      "UK-LON1: Cloud Servers",
+      "US:CHI1: Cloud Servers",
+      "US-NYC1: Cloud Servers",
+      "US-SJO1: Cloud Servers",
+      "SE-STO1: Cloud Servers",
+      "DK-CPH1: Cloud Servers",
+      "NO-SVG1: Cloud Servers",
+      "FI-HEL1: Network Connections",
+      "UpCloud Control Panel",
+      "UK-LON1: Network Connections",
+      "US-CHI1: Network Connections",
+      "DE-FRA1: Network Connections",
+      "SG-SIN1: Network Connections",
+      "NL-AMS1: Network Connections",
+      "US-SJO1: Network Connections",
+      "US-NYC1: Network Connections",
+      "PL-WAW1: Network Connections",
+      "ES-MAD1: Network Connections",
+      "AU-SYD1: Network Connections",
+      "SE-STO1: Network Connections",
+      "FI-HEL2: Cloud Servers - GPU",
+      "DK-CPH1: Network Connections",
+      "NO-SVG1: Network Connections",
+      "API",
+      "FI-HEL1: Storage Backends",
+      "UK-LON1: Storage Backends",
+      "US-CHI1: Storage Backends",
+      "DE-FRA1: Storage Backends",
+      "SG-SIN1: Storage Backends",
+      "NL-AMS1: Storage Backends",
+      "FI-HEL2: Network Connections",
+      "US-SJO1: Storage Backends",
+      "US-NYC1: Storage Backends",
+      "PL-WAW1: Storage Backends",
+      "ES-MAD1: Storage Backends",
+      "AU-SYD1: Storage Backends",
+      "SE-STO1: Storage Backends",
+      "DK-CPH1: Storage Backends",
+      "NO-SVG1: Storage Backends",
+      "FI-HEL2: Storage Backends",
+      "UpCloud Website",
+      "AU-SYD1: NAT Gateways",
+      "ES-MAD1: NAT Gateways",
+      "PL-WAW1: NAT Gateways",
+      "SG-SIN1: NAT Gateways",
+      "UK-LON1: NAT Gateways",
+      "US-CHI1: NAT Gateways",
+      "US-SJO1: NAT Gateways",
+      "NO-SVG1: NAT Gateways",
+      "DE-FRA1: File Storage",
+      "DK-CPH1: File Storage",
+      "FI_HEL1: File Storage",
+      "NL-AMS1: File Storage",
+      "SE-STO1: File Storage",
+      "US-NYC1: File Storage",
+      "DE-FRA1: NAT Gateways",
+      "FI-HEL1: NAT Gateways",
+      "NL-AMS1: NAT Gateways",
+      "US-NYC1: NAT Gateways",
+      "SE-STO1: NAT Gateways",
+      "AU-SYD1: VPN Gateways",
+      "ES-MAD1: VPN Gateways",
+      "PL-WAW1: VPN Gateways",
+      "SG-SIN1: VPN Gateways",
+      "UK-LON1: VPN Gateways",
+      "US-CHI1: VPN Gateways",
+      "US-SJO1: VPN Gateways",
+      "DK-CPH1: NAT Gateways",
+      "NO-SVG1: VPN Gateways",
+      "FI-HEL2: File Storage",
+      "UpCloud Support Chat",
+      "AU-SYD1 - Australia",
+      "AU-SYD1: Managed Databases",
+      "ES-MAD1: Managed Databases",
+      "PL-WAW1: Managed Databases",
+      "SG-SIN1: Managed Databases",
+      "UK-LON1: Managed Databases",
+      "US-CHI1: Managed Databases",
+      "US-SJO1: Managed Databases",
+      "FI-HEL2: NAT Gateways",
+      "DE-FRA1: VPN Gateways",
+      "FI-HEL1: VPN Gateways",
+      "NL-AMS1: VPN Gateways",
+      "US-NYC1: VPN Gateways",
+      "SE-STO1: VPN Gateways",
+      "DK-CPH1: VPN Gateways",
+      "NO-SVG1: Managed Load Balancer",
+      "DE-FRA1 - Germany",
+      "DE-FRA1: Managed Databases",
+      "FI-HEL1: Managed Databases",
+      "NL-AMS1: Managed Databases",
+      "US-NYC1: Managed Databases",
+      "AU-SYD1: Managed Load Balancer",
+      "ES-MAD1: Managed Load Balancer",
+      "PL-WAW1: Managed Load Balancer",
+      "SG-SIN1: Managed Load Balancer",
+      "UK-LON1: Managed Load Balancer",
+      "US-CHI1: Managed Load Balancer",
+      "US-SJO1: Managed Load Balancer",
+      "SE-STO1: Managed Databases",
+      "FI-HEL2: VPN Gateways",
+      "NO-SVG1: Managed Kubernetes",
+      "DK-CPH1: Managed Databases",
+      "FI-HEL2: Managed Databases",
+      "DE-FRA1: Managed Load Balancer",
+      "FI-HEL1: Managed Load Balancer",
+      "NL-AMS1: Managed Load Balancer",
+      "US-NYC1: Managed Load Balancer",
+      "UK-LON1: Managed Kubernetes",
+      "SG-SIN1: Managed Kubernetes",
+      "US-CHI1: Managed Kubernetes"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 80525,
+     "head": "{ \"page\": { \"id\": \"k11q7x12bmjp\", \"name\": \"UpCloud\", \"url\": \"https://status.upcloud.com\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"General\",\"created_at\":\"2021-12-15T12:03:52.909Z\",\"updated_at\":\"2026-08-19T10:30:10.613Z\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":\"20",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "General",
+      "UpCloud Control Panel",
+      "API",
+      "UpCloud Website",
+      "UpCloud Support Chat",
+      "AU-SYD1 - Australia",
+      "DE-FRA1 - Germany",
+      "DK-CPH1 - Denmark",
+      "ES-MAD1 - Spain",
+      "FI-HEL1 - Finland",
+      "FI-HEL2 - Finland",
+      "NL-AMS1 - Netherlands",
+      "NO-SVG1 - Norway",
+      "PL-WAW1 - Poland",
+      "SE-STO1 - Sweden",
+      "SG-SIN1 - Singapore",
+      "UK-LON1 - United Kingdom",
+      "US-CHI1 - USA",
+      "US-NYC1 - USA",
+      "US-SJO1 - USA"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 47143,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>UpCloud Status - Incident History</title> <link>https://status.upcloud.com</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 09:24:18 +0000</pubDate> <item> <title>[DE-FRA1]: Network Maintenance</title> <description> &lt;p&gt"
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 45540,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.upcloud.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.upcloud.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.upcloud.com/history.atom\"/> <title>UpCloud Status - Incident History</title> <updated>2026-11-28T09:24:1"
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 45540,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.upcloud.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.upcloud.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.upcloud.com/history.atom\"/> <title>UpCloud Status - Incident History</title> <updated>2026-11-28T09:24:1"
+    }
+   }
+  }
+ },
+ "oracle-oci": {
+  "https://ocistatus.oraclecloud.com": {
+   "code": 200,
+   "final": "https://ocistatus.oraclecloud.com/",
+   "server": "AkamaiNetStorage",
+   "title": "OCI Status",
+   "gen": [],
+   "api": {}
+  }
+ },
+ "kamatera": {
+  "https://status.kamatera.com": {
+   "code": 403,
+   "final": "https://status.kamatera.com/",
+   "server": "cloudflare",
+   "title": "Just a moment...",
+   "gen": [],
+   "api": {}
+  }
+ },
+ "ibm-cloud": {
+  "https://cloud.ibm.com/status": {
+   "code": 200,
+   "final": "https://cloud.ibm.com/status",
+   "server": "",
+   "title": "IBM Cloud Status",
+   "gen": [],
+   "api": {}
+  }
+ },
+ "hetzner": {
+  "https://status.hetzner.com": {
+   "code": 200,
+   "final": "https://status.hetzner.com/",
+   "server": "Apache",
+   "title": "Hetzner Online Status",
+   "gen": [],
+   "api": {
+    "/en.atom": {
+     "ct": "application/atom+xml",
+     "len": 15507,
+     "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?> <feed xmlns=\"http://www.w3.org/2005/Atom\"> <title>Hetzner Online GmbH - Status-Webseite</title> <id>https://status.hetzner.com/</id> <link href=\"https://status.hetzner.com/en.atom\" rel=\"self\" type=\"application/atom+xml\" /> <link href=\"https://status.hetzner.com\" rel=\"alternate\" type=\"text/html\" /> <icon>https://status.hetzner."
+    }
+   }
+  },
+  "https://www.hetzner-status.de": {
+   "code": 200,
+   "final": "https://status.hetzner.com/de",
+   "server": "Apache",
+   "title": "Hetzner Online Status",
+   "gen": [],
+   "api": {}
+  }
+ },
+ "contabo": {
+  "https://status.contabo.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.contabo.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
+  },
+  "https://contabo-status.com": {
+   "code": 200,
+   "final": "https://contabo-status.com/",
+   "server": "Apache",
+   "title": "Contabo Server Status",
+   "gen": [],
+   "api": {}
+  }
+ },
+ "scaleway": {
+  "https://status.scaleway.com": {
+   "code": 200,
+   "final": "https://status.scaleway.com/",
+   "server": "AtlassianEdge",
+   "title": "Scaleway Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 35166,
+     "head": "{\"page\":{\"id\":\"s2kbtscly3pj\",\"name\":\"Scaleway\",\"url\":\"https://status.scaleway.com\",\"time_zone\":\"Europe/Paris\",\"updated_at\":\"2026-11-28T10:24:42.798+01:00\"},\"components\":[{\"id\":\"sxqr03dkpsvx\",\"name\":\"Dedibox\",\"status\":\"operational\",\"created_at\":\"2020-10-05T11:37:56.192+02:00\",\"updated_at\":\"2026-11-20T13:45:50.728+01:00\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":\"2020-10-05\",\"gro",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "Dedibox",
+      "Account",
+      "fr-par-1",
+      "Elements - Products",
+      "Product-1-ACO",
+      "DC1",
+      "DC2",
+      "Hosting",
+      "Elements - AZ",
+      "fr-par-2",
+      "Product-2-BOU",
+      "APIs",
+      "DC3",
+      "Dedibox - Products",
+      "SAN",
+      "Excellence",
+      "fr-par-3",
+      "Apple Silicon",
+      "Product-3-BV",
+      "Dedibox - Datacenters",
+      "Dedirack",
+      "nl-ams-1",
+      "BookMyName",
+      "DC4",
+      "Audit Trail",
+      "DC5",
+      "Dedibackup",
+      "Billing",
+      "Miscellaneous",
+      "nl-ams-2",
+      "AMS",
+      "Domains",
+      "Block Storage",
+      "nl-ams-3",
+      "Saagie - Products",
+      "Product-6-SIPDEV",
+      "pl-waw-1",
+      "RPN",
+      "Product-7-SIPINT",
+      "Clusters for Apache Spark™",
+      "Dedibox Console",
+      "pl-waw-2",
+      "Cockpit",
+      "Container Registry",
+      "pl-waw-3",
+      "Dedibox VPS",
+      "Data Warehouse",
+      "it-mil-1",
+      "Databases",
+      "it-mil-2",
+      "Developer Tools",
+      "it-mil-3",
+      "Domains",
+      "Edge service",
+      "Elastic Metal",
+      "Elements Console",
+      "Environmental Footprint",
+      "File Storage",
+      "Generative API",
+      "IAM",
+      "Instances",
+      "IoT Hub",
+      "Jobs",
+      "Kafka",
+      "Kubernetes Kapsule",
+      "Load Balancer",
+      "Managed Inference",
+      "Messaging and Queuing",
+      "Network",
+      "Object Storage",
+      "Observability",
+      "Public Gateway",
+      "Secret Manager",
+      "Serverless Container",
+      "Serverless Functions",
+      "Serverless-Database",
+      "Transactional Email",
+      "VPC",
+      "Web Hosting",
+      "Website"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 60607,
+     "head": "{ \"page\": { \"id\": \"s2kbtscly3pj\", \"name\": \"Scaleway\", \"url\": \"https://status.scaleway.com\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"Elements - Products\",\"created_at\":\"2024-11-07T10:26:22.957+01:00\",\"updated_at\":\"2024-12-12T14:37:14.021+01:00\",\"position\":1,\"description\":null,\"showcase",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "Elements - Products",
+      "Elements - AZ",
+      "Dedibox - Products",
+      "Dedibox - Datacenters",
+      "Miscellaneous",
+      "Saagie - Products"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 45048,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>Scaleway Status - Incident History</title> <link>https://status.scaleway.com</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 10:24:42 +0100</pubDate> <item> <title>[COCKPIT] - Grafana Cockpit infrastructure update</title> <"
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 44543,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.scaleway.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.scaleway.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.scaleway.com/history.atom\"/> <title>Scaleway Status - Incident History</title> <updated>2026-11-28T10:"
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 44543,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:status.scaleway.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://status.scaleway.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://status.scaleway.com/history.atom\"/> <title>Scaleway Status - Incident History</title> <updated>2026-11-28T10:"
+    }
+   }
+  }
+ },
+ "hostinger": {
+  "https://statuspage.hostinger.com": {
+   "code": 200,
+   "final": "https://statuspage.hostinger.com/",
+   "server": "cloudflare",
+   "title": "Hostinger Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 44907,
+     "head": "{\"page\":{\"id\":\"kc6vcr54r52g\",\"name\":\"Hostinger\",\"url\":\"http://statuspage.hostinger.com\",\"time_zone\":\"Etc/UTC\",\"updated_at\":\"2026-11-28T10:21:48.208Z\"},\"components\":[{\"id\":\"bkt0hx2zhg4x\",\"name\":\"Core Services\",\"status\":\"operational\",\"created_at\":\"2018-05-08T06:43:09.062Z\",\"updated_at\":\"2020-08-14T08:00:23.313Z\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":null,\"group_id\":null,\"page",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "Core Services",
+      "Client Portal",
+      "BR Datacenter",
+      "Hostinger cAPI",
+      "Hostinger Mail",
+      "Hostinger File Manager",
+      "Editor",
+      "LT-BNK Shared servers (Vilnius, LT)",
+      "US-IMM Cloud servers (Asheville, US)",
+      "Editor",
+      "Hostinger Reach",
+      "Managed OpenClaw",
+      "Hostinger Agencies",
+      "Billing System",
+      "ID Datacenter",
+      "Hostinger cPanel Hosting",
+      "Hostinger Hosting Backup Servers",
+      "Hostinger Email",
+      "User sites",
+      "US-IMM Shared servers (Asheville, US)",
+      "LT-BNK Cloud servers (Vilnius, LT)",
+      "Preview",
+      "Managed Hermes",
+      "Support Portal",
+      "NL Datacenter",
+      "Niagahoster cPanel Standard Hosting",
+      "Hostinger Mail Backup Servers",
+      "Web Hosting services",
+      "SG-NME Shared servers (Singapore, SG)",
+      "SG-NME Cloud servers (Singapore, SG)",
+      "User sites",
+      "Hostinger Websites",
+      "SG Datacenter",
+      "Niagahoster cPanel Business Hosting",
+      "Datacenters",
+      "Hostinger Webmail",
+      "NL-SRV Shared servers (Amsterdam, NL)",
+      "NL-SRV Cloud servers (Amsterdam, NL)",
+      "US Datacenter",
+      "Payment services",
+      "Niagahoster cPanel Cloud Hosting",
+      "MailChannels service",
+      "UK-FAST Shared servers (Manchester, UK)",
+      "UK-FAST Cloud servers (Manchester, UK)",
+      "Ecommerce",
+      "UK Datacenter",
+      "Niagahoster cPanel Mail Hosting",
+      "Hostinger Hosting API",
+      "Hostinger Mail SMTP Outbound",
+      "AI Builder – Manual mode",
+      "US-PHX Shared servers (Phoenix, US)",
+      "US-PHX Cloud servers (Phoenix, US)",
+      "LT Datacenter",
+      "Hosting24 cPanel Hosting",
+      "Hostinger VPS API",
+      "Hostinger Mail IMAP/POP3 services",
+      "IN-MUM Shared servers (Mumbai, IN)",
+      "IN-MUM Cloud servers (Mumbai, IN)",
+      "AI Builder – Agentic mode",
+      "Hosting24 Reseller Hosting",
+      "Hostinger DDoS Protection",
+      "Hostinger Mail SMTP Inbound",
+      "PHX Datacenter",
+      "Hostinger Shared Hosting",
+      "IN-MUM2 Shared servers (Mumbai, IN)",
+      "IN-MUM2 Cloud servers (Mumbai, IN)",
+      "Hostinger Authentication",
+      "IN Datacenter",
+      "BR-ASC Shared servers (São Paulo, BR)",
+      "Hostinger Cloud Hosting",
+      "BR-ASC Cloud servers (São Paulo, BR)",
+      "MailChannels SMTP Service",
+      "cPanel Hosting",
+      "Hostinger hPanel Backend",
+      "ID-DCI Shared servers (Jakarta, ID)",
+      "ID-DCI Cloud servers (Jakarta, ID)",
+      "FR Datacenter",
+      "Hostinger hPanel Frontend",
+      "FR-INT Shared servers (Paris, FR)",
+      "FR-INT Cloud servers (Paris, FR)",
+      "BOS Datacenter",
+      "Hostinger Reach",
+      "DE Datacenter",
+      "DE-FRA Cloud servers (Frankfurt, DE)",
+      "DE-FRA Shared servers (Frankfurt, DE)",
+      "Managed Applications",
+      "Hostinger DNS",
+      "US-BOS Shared servers (Boston, US)",
+      "US-BOS Cloud servers (Boston, US)",
+      "MY Datacenter",
+      "Hostinger Agency Hosting",
+      "Hostinger CDN",
+      "US-BOS2 Shared servers (Boston, US)",
+      "US-BOS2 Cloud servers (Boston, US)",
+      "Domain Registration & Management System",
+      "DE-DUS Shared servers (Düsseldorf, DE)",
+      "DE-DUS Cloud servers (Düsseldorf, DE)",
+      "MY-KUL Shared servers (Kuala Lumpur, MY)",
+      "MY-KUL Cloud servers (Kuala Lumpur, MY)",
+      "MailChannels SMTP Service",
+      "MailChannels SMTP Service",
+      "Titan Email",
+      "MailChannels SMTP Service"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 38298,
+     "head": "{ \"page\": { \"id\": \"kc6vcr54r52g\", \"name\": \"Hostinger\", \"url\": \"http://statuspage.hostinger.com\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"Core Services\",\"created_at\":\"2018-05-08T06:43:09.062Z\",\"updated_at\":\"2020-08-14T08:00:23.313Z\",\"position\":1,\"description\":null,\"showcase\":false,\"st",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "Core Services",
+      "Hostinger Email",
+      "Web Hosting services",
+      "Datacenters",
+      "Ecommerce",
+      "AI Builder – Manual mode",
+      "AI Builder – Agentic mode",
+      "Hostinger Shared Hosting",
+      "Hostinger Cloud Hosting",
+      "cPanel Hosting",
+      "Hostinger Reach",
+      "Managed Applications",
+      "Hostinger Agency Hosting"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 37277,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>Hostinger Status - Incident History</title> <link>http://statuspage.hostinger.com</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 10:21:48 +0000</pubDate> <item> <title>Scheduled Maintenance in Europe Datacenters</title> <d"
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 36319,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:statuspage.hostinger.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://statuspage.hostinger.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://statuspage.hostinger.com/history.atom\"/> <title>Hostinger Status - Incident History</title> <update"
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 36319,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:statuspage.hostinger.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://statuspage.hostinger.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://statuspage.hostinger.com/history.atom\"/> <title>Hostinger Status - Incident History</title> <update"
+    }
+   }
+  },
+  "https://status.hostinger.com": {
+   "code": 200,
+   "final": "https://statuspage.hostinger.com/",
+   "server": "cloudflare",
+   "title": "Hostinger Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 44907,
+     "head": "{\"page\":{\"id\":\"kc6vcr54r52g\",\"name\":\"Hostinger\",\"url\":\"http://statuspage.hostinger.com\",\"time_zone\":\"Etc/UTC\",\"updated_at\":\"2026-11-28T10:21:48.208Z\"},\"components\":[{\"id\":\"bkt0hx2zhg4x\",\"name\":\"Core Services\",\"status\":\"operational\",\"created_at\":\"2018-05-08T06:43:09.062Z\",\"updated_at\":\"2020-08-14T08:00:23.313Z\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":null,\"group_id\":null,\"page",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "Core Services",
+      "Client Portal",
+      "BR Datacenter",
+      "Hostinger cAPI",
+      "Hostinger Mail",
+      "Hostinger File Manager",
+      "Editor",
+      "LT-BNK Shared servers (Vilnius, LT)",
+      "US-IMM Cloud servers (Asheville, US)",
+      "Editor",
+      "Hostinger Reach",
+      "Managed OpenClaw",
+      "Hostinger Agencies",
+      "Billing System",
+      "ID Datacenter",
+      "Hostinger cPanel Hosting",
+      "Hostinger Hosting Backup Servers",
+      "Hostinger Email",
+      "User sites",
+      "US-IMM Shared servers (Asheville, US)",
+      "LT-BNK Cloud servers (Vilnius, LT)",
+      "Preview",
+      "Managed Hermes",
+      "Support Portal",
+      "NL Datacenter",
+      "Niagahoster cPanel Standard Hosting",
+      "Hostinger Mail Backup Servers",
+      "Web Hosting services",
+      "SG-NME Shared servers (Singapore, SG)",
+      "SG-NME Cloud servers (Singapore, SG)",
+      "User sites",
+      "Hostinger Websites",
+      "SG Datacenter",
+      "Niagahoster cPanel Business Hosting",
+      "Datacenters",
+      "Hostinger Webmail",
+      "NL-SRV Shared servers (Amsterdam, NL)",
+      "NL-SRV Cloud servers (Amsterdam, NL)",
+      "US Datacenter",
+      "Payment services",
+      "Niagahoster cPanel Cloud Hosting",
+      "MailChannels service",
+      "UK-FAST Shared servers (Manchester, UK)",
+      "UK-FAST Cloud servers (Manchester, UK)",
+      "Ecommerce",
+      "UK Datacenter",
+      "Niagahoster cPanel Mail Hosting",
+      "Hostinger Hosting API",
+      "Hostinger Mail SMTP Outbound",
+      "AI Builder – Manual mode",
+      "US-PHX Shared servers (Phoenix, US)",
+      "US-PHX Cloud servers (Phoenix, US)",
+      "LT Datacenter",
+      "Hosting24 cPanel Hosting",
+      "Hostinger VPS API",
+      "Hostinger Mail IMAP/POP3 services",
+      "IN-MUM Shared servers (Mumbai, IN)",
+      "IN-MUM Cloud servers (Mumbai, IN)",
+      "AI Builder – Agentic mode",
+      "Hosting24 Reseller Hosting",
+      "Hostinger DDoS Protection",
+      "Hostinger Mail SMTP Inbound",
+      "PHX Datacenter",
+      "Hostinger Shared Hosting",
+      "IN-MUM2 Shared servers (Mumbai, IN)",
+      "IN-MUM2 Cloud servers (Mumbai, IN)",
+      "Hostinger Authentication",
+      "IN Datacenter",
+      "BR-ASC Shared servers (São Paulo, BR)",
+      "Hostinger Cloud Hosting",
+      "BR-ASC Cloud servers (São Paulo, BR)",
+      "MailChannels SMTP Service",
+      "cPanel Hosting",
+      "Hostinger hPanel Backend",
+      "ID-DCI Shared servers (Jakarta, ID)",
+      "ID-DCI Cloud servers (Jakarta, ID)",
+      "FR Datacenter",
+      "Hostinger hPanel Frontend",
+      "FR-INT Shared servers (Paris, FR)",
+      "FR-INT Cloud servers (Paris, FR)",
+      "BOS Datacenter",
+      "Hostinger Reach",
+      "DE Datacenter",
+      "DE-FRA Cloud servers (Frankfurt, DE)",
+      "DE-FRA Shared servers (Frankfurt, DE)",
+      "Managed Applications",
+      "Hostinger DNS",
+      "US-BOS Shared servers (Boston, US)",
+      "US-BOS Cloud servers (Boston, US)",
+      "MY Datacenter",
+      "Hostinger Agency Hosting",
+      "Hostinger CDN",
+      "US-BOS2 Shared servers (Boston, US)",
+      "US-BOS2 Cloud servers (Boston, US)",
+      "Domain Registration & Management System",
+      "DE-DUS Shared servers (Düsseldorf, DE)",
+      "DE-DUS Cloud servers (Düsseldorf, DE)",
+      "MY-KUL Shared servers (Kuala Lumpur, MY)",
+      "MY-KUL Cloud servers (Kuala Lumpur, MY)",
+      "MailChannels SMTP Service",
+      "MailChannels SMTP Service",
+      "Titan Email",
+      "MailChannels SMTP Service"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 38298,
+     "head": "{ \"page\": { \"id\": \"kc6vcr54r52g\", \"name\": \"Hostinger\", \"url\": \"http://statuspage.hostinger.com\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"Core Services\",\"created_at\":\"2018-05-08T06:43:09.062Z\",\"updated_at\":\"2020-08-14T08:00:23.313Z\",\"position\":1,\"description\":null,\"showcase\":false,\"st",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "Core Services",
+      "Hostinger Email",
+      "Web Hosting services",
+      "Datacenters",
+      "Ecommerce",
+      "AI Builder – Manual mode",
+      "AI Builder – Agentic mode",
+      "Hostinger Shared Hosting",
+      "Hostinger Cloud Hosting",
+      "cPanel Hosting",
+      "Hostinger Reach",
+      "Managed Applications",
+      "Hostinger Agency Hosting"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 37277,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>Hostinger Status - Incident History</title> <link>http://statuspage.hostinger.com</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 10:21:48 +0000</pubDate> <item> <title>Scheduled Maintenance in Europe Datacenters</title> <d"
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 36319,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:statuspage.hostinger.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://statuspage.hostinger.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://statuspage.hostinger.com/history.atom\"/> <title>Hostinger Status - Incident History</title> <update"
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 36319,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:statuspage.hostinger.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://statuspage.hostinger.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://statuspage.hostinger.com/history.atom\"/> <title>Hostinger Status - Incident History</title> <update"
+    }
+   }
+  }
+ },
+ "siteground": {
+  "https://status.siteground.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.siteground.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+  }
+ },
+ "netcup": {
+  "https://www.netcup-status.de": {
+   "code": 200,
+   "final": "https://www.netcup-status.de/",
+   "server": "",
+   "title": "netcup.de Statusübersicht",
+   "gen": [],
+   "api": {
+    "/feed": {
+     "ct": "text/xml;charset=UTF-8",
+     "len": 41855,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" > <channel> <title>netcup.de Statu"
+    },
+    "/rss": {
+     "ct": "text/xml;charset=UTF-8",
+     "len": 41855,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" > <channel> <title>netcup.de Statu"
+    }
+   }
+  }
+ },
+ "ovh-vps": {
+  "https://bare-metal-servers.status-ovhcloud.com": {
+   "code": 200,
+   "final": "https://bare-metal-servers.status-ovhcloud.com/",
+   "server": "AtlassianEdge",
+   "title": "Bare Metal Cloud Status",
+   "gen": [
+    "statuspage"
+   ],
+   "api": {
+    "/api/v2/summary.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 139105,
+     "head": "{\"page\":{\"id\":\"1qzzx4z9jvmv\",\"name\":\"Bare Metal Cloud\",\"url\":\"https://bare-metal-servers.status-ovhcloud.com\",\"time_zone\":\"Etc/UTC\",\"updated_at\":\"2026-11-28T09:24:44.508Z\"},\"components\":[{\"id\":\"7fb9d18j4s12\",\"name\":\"BHS\",\"status\":\"operational\",\"created_at\":\"2021-07-09T07:31:36.480Z\",\"updated_at\":\"2026-11-15T07:25:18.987Z\",\"position\":1,\"description\":null,\"showcase\":false,\"start_date\":\"2021-07-09\",\"",
+     "keys": [
+      "page",
+      "components",
+      "incidents",
+      "scheduled_maintenances",
+      "status"
+     ],
+     "components": [
+      "BHS",
+      "GRA",
+      "RBX",
+      "BHS",
+      "Zone Europe",
+      "RBX",
+      "Zone Europe",
+      "ERI",
+      "ERI",
+      "GRA",
+      "BHS",
+      "BHS",
+      "Dedicated Servers || Additional services",
+      "Compute",
+      "RBX",
+      "sql007",
+      "Zone Europe",
+      "BHS",
+      "ns-kimsufi",
+      "BHS",
+      "BHS",
+      "EU-WEST-GRA",
+      "AP-SOUTH-MUM",
+      "EU",
+      "EU",
+      "EU-WEST-LZ-DLN",
+      "ERI",
+      "BHS",
+      "SBG",
+      "GRA",
+      "Zone APAC",
+      "Dedicated Servers || Delivery",
+      "GRA",
+      "Zone APAC",
+      "BHS",
+      "GRA",
+      "GRA",
+      "BHS",
+      "ERI",
+      "ERI",
+      "Network",
+      "BHS",
+      "EU-WEST-ERI",
+      "Zone APAC",
+      "sdns1",
+      "SBG6",
+      "CCH",
+      "GRA",
+      "EU-WEST-LIM",
+      "CA",
+      "CA",
+      "GRA",
+      "RBX",
+      "Zone Canada",
+      "BHS",
+      "Zone Canada",
+      "ERI",
+      "SBG",
+      "SBG",
+      "GRA",
+      "Dedicated Servers || Global Infrastructure",
+      "GRA",
+      "Storage",
+      "EU-WEST-GRA",
+      "Zone Canada",
+      "ERI",
+      "sdns2",
+      "LIM",
+      "BHS",
+      "UK1",
+      "EU-SOUTH-MIL",
+      "LIM",
+      "US",
+      "US",
+      "LIM",
+      "SBG",
+      "SBG",
+      "Dedicated Servers || Operating System",
+      "LIM",
+      "LIM",
+      "LIM",
+      "LIM",
+      "Management",
+      "GRA",
+      "sdns1-ca",
+      "RBX",
+      "DE1",
+      "LIM",
+      "EU-WEST-PAR",
+      "EU-SOUTH-MIL",
+      "EU-WEST-LZ-MRS",
+      "SBG",
+      "GRA",
+      "WAW",
+      "WAW",
+      "RBX",
+      "Delivery",
+      "SBG",
+      "Dedicated Servers || Network",
+      "sdns2-ca",
+      "SBG",
+      "YNM",
+      "IEB",
+      "YYZ",
+      "EU-WEST-RBX",
+      "GRA",
+      "Storage and Backups || NAS HA - GRA",
+      "SGP",
+      "SBG",
+      "BHS",
+      "BHS",
+      "SBG",
+      "RBX",
+      "LIM",
+      "LIM",
+      "DNS || DNS Secondary",
+      "SYD",
+      "EU-WEST-SBG",
+      "SYD",
+      "LIM"
+     ]
+    },
+    "/index.json": {
+     "ct": "application/json; charset=utf-8",
+     "len": 121991,
+     "head": "{ \"page\": { \"id\": \"1qzzx4z9jvmv\", \"name\": \"Bare Metal Cloud\", \"url\": \"https://bare-metal-servers.status-ovhcloud.com\" }, \"status\": { \"indicator\": \"none\", \"description\": \"All Systems Operational\" }, \"components\": [{\"status\":\"operational\",\"name\":\"Dedicated Servers || Additional services\",\"created_at\":\"2021-07-09T07:33:51.265Z\",\"updated_at\":\"2023-05-16T11:45:36.915Z\",\"po",
+     "keys": [
+      "page",
+      "status",
+      "components",
+      "incidents"
+     ],
+     "components": [
+      "Dedicated Servers || Additional services",
+      "Dedicated Servers || Delivery",
+      "Dedicated Servers || Global Infrastructure",
+      "Dedicated Servers || Operating System",
+      "Dedicated Servers || Network",
+      "DNS || DNS Secondary",
+      "Identity, Security & Operations || Key Management Service",
+      "Identity, Security & Operations || Logs Data Platform",
+      "Licensing || All Services",
+      "Managed Services || Cloud Databases GRA",
+      "Managed Services || Enterprise Cloud Databases",
+      "Managed Services || Load Balancer",
+      "Managed Services || Managed Baremetal",
+      "Storage and Backups || Backup Agent",
+      "Storage and Backups || Backup Licenses",
+      "Storage and Backups || Backup Storage",
+      "Storage and Backups || Block Storage",
+      "Storage and Backups || Cloud Disk Array",
+      "Storage and Backups || Enterprise File Storage",
+      "Storage and Backups || NAS HA",
+      "Virtual Private Servers || Additional services",
+      "Virtual Private Servers || Delivery",
+      "Virtual Private Servers || Global Infrastructure",
+      "Virtual Private Servers || Network",
+      "Virtual Private Servers || Operating System"
+     ]
+    },
+    "/history.rss": {
+     "ct": "application/rss+xml; charset=utf-8",
+     "len": 46913,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <channel> <title>Bare Metal Cloud Status - Incident History</title> <link>https://bare-metal-servers.status-ovhcloud.com</link> <description>Statuspage</description> <pubDate>Sat, 28 Nov 2026 09:24:44 +0000</pubDate> <item> <title>[WAW1][Infrastructure] - Rack W01B14 m"
+    },
+    "/feed": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 44927,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:bare-metal-servers.status-ovhcloud.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://bare-metal-servers.status-ovhcloud.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://bare-metal-servers.status-ovhcloud.com/history.atom\"/> <title>Bare Metal "
+    },
+    "/feed.rss": {
+     "ct": "application/atom+xml; charset=utf-8",
+     "len": 44927,
+     "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xml:lang=\"en-US\" xmlns=\"http://www.w3.org/2005/Atom\"> <id>tag:bare-metal-servers.status-ovhcloud.com,2005:/history</id> <link rel=\"alternate\" type=\"text/html\" href=\"https://bare-metal-servers.status-ovhcloud.com\"/> <link rel=\"self\" type=\"application/atom+xml\" href=\"https://bare-metal-servers.status-ovhcloud.com/history.atom\"/> <title>Bare Metal "
+    }
+   }
+  }
+ },
+ "aruba-it": {
+  "https://status.aruba.it": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.aruba.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\""
+  },
+  "https://status.arubacloud.com": {
+   "error": "ConnectionError: HTTPSConnectionPool(host='status.arubacloud.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+  }
+ }
+}
