@@ -81,12 +81,12 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-28T22:07:41Z",
+ "generated_at": "2026-11-29T00:07:48Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
-  "alerts_total": 83,
+  "alerts_total": 80,
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 11,
   "kev_7d": 18,
@@ -1565,66 +1565,6 @@
    "pyme": true,
    "kev": false,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-118527",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Ivanti Connect Secure: Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527",
-   "published": "2026-10-30T00:00:00Z",
-   "severity": "critical",
-   "summary": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA…",
-   "cves": [
-    "CVE-2026-118527"
-   ],
-   "tags": [
-    "Explotada",
-    "Ivanti"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-111357",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Ivanti Connect Secure: Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
-   "published": "2026-10-30T00:00:00Z",
-   "severity": "critical",
-   "summary": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…",
-   "cves": [
-    "CVE-2026-111357"
-   ],
-   "tags": [
-    "Explotada",
-    "Ivanti"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-paloalto:2afe7336fd78c429",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
-   "published": "2026-10-29T23:54:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -2608,7 +2548,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 602,
+   "latency_ms": 673,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2620,7 +2560,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1000,
+   "latency_ms": 1136,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2632,7 +2572,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1179,
+   "latency_ms": 720,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2644,7 +2584,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 735,
+   "latency_ms": 762,
    "since": "2026-11-27T00:28:06Z",
    "detail": "",
    "fails": 0
@@ -2656,7 +2596,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 519,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2668,7 +2608,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 721,
+   "latency_ms": 1067,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2680,7 +2620,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 324,
+   "latency_ms": 413,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2692,7 +2632,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 513,
+   "latency_ms": 571,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2704,7 +2644,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1225,
+   "latency_ms": 1421,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2716,7 +2656,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 629,
+   "latency_ms": 909,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2728,7 +2668,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 992,
+   "latency_ms": 1088,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2740,7 +2680,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 448,
+   "latency_ms": 650,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2752,7 +2692,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 352,
+   "latency_ms": 630,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2764,7 +2704,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 145,
+   "latency_ms": 75,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2776,7 +2716,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 119,
+   "latency_ms": 125,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2788,7 +2728,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 41,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2800,7 +2740,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 182,
+   "latency_ms": 151,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2812,7 +2752,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 681,
+   "latency_ms": 720,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2824,7 +2764,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 834,
+   "latency_ms": 1377,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2836,7 +2776,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 594,
+   "latency_ms": 429,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2848,7 +2788,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 665,
+   "latency_ms": 817,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2860,7 +2800,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1634,
+   "latency_ms": 1494,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3363,5 +3303,5 @@
    "components": []
   }
  ],
- "fingerprint": "d567d317905ecdc353af0a373d25bbbe35937c014a9e4ce221d390d195b8858f"
+ "fingerprint": "6183be982fee12544e9742fe05e2cbc554c92901b511d03935a73bd891fd3a83"
 }
