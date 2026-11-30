@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-30T09:07:39Z",
+ "generated_at": "2026-11-30T09:37:47Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -312,7 +312,7 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-serv-u-de-solarwinds-0",
    "published": "2026-11-25T08:46:53Z",
    "severity": "critical",
-   "summary": "Afecta a: SolarWinds Serv-U 2026.3 y versiones anteriores, en Linux y Windows. El impacto máximo corresponde a las instalaciones en Linux. — SolarWinds ha publicado 2 vulnerabilidades de severidad crítica en Serv-U para Linux. Un atacante remoto que ya disponga de privilegios elevados en Serv-U podría obtener los del usuario root y tomar el control del servidor Linux. SolarWinds también identific…",
+   "summary": "Affected Resources SolarWinds Serv-U 2026.3 y versiones anteriores, en Linux y Windows. El impacto máximo corresponde a las instalaciones en Linux. Description SolarWinds ha publicado 2 vulnerabilidades de severidad crítica en Serv-U para Linux. Un atacante remoto que ya disponga de privilegios elevados en Serv-U podría obtener los del usuario root y tomar el control del servidor Linux. SolarWind…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -327,7 +327,7 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-1",
    "published": "2026-11-25T08:46:52Z",
    "severity": "critical",
-   "summary": "Afecta a: VMware vCenter y VMware ESX/ESXi en las ramas 7.0, 8.0, 9.0 y 9.1 indicadas en la matriz del fabricante. VMware Cloud Foundation 5.x y las plataformas que incorporan los componentes 9.0.x.x o 9.1.x.x afectados, incluida VMware vSphere Foundation. VMware Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x y 5.2, y VMware Telco Cloud Infrastructure 3.0, según el componente instalado. VMware Works…",
+   "summary": "Affected Resources VMware vCenter y VMware ESX/ESXi en las ramas 7.0, 8.0, 9.0 y 9.1 indicadas en la matriz del fabricante. VMware Cloud Foundation 5.x y las plataformas que incorporan los componentes 9.0.x.x o 9.1.x.x afectados, incluida VMware vSphere Foundation. VMware Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x y 5.2, y VMware Telco Cloud Infrastructure 3.0, según el componente instalado. VMw…",
    "cves": [],
    "tags": [
     "VMware"
@@ -2561,7 +2561,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 388,
+   "latency_ms": 582,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2573,7 +2573,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 644,
+   "latency_ms": 954,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2585,7 +2585,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 554,
+   "latency_ms": 471,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2597,7 +2597,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 513,
+   "latency_ms": 978,
    "since": "2026-11-29T19:07:36Z",
    "detail": "",
    "fails": 0
@@ -2609,7 +2609,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 52,
+   "latency_ms": 147,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2621,7 +2621,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 454,
+   "latency_ms": 550,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2633,7 +2633,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 213,
+   "latency_ms": 294,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2645,7 +2645,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 369,
+   "latency_ms": 486,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2657,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 920,
+   "latency_ms": 1168,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2669,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 413,
+   "latency_ms": 739,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2681,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 742,
+   "latency_ms": 995,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2693,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 435,
+   "latency_ms": 262,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2705,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 482,
+   "latency_ms": 240,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2717,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 100,
+   "latency_ms": 78,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2729,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 55,
+   "latency_ms": 69,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2741,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 44,
+   "latency_ms": 99,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2753,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 161,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2765,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 501,
+   "latency_ms": 569,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2776,8 +2776,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 202,
-   "latency_ms": 668,
+   "http_code": 200,
+   "latency_ms": 796,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2789,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 257,
+   "latency_ms": 598,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2801,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 418,
+   "latency_ms": 579,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2813,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 848,
+   "latency_ms": 1261,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3432,5 +3432,5 @@
    "components": []
   }
  ],
- "fingerprint": "47ca5d3045783b66de0c8fb8464f2e65ef03ef1e58d98387d09021116178568c"
+ "fingerprint": "dae23c250b0b91190c3e53eb2d1f8423915801bdfbad544535a8cb0deef9a3bc"
 }
