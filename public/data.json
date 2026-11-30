@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-30T05:37:41Z",
+ "generated_at": "2026-11-30T07:07:41Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 11,
   "kev_7d": 16,
   "services_down": 0,
-  "services_degraded": 3,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1724,6 +1724,39 @@
    "incidents": []
   },
   {
+   "id": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.ionos.cloud",
+   "status": "degraded",
+   "description": "Afectado: Logroño (ES/VIT), Frankfurt (DE/FRA)",
+   "components": [
+    {
+     "name": "Logroño (ES/VIT)",
+     "status": "degraded",
+     "detail": "1 de 10 componente(s) con incidencias"
+    },
+    {
+     "name": "Frankfurt (DE/FRA)",
+     "status": "degraded",
+     "detail": "2 de 20 componente(s) con incidencias"
+    },
+    {
+     "name": "API y panel",
+     "status": "operational",
+     "detail": "5 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "MK8s: Control Plane Service Degradation",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/pdgpfcn0z848"
+    }
+   ]
+  },
+  {
    "id": "ovhcloud",
    "name": "OVHcloud",
    "group": "VPS, hosting y servidores",
@@ -1779,6 +1812,23 @@
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/x7qylv744bcz"
+    }
+   ]
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "maintenance",
+   "description": "1 incidencia(s) abierta(s)",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Maintenance work Hetzner konsoleH",
+     "status": "act. 30/11 07:44",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/7afa8e04-7bb3-425b-86f7-9176f2a32dd0"
     }
    ]
   },
@@ -1891,16 +1941,6 @@
    "incidents": []
   },
   {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "operational",
-   "description": "Sin incidencias abiertas",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "hostinger",
    "name": "Hostinger",
    "group": "VPS, hosting y servidores",
@@ -1978,32 +2018,6 @@
      "name": "Microsoft 365 (IONOS)",
      "status": "operational",
      "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "ionos-cloud",
-   "name": "IONOS Cloud (IaaS)",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.ionos.cloud",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Logroño (ES/VIT)",
-     "status": "operational",
-     "detail": "10 componente(s) operativo(s)"
-    },
-    {
-     "name": "Frankfurt (DE/FRA)",
-     "status": "operational",
-     "detail": "20 componente(s) operativo(s)"
-    },
-    {
-     "name": "API y panel",
-     "status": "operational",
-     "detail": "5 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2554,7 +2568,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 421,
+   "latency_ms": 543,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2566,7 +2580,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 652,
+   "latency_ms": 974,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2578,7 +2592,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 301,
+   "latency_ms": 484,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2590,7 +2604,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 749,
+   "latency_ms": 1188,
    "since": "2026-11-29T19:07:36Z",
    "detail": "",
    "fails": 0
@@ -2602,7 +2616,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 26,
+   "latency_ms": 514,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2614,7 +2628,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 572,
+   "latency_ms": 674,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2626,7 +2640,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 234,
+   "latency_ms": 335,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2638,7 +2652,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 342,
+   "latency_ms": 472,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2650,7 +2664,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 881,
+   "latency_ms": 1254,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2662,7 +2676,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 636,
+   "latency_ms": 718,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2674,7 +2688,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 692,
+   "latency_ms": 1028,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2686,7 +2700,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 252,
+   "latency_ms": 316,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2698,7 +2712,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 168,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2710,7 +2724,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 125,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2722,7 +2736,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 83,
+   "latency_ms": 77,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2734,7 +2748,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 33,
+   "latency_ms": 90,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2746,7 +2760,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 218,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2758,7 +2772,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 518,
+   "latency_ms": 601,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2770,7 +2784,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 648,
+   "latency_ms": 798,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2782,7 +2796,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 278,
+   "latency_ms": 689,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2794,7 +2808,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 556,
+   "latency_ms": 707,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2806,7 +2820,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1181,
+   "latency_ms": 1453,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3230,6 +3244,33 @@
  ],
  "history": [
   {
+   "id": "ionos-cloud@2026-11-30T07:07:41Z",
+   "svc": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "degraded",
+   "start": "2026-11-30T07:07:41Z",
+   "end": null,
+   "detail": "MK8s: Control Plane Service Degradation",
+   "components": [
+    "Frankfurt (DE/FRA)",
+    "Logroño (ES/VIT)"
+   ]
+  },
+  {
+   "id": "hetzner@2026-11-30T07:07:41Z",
+   "svc": "hetzner",
+   "name": "Hetzner",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-11-30T07:07:41Z",
+   "end": null,
+   "detail": "Maintenance work Hetzner konsoleH",
+   "components": []
+  },
+  {
    "id": "redsys@2026-11-30T00:14:58Z",
    "svc": "redsys",
    "name": "Redsys · TPV virtual (SIS)",
@@ -3398,5 +3439,5 @@
    "components": []
   }
  ],
- "fingerprint": "573d026cbdeb76a16c728c499fe1107348c49ac79308c998b4621abefc8fb11f"
+ "fingerprint": "a703a4bf8d6d0e9ad28242a180753caad8b72e4d0bd6838730b77dae9dca577c"
 }
