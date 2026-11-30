@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-30T09:37:47Z",
+ "generated_at": "2026-11-30T10:07:44Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "degraded",
   "alerts_total": 80,
   "alerts_critical_24h": 0,
-  "alerts_critical_7d": 10,
+  "alerts_critical_7d": 9,
   "kev_7d": 16,
   "services_down": 0,
   "services_degraded": 4,
@@ -97,6 +97,21 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:8ad6c3d2c09e6d3d",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Inyección de entidades externas XML en Multidomain MDM de Informatica",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-informatica",
+   "published": "2026-11-30T09:14:50Z",
+   "severity": "high",
+   "summary": "Afecta a: Interfaz REST de Multidomain MDM de Informática. — INCIBE ha coordinado la publicación de una vulnerabilidad en Multidomain MDM de Informatica, una plataforma de gestión de datos maestros. La vulnerabilidad ha sido descubierta por Alfredo (A.K.A Hans_Moleman.PNG). A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabil…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-cisco:0face1e51f033238",
    "source_id": "psirt-cisco",
@@ -312,7 +327,7 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-serv-u-de-solarwinds-0",
    "published": "2026-11-25T08:46:53Z",
    "severity": "critical",
-   "summary": "Affected Resources SolarWinds Serv-U 2026.3 y versiones anteriores, en Linux y Windows. El impacto máximo corresponde a las instalaciones en Linux. Description SolarWinds ha publicado 2 vulnerabilidades de severidad crítica en Serv-U para Linux. Un atacante remoto que ya disponga de privilegios elevados en Serv-U podría obtener los del usuario root y tomar el control del servidor Linux. SolarWind…",
+   "summary": "Afecta a: SolarWinds Serv-U 2026.3 y versiones anteriores, en Linux y Windows. El impacto máximo corresponde a las instalaciones en Linux. — SolarWinds ha publicado 2 vulnerabilidades de severidad crítica en Serv-U para Linux. Un atacante remoto que ya disponga de privilegios elevados en Serv-U podría obtener los del usuario root y tomar el control del servidor Linux. SolarWinds también identific…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -327,27 +342,12 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-1",
    "published": "2026-11-25T08:46:52Z",
    "severity": "critical",
-   "summary": "Affected Resources VMware vCenter y VMware ESX/ESXi en las ramas 7.0, 8.0, 9.0 y 9.1 indicadas en la matriz del fabricante. VMware Cloud Foundation 5.x y las plataformas que incorporan los componentes 9.0.x.x o 9.1.x.x afectados, incluida VMware vSphere Foundation. VMware Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x y 5.2, y VMware Telco Cloud Infrastructure 3.0, según el componente instalado. VMw…",
+   "summary": "Afecta a: VMware vCenter y VMware ESX/ESXi en las ramas 7.0, 8.0, 9.0 y 9.1 indicadas en la matriz del fabricante. VMware Cloud Foundation 5.x y las plataformas que incorporan los componentes 9.0.x.x o 9.1.x.x afectados, incluida VMware vSphere Foundation. VMware Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x y 5.2, y VMware Telco Cloud Infrastructure 3.0, según el componente instalado. VMware Works…",
    "cves": [],
    "tags": [
     "VMware"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:56b7caec090ef674",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "[Actualización 26/11/2026] Múltiples vulnerabilidades en Enclave Security de Tenable",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-enclave-security-de-tenable-0",
-   "published": "2026-11-25T08:46:51Z",
-   "severity": "critical",
-   "summary": "Afecta a: Tenable Enclave Security 1.9.1 y versiones anteriores, incluidas las ramas 1.7 y 1.8 anteriores a sus respectivas correcciones. — Tenable ha publicado 21 vulnerabilidades propias que afectan a Tenable Enclave Security, 3 de severidad crítica, 8 altas, 8 medias y 2 bajas. Su explotación podría permitir consultar o modificar información sin autorización, eludir controles de acceso o ejecu…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -2561,7 +2561,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 582,
+   "latency_ms": 561,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2573,7 +2573,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 954,
+   "latency_ms": 910,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2585,7 +2585,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 471,
+   "latency_ms": 463,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2597,7 +2597,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 978,
+   "latency_ms": 1043,
    "since": "2026-11-29T19:07:36Z",
    "detail": "",
    "fails": 0
@@ -2609,7 +2609,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 147,
+   "latency_ms": 361,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2621,7 +2621,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 550,
+   "latency_ms": 645,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2633,7 +2633,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 294,
+   "latency_ms": 324,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2645,7 +2645,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 486,
+   "latency_ms": 505,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2657,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1168,
+   "latency_ms": 1301,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2669,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 739,
+   "latency_ms": 727,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2681,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 995,
+   "latency_ms": 973,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2693,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 262,
+   "latency_ms": 372,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2705,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 240,
+   "latency_ms": 180,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2717,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 107,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2729,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 69,
+   "latency_ms": 74,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2741,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 99,
+   "latency_ms": 69,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2753,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 161,
+   "latency_ms": 159,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2765,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 569,
+   "latency_ms": 586,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2777,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 796,
+   "latency_ms": 857,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2789,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 598,
+   "latency_ms": 604,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2801,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 579,
+   "latency_ms": 737,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2813,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1261,
+   "latency_ms": 1195,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3432,5 +3432,5 @@
    "components": []
   }
  ],
- "fingerprint": "dae23c250b0b91190c3e53eb2d1f8423915801bdfbad544535a8cb0deef9a3bc"
+ "fingerprint": "a773a8c79363af9c8218323b7888b140020a5dd97c96f37d3659c5f35556b1d7"
 }
