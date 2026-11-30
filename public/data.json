@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-30T15:37:44Z",
+ "generated_at": "2026-11-30T16:07:41Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 9,
   "kev_7d": 16,
   "services_down": 1,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1727,7 +1727,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://www.ionos-status.com",
    "status": "partial_outage",
-   "description": "Afectado: Correo",
+   "description": "Afectado: VPS y Cloud Server, Correo",
    "components": [
     {
      "name": "Hosting web",
@@ -1736,8 +1736,8 @@
     },
     {
      "name": "VPS y Cloud Server",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
+     "status": "partial_outage",
+     "detail": "3 de 4 componente(s) con incidencias"
     },
     {
      "name": "Dedicados",
@@ -1766,6 +1766,12 @@
     }
    ],
    "incidents": [
+    {
+     "title": "Disruption in Cloud Servers",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/hbbtkpb9swdc"
+    },
     {
      "title": "Webmail Intermittent Error",
      "status": "identified",
@@ -2211,6 +2217,44 @@
    "incidents": []
   },
   {
+   "id": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.watchguard.com",
+   "status": "degraded",
+   "description": "Afectado: Gestión de Firebox",
+   "components": [
+    {
+     "name": "WatchGuard Cloud",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Gestión de Firebox",
+     "status": "degraded",
+     "detail": "1 de 3 componente(s) con incidencias"
+    },
+    {
+     "name": "AuthPoint (MFA)",
+     "status": "operational",
+     "detail": "8 componente(s) operativo(s)"
+    },
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "2026-11-30- EMEA&AMER - Firebox device configuration issues.",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://stspg.io/01vtr3h6glw4"
+    }
+   ]
+  },
+  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2394,37 +2438,6 @@
    "incidents": []
   },
   {
-   "id": "watchguard",
-   "name": "WatchGuard Cloud (EMEA)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.watchguard.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "WatchGuard Cloud",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Gestión de Firebox",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "AuthPoint (MFA)",
-     "status": "operational",
-     "detail": "8 componente(s) operativo(s)"
-    },
-    {
-     "name": "Endpoint Security",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2573,7 +2586,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 638,
+   "latency_ms": 557,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2585,7 +2598,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1107,
+   "latency_ms": 934,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2597,7 +2610,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 456,
+   "latency_ms": 570,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2609,7 +2622,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 699,
+   "latency_ms": 671,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2621,7 +2634,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 68,
+   "latency_ms": 469,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2633,7 +2646,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 851,
+   "latency_ms": 574,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2645,7 +2658,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 368,
+   "latency_ms": 336,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2670,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 829,
+   "latency_ms": 472,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2682,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1307,
+   "latency_ms": 1132,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2694,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 906,
+   "latency_ms": 703,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2706,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1091,
+   "latency_ms": 983,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2718,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 209,
+   "latency_ms": 341,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2730,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 306,
+   "latency_ms": 184,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2742,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 189,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2754,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 97,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2766,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 31,
+   "latency_ms": 58,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2778,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 264,
+   "latency_ms": 172,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2790,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 745,
+   "latency_ms": 589,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2802,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 923,
+   "latency_ms": 853,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2814,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 647,
+   "latency_ms": 514,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2826,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 711,
+   "latency_ms": 641,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2838,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1479,
+   "latency_ms": 1107,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3249,6 +3262,20 @@
  ],
  "history": [
   {
+   "id": "watchguard@2026-11-30T16:07:41Z",
+   "svc": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "degraded",
+   "start": "2026-11-30T16:07:41Z",
+   "end": null,
+   "detail": "2026-11-30- EMEA&AMER - Firebox device configuration issues.",
+   "components": [
+    "Gestión de Firebox"
+   ]
+  },
+  {
    "id": "ionos@2026-11-30T15:37:44Z",
    "svc": "ionos",
    "name": "IONOS (hosting, VPS y correo)",
@@ -3259,7 +3286,8 @@
    "end": null,
    "detail": "Webmail Intermittent Error",
    "components": [
-    "Correo"
+    "Correo",
+    "VPS y Cloud Server"
    ]
   },
   {
@@ -3518,5 +3546,5 @@
    "components": []
   }
  ],
- "fingerprint": "7ea289085ff1a2ff44e96b4a9ea2b608f251ebd9b64a5fde71f1fa32662c18ea"
+ "fingerprint": "cdaf4f65004d99a2b6eddd5a9ece101b95b66b98cb631dc2a7dafc0d1e9d8810"
 }
