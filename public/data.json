@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-30T19:38:05Z",
+ "generated_at": "2026-11-30T20:07:46Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 80,
-  "alerts_critical_24h": 1,
+  "alerts_total": 82,
+  "alerts_critical_24h": 2,
   "alerts_critical_7d": 9,
-  "kev_7d": 16,
+  "kev_7d": 18,
   "services_down": 1,
   "services_degraded": 5,
   "services_total": 61,
@@ -97,6 +97,26 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-cisco:0face1e51f033238",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-11-30T19:55:07Z",
+   "severity": "critical",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerabili…",
+   "cves": [
+    "CVE-2026-113425"
+   ],
+   "tags": [
+    "Cisco",
+    "nginx"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:8ad6c3d2c09e6d3d",
    "source_id": "incibe-cert",
@@ -128,23 +148,41 @@
    "ransomware": false
   },
   {
-   "id": "psirt-cisco:0face1e51f033238",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-11-27T20:04:26Z",
-   "severity": "critical",
-   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerabili…",
+   "id": "cisa-kev:CVE-2026-125160",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "published": "2026-11-30T00:00:00Z",
+   "severity": "high",
+   "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring com…",
    "cves": [
-    "CVE-2026-113425"
+    "CVE-2026-125160"
    ],
    "tags": [
-    "Cisco",
-    "nginx"
+    "Explotada"
    ],
-   "pyme": true,
-   "kev": false,
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-61500",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "published": "2026-11-30T00:00:00Z",
+   "severity": "high",
+   "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature. Acción requerida: Apply mitigations in a…",
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -2598,7 +2636,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 594,
+   "latency_ms": 508,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2610,7 +2648,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 922,
+   "latency_ms": 816,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2622,7 +2660,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 460,
+   "latency_ms": 1295,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2634,7 +2672,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1032,
+   "latency_ms": 561,
    "since": "2026-11-30T18:07:37Z",
    "detail": "",
    "fails": 0
@@ -2646,7 +2684,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 201,
+   "latency_ms": 381,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2658,7 +2696,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 340,
+   "latency_ms": 597,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2670,7 +2708,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 322,
+   "latency_ms": 275,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2682,7 +2720,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 498,
+   "latency_ms": 458,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2694,7 +2732,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1182,
+   "latency_ms": 973,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2706,7 +2744,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 747,
+   "latency_ms": 618,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2718,7 +2756,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 2058,
+   "latency_ms": 894,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2730,7 +2768,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 425,
+   "latency_ms": 349,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2742,7 +2780,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 156,
+   "latency_ms": 142,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2754,7 +2792,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 131,
+   "latency_ms": 190,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2766,7 +2804,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 72,
+   "latency_ms": 101,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2778,7 +2816,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 111,
+   "latency_ms": 32,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2790,7 +2828,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 170,
+   "latency_ms": 144,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2840,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 534,
+   "latency_ms": 509,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2814,7 +2852,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 802,
+   "latency_ms": 725,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2826,7 +2864,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 718,
+   "latency_ms": 384,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2838,7 +2876,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 676,
+   "latency_ms": 649,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2850,7 +2888,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1402,
+   "latency_ms": 1288,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3570,5 +3608,5 @@
    "components": []
   }
  ],
- "fingerprint": "eca3bba4561e1ace25e04381cfc341ce2296d137652331bb877d2fee25741ce0"
+ "fingerprint": "1e2ef1d59d9470e162e1c08bc3f5295dff5e20483545887f6b791381d7faf3d8"
 }
