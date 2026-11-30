@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-30T20:38:36Z",
+ "generated_at": "2026-11-30T21:37:46Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 82,
-  "alerts_critical_24h": 2,
-  "alerts_critical_7d": 8,
+  "alerts_critical_24h": 3,
+  "alerts_critical_7d": 9,
   "kev_7d": 18,
   "services_down": 1,
   "services_degraded": 5,
@@ -97,6 +97,25 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-cisco:249c596b12296e6d",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-11-30T21:31:10Z",
+   "severity": "critical",
+   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content. For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulner…",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-cisco:0face1e51f033238",
    "source_id": "psirt-cisco",
@@ -673,25 +692,6 @@
    ],
    "pyme": false,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-cisco:249c596b12296e6d",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-11-23T20:32:33Z",
-   "severity": "critical",
-   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content. For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulner…",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "tags": [
-    "Cisco"
-   ],
-   "pyme": true,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -1886,7 +1886,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "degraded",
-   "description": "Afectado: Hosting web",
+   "description": "Afectado: Hosting web, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -1915,8 +1915,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "operational",
-     "detail": "48 componente(s) operativo(s)"
+     "status": "maintenance",
+     "detail": "1 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1936,6 +1936,12 @@
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/x7qylv744bcz"
+    },
+    {
+     "title": "[RBX4][Dedicated Servers] - Servers relocation maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/81km699mhkl6"
     }
    ]
   },
@@ -2636,7 +2642,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 405,
+   "latency_ms": 419,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2648,7 +2654,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 570,
+   "latency_ms": 614,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2660,7 +2666,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 545,
+   "latency_ms": 781,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2672,7 +2678,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 757,
+   "latency_ms": 411,
    "since": "2026-11-30T18:07:37Z",
    "detail": "",
    "fails": 0
@@ -2684,7 +2690,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 187,
+   "latency_ms": 23,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2696,7 +2702,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 534,
+   "latency_ms": 420,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2708,7 +2714,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 229,
+   "latency_ms": 218,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +2726,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 376,
+   "latency_ms": 375,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +2738,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 931,
+   "latency_ms": 918,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2750,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 567,
+   "latency_ms": 411,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2762,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 711,
+   "latency_ms": 744,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2774,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 395,
+   "latency_ms": 229,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2786,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 502,
+   "latency_ms": 560,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2798,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 52,
+   "latency_ms": 1188,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2810,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 259,
+   "latency_ms": 84,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2816,7 +2822,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 73,
+   "latency_ms": 91,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2828,7 +2834,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 137,
+   "latency_ms": 104,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2840,7 +2846,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 462,
+   "latency_ms": 672,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2858,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 636,
+   "latency_ms": 651,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2870,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 239,
+   "latency_ms": 97,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2876,7 +2882,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 596,
+   "latency_ms": 795,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2888,7 +2894,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1074,
+   "latency_ms": 1068,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3608,5 +3614,5 @@
    "components": []
   }
  ],
- "fingerprint": "5bea8afa793945a94b081a5aee264ec03fe200a88e289a2eba1f870c48c028aa"
+ "fingerprint": "39e9a9d1d37a9198d4894914129e354fdae1a44f6cf9f3a4f7d3067fe9b8f39c"
 }
