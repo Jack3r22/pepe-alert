@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-11-30T11:08:17Z",
+ "generated_at": "2026-11-30T11:37:40Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 9,
   "kev_7d": 16,
   "services_down": 0,
-  "services_degraded": 9,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -105,7 +105,7 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-informatica",
    "published": "2026-11-30T09:14:50Z",
    "severity": "high",
-   "summary": "Afecta a: Interfaz REST de Multidomain MDM de Informática. — INCIBE ha coordinado la publicación de una vulnerabilidad en Multidomain MDM de Informatica, una plataforma de gestión de datos maestros. La vulnerabilidad ha sido descubierta por Alfredo (A.K.A Hans_Moleman.PNG). A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabil…",
+   "summary": "Afecta a: Informatica Multidomain MDM, versión 10.5 HF3 (componente REST Business Entity Services, BES) — INCIBE ha coordinado la publicación de una vulnerabilidad en Multidomain MDM de Informatica, una plataforma de gestión de datos maestros. La vulnerabilidad ha sido descubierta por Alfredo (A.K.A Hans_Moleman.PNG). A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CV…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -2564,24 +2564,24 @@
    "name": "AEAT · Sede electrónica",
    "group": "Administración",
    "url": "https://sede.agenciatributaria.gob.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-11-30T11:08:16Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 560,
+   "since": "2026-11-30T11:37:35Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "aeat-www1",
    "name": "AEAT · SII / VERI*FACTU (www1)",
    "group": "Administración",
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-11-30T11:08:16Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 302,
+   "latency_ms": 970,
+   "since": "2026-11-30T11:37:35Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "seg-social",
@@ -2590,7 +2590,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 343,
+   "latency_ms": 361,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2600,12 +2600,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-11-30T11:08:16Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 1015,
+   "since": "2026-11-30T11:37:35Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "clave",
@@ -2614,7 +2614,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 21,
+   "latency_ms": 525,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2626,7 +2626,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 455,
+   "latency_ms": 581,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2638,7 +2638,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 238,
+   "latency_ms": 339,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2650,7 +2650,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 370,
+   "latency_ms": 484,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2662,7 +2662,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1265,
+   "latency_ms": 2128,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2672,12 +2672,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-11-30T11:08:17Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 821,
+   "since": "2026-11-30T11:37:36Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "dgt",
@@ -2686,7 +2686,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 716,
+   "latency_ms": 937,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2698,7 +2698,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 165,
+   "latency_ms": 213,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2710,7 +2710,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 622,
+   "latency_ms": 167,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2722,7 +2722,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 139,
+   "latency_ms": 125,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2734,7 +2734,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 55,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2746,7 +2746,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 66,
+   "latency_ms": 48,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2758,7 +2758,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 106,
+   "latency_ms": 180,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2770,7 +2770,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 710,
+   "latency_ms": 517,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2782,7 +2782,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 861,
+   "latency_ms": 769,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2794,7 +2794,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 257,
+   "latency_ms": 631,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2806,7 +2806,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 792,
+   "latency_ms": 694,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2818,7 +2818,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1005,
+   "latency_ms": 1242,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3249,7 +3249,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-11-30T11:08:17Z",
-   "end": null,
+   "end": "2026-11-30T11:37:40Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3261,7 +3261,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-11-30T11:08:17Z",
-   "end": null,
+   "end": "2026-11-30T11:37:40Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3273,7 +3273,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-11-30T11:08:17Z",
-   "end": null,
+   "end": "2026-11-30T11:37:40Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3285,7 +3285,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-11-30T11:08:17Z",
-   "end": null,
+   "end": "2026-11-30T11:37:40Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3497,5 +3497,5 @@
    "components": []
   }
  ],
- "fingerprint": "762b97b4879d4895e97e8255cbb090dfa905f6b5bb03fbd45e76303e584f6ead"
+ "fingerprint": "9c31ba99383f051061802929bc667b6fe5297d15d0371a3ee6983a80fb719c13"
 }
