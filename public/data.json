@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-01T10:37:56Z",
+ "generated_at": "2026-12-01T11:07:41Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 82,
-  "alerts_critical_24h": 3,
-  "alerts_critical_7d": 9,
+  "alerts_critical_24h": 4,
+  "alerts_critical_7d": 10,
   "kev_7d": 15,
   "services_down": 3,
   "services_degraded": 4,
@@ -97,6 +97,23 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:4c964881ff7576a6",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Desbordamiento de búfer en productos de HPE",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-hpe",
+   "published": "2026-12-01T09:55:00Z",
+   "severity": "critical",
+   "summary": "Afecta a: Están afectados los siguientes equipos HPE con una versión de BIOS anterior a la indicada para su modelo. Gen12 y equipos asociados: v2.00_11-13-2026 — ProLiant Compute Gen12 DL320, DL340, DL360, DL380, DL380a, DL580, EL220, EL240 y ML350. También ProLiant Compute XD230, Synergy 480 Gen12 Compute Module y Alletra Storage Server 4210. v1.66_11-13-2026 — ProLiant Compute DL325 Gen12 y DL3…",
+   "cves": [],
+   "tags": [
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:f95c4691ef5e0e6b",
    "source_id": "incibe-cert",
@@ -385,21 +402,6 @@
    "published": "2026-11-26T08:29:05Z",
    "severity": "medium",
    "summary": "Afecta a: JobRouter Premium versión 2025.1.11, funcionalidad Favoritos. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a JobRouter Premium de JobRouter, plataforma para la automatización de procesos empresariales. La vulnerabilidad ha sido descubierta por Sergio Mahía Rello. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVS…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:48f5332cbd50d076",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en la plataforma web de Vorecol",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol",
-   "published": "2026-11-25T09:13:41Z",
-   "severity": "high",
-   "summary": "Afecta a: Plataforma web Vorecol (HRMS/ERP SaaS). — INCIBE ha coordinado la publicación de 3 vulnerabilidades, 1 de severidad alta y 2 de severidad media, que afectan a la plataforma web de Vorecol, solución en la nube para la gestión de recursos humanos. Las vulnerabilidades han sido descubiertas por Miguel Jiménez Cámara. A estas vulnerabilidades se les han asignado los siguientes códigos, punt…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -1765,7 +1767,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://status.hetzner.com",
    "status": "partial_outage",
-   "description": "3 incidencia(s) abierta(s)",
+   "description": "2 incidencia(s) abierta(s)",
    "components": [],
    "incidents": [
     {
@@ -1779,12 +1781,6 @@
      "status": "act. 01/12 08:21",
      "impact": "maintenance",
      "url": "https://status.hetzner.com/incident/962ec312-0599-4246-a603-fb7cdde44f86"
-    },
-    {
-     "title": "Object Storage in location nbg1 partially degraded",
-     "status": "act. 01/12 09:04",
-     "impact": "degraded",
-     "url": "https://status.hetzner.com/incident/5472daad-375a-409e-94f3-98b70eb20fc8"
     }
    ]
   },
@@ -2315,7 +2311,7 @@
    "group": "Perímetro, red y seguridad",
    "url": "https://status.eset.com",
    "status": "maintenance",
-   "description": "Afectado: ESET PROTECT (UE), Business Account / Hub",
+   "description": "Afectado: ESET PROTECT (UE)",
    "components": [
     {
      "name": "ESET PROTECT (UE)",
@@ -2334,17 +2330,11 @@
     },
     {
      "name": "Business Account / Hub",
-     "status": "maintenance",
-     "detail": "1 de 2 componente(s) con incidencias"
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": [
-    {
-     "title": "[ESET Business Account] planned maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/4kl7dqg2z3ql"
-    },
     {
      "title": "[ESET PROTECT] planned maintenance",
      "status": "mantenimiento",
@@ -2690,7 +2680,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 688,
+   "latency_ms": 386,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2702,7 +2692,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1110,
+   "latency_ms": 692,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2714,7 +2704,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 471,
+   "latency_ms": 503,
    "since": "2026-12-01T06:07:38Z",
    "detail": "",
    "fails": 0
@@ -2726,7 +2716,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1212,
+   "latency_ms": 779,
    "since": "2026-12-01T06:07:38Z",
    "detail": "",
    "fails": 0
@@ -2738,7 +2728,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 95,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2750,7 +2740,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 249,
+   "latency_ms": 434,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2762,7 +2752,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 409,
+   "latency_ms": 226,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2774,7 +2764,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 521,
+   "latency_ms": 374,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2786,7 +2776,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1396,
+   "latency_ms": 1924,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2798,7 +2788,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 944,
+   "latency_ms": 562,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2810,7 +2800,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1288,
+   "latency_ms": 742,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2822,7 +2812,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 812,
+   "latency_ms": 180,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2834,7 +2824,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 576,
+   "latency_ms": 167,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2846,7 +2836,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 150,
+   "latency_ms": 140,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2858,7 +2848,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 63,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2870,7 +2860,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 30,
+   "latency_ms": 55,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2882,7 +2872,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 110,
+   "latency_ms": 123,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2894,7 +2884,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 742,
+   "latency_ms": 475,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2906,7 +2896,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1380,
+   "latency_ms": 622,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2918,7 +2908,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 665,
+   "latency_ms": 411,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2930,7 +2920,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 783,
+   "latency_ms": 426,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2942,7 +2932,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1230,
+   "latency_ms": 1074,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3725,5 +3715,5 @@
    "components": []
   }
  ],
- "fingerprint": "6f131f507afcaa2bf2c7ffcced526eeef5732953b1075dd21c99b989347ffe1a"
+ "fingerprint": "1db49d7f56b30297538975d7d7e85b1a2aba86dc31489a5a7001a842716fbc54"
 }
