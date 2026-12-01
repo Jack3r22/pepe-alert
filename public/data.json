@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-01T05:08:00Z",
+ "generated_at": "2026-12-01T05:38:11Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 9,
   "kev_7d": 15,
   "services_down": 1,
-  "services_degraded": 5,
+  "services_degraded": 8,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1946,6 +1946,23 @@
    ]
   },
   {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "maintenance",
+   "description": "1 incidencia(s) abierta(s)",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Maintenance work on abuse system",
+     "status": "act. 01/12 06:32",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/9c1ff89c-28ce-4bbd-ad45-a80ee32b0fc5"
+    }
+   ]
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2041,16 +2058,6 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
-  },
-  {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "operational",
-   "description": "Sin incidencias abiertas",
-   "components": [],
    "incidents": []
   },
   {
@@ -2642,7 +2649,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 779,
+   "latency_ms": 618,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2654,7 +2661,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1417,
+   "latency_ms": 875,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2664,11 +2671,11 @@
    "name": "Seguridad Social · Sede",
    "group": "Administración",
    "url": "https://sede.seg-social.gob.es/",
-   "status": "operational",
+   "status": "degraded",
    "http_code": 200,
-   "latency_ms": 532,
-   "since": "2026-11-24T21:02:03Z",
-   "detail": "",
+   "latency_ms": 3164,
+   "since": "2026-12-01T05:37:41Z",
+   "detail": "Respuesta lenta (3164 ms)",
    "fails": 0
   },
   {
@@ -2676,12 +2683,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 1214,
-   "since": "2026-11-30T18:07:37Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-01T05:38:11Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "clave",
@@ -2690,7 +2697,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 84,
+   "latency_ms": 658,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2702,7 +2709,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 867,
+   "latency_ms": 778,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2714,7 +2721,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 440,
+   "latency_ms": 363,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2726,7 +2733,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 873,
+   "latency_ms": 516,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2738,7 +2745,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1628,
+   "latency_ms": 1262,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2750,7 +2757,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 657,
+   "latency_ms": 626,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2762,7 +2769,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1297,
+   "latency_ms": 1034,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2774,7 +2781,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 342,
+   "latency_ms": 525,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2786,7 +2793,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 809,
+   "latency_ms": 447,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2798,7 +2805,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 220,
+   "latency_ms": 175,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2810,7 +2817,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 402,
+   "latency_ms": 137,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2822,7 +2829,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 137,
+   "latency_ms": 109,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2834,7 +2841,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 125,
+   "latency_ms": 213,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2846,7 +2853,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 750,
+   "latency_ms": 784,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2858,7 +2865,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1306,
+   "latency_ms": 991,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2870,7 +2877,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 415,
+   "latency_ms": 698,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2882,7 +2889,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 747,
+   "latency_ms": 742,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2894,7 +2901,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1353,
+   "latency_ms": 1096,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3318,6 +3325,42 @@
  ],
  "history": [
   {
+   "id": "hetzner@2026-12-01T05:38:11Z",
+   "svc": "hetzner",
+   "name": "Hetzner",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-01T05:38:11Z",
+   "end": null,
+   "detail": "Maintenance work on abuse system",
+   "components": []
+  },
+  {
+   "id": "seg-social@2026-12-01T05:38:11Z",
+   "svc": "seg-social",
+   "name": "Seguridad Social · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-01T05:38:11Z",
+   "end": null,
+   "detail": "Respuesta lenta (3164 ms)",
+   "components": []
+  },
+  {
+   "id": "sepe@2026-12-01T05:38:11Z",
+   "svc": "sepe",
+   "name": "SEPE · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-01T05:38:11Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
    "id": "fnmt@2026-12-01T04:37:40Z",
    "svc": "fnmt",
    "name": "FNMT · Sede (certificados)",
@@ -3626,5 +3669,5 @@
    "components": []
   }
  ],
- "fingerprint": "7deb602bf930361b6fc32d97fa794f5046dafea483f73786f063c574fc3a50cb"
+ "fingerprint": "100413d5742199c8979eebd155ccb06fb41e70ec2d26c8d9ff3e97fb0f1382ff"
 }
