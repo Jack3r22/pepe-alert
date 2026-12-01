@@ -81,22 +81,41 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-01T15:37:43Z",
+ "generated_at": "2026-12-01T16:38:17Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 83,
-  "alerts_critical_24h": 4,
+  "alerts_critical_24h": 5,
   "alerts_critical_7d": 10,
   "kev_7d": 15,
   "services_down": 3,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-cisco:6307244eb165a3fa",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-12-01T16:11:16Z",
+   "severity": "critical",
+   "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory GHSA-fm2m-fjf5-v3cp . This vulnerability is being referenced as phpAfterShell . For information about Splunk products and…",
+   "cves": [
+    "CVE-2026-126714"
+   ],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:4c964881ff7576a6",
    "source_id": "incibe-cert",
@@ -635,25 +654,6 @@
    "tags": [
     "Palo Alto",
     "nginx"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-cisco:6307244eb165a3fa",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-11-24T19:47:02Z",
-   "severity": "critical",
-   "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory GHSA-fm2m-fjf5-v3cp . This vulnerability is being referenced as phpAfterShell . For information about Splunk products and…",
-   "cves": [
-    "CVE-2026-126714"
-   ],
-   "tags": [
-    "Cisco"
    ],
    "pyme": true,
    "kev": false,
@@ -1804,7 +1804,7 @@
     },
     {
      "title": "Object Storage in location NBG degraded",
-     "status": "act. 01/12 16:19",
+     "status": "act. 01/12 17:22",
      "impact": "degraded",
      "url": "https://status.hetzner.com/incident/b2974732-c4f9-4aba-af51-7af3b845e9b1"
     }
@@ -2679,7 +2679,14 @@
    "status": "operational",
    "description": "All Systems Operational",
    "components": [],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Temporary degradation of Copilot Connectors (Preview)",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/g5s9k33j80fq"
+    }
+   ]
   },
   {
    "id": "slack",
@@ -2700,7 +2707,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 637,
+   "latency_ms": 631,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2719,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1023,
+   "latency_ms": 1054,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2731,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 631,
+   "latency_ms": 809,
    "since": "2026-12-01T06:07:38Z",
    "detail": "",
    "fails": 0
@@ -2734,12 +2741,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 711,
-   "since": "2026-12-01T06:07:38Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-01T16:38:17Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "clave",
@@ -2748,7 +2755,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 587,
+   "latency_ms": 582,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2767,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 241,
+   "latency_ms": 194,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2779,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 376,
+   "latency_ms": 378,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2791,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 515,
+   "latency_ms": 549,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2803,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1285,
+   "latency_ms": 1242,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2815,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 837,
+   "latency_ms": 927,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2827,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1055,
+   "latency_ms": 1043,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2832,7 +2839,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 277,
+   "latency_ms": 562,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2844,7 +2851,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 192,
+   "latency_ms": 397,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2856,7 +2863,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 202,
+   "latency_ms": 101,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2868,7 +2875,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 108,
+   "latency_ms": 142,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2880,7 +2887,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 196,
+   "latency_ms": 138,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2899,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 213,
+   "latency_ms": 219,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2904,7 +2911,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 672,
+   "latency_ms": 661,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2916,7 +2923,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 968,
+   "latency_ms": 854,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2928,7 +2935,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 872,
+   "latency_ms": 549,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2940,7 +2947,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 692,
+   "latency_ms": 829,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2952,7 +2959,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1701,
+   "latency_ms": 1451,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3376,6 +3383,18 @@
  ],
  "history": [
   {
+   "id": "sepe@2026-12-01T16:38:17Z",
+   "svc": "sepe",
+   "name": "SEPE · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-01T16:38:17Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
    "id": "paloalto@2026-12-01T11:38:40Z",
    "svc": "paloalto",
    "name": "Palo Alto Networks (cloud)",
@@ -3749,5 +3768,5 @@
    "components": []
   }
  ],
- "fingerprint": "1e67c09397bb2576ed19d704e3f9046b74d691f4af01a031922ba8ce9d3fa2a6"
+ "fingerprint": "663d6bdaeb8d9de50f6a4f430ad27c4ba6face81bcba3a29a60f616156003246"
 }
