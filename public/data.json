@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-01T19:37:40Z",
+ "generated_at": "2026-12-01T20:07:42Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -97,6 +97,26 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-cisco:0face1e51f033238",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-12-01T19:55:40Z",
+   "severity": "critical",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerabili…",
+   "cves": [
+    "CVE-2026-113425"
+   ],
+   "tags": [
+    "Cisco",
+    "nginx"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-cisco:6307244eb165a3fa",
    "source_id": "psirt-cisco",
@@ -182,26 +202,6 @@
    ],
    "tags": [
     "Cisco"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-cisco:0face1e51f033238",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-11-30T19:55:07Z",
-   "severity": "critical",
-   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerabili…",
-   "cves": [
-    "CVE-2026-113425"
-   ],
-   "tags": [
-    "Cisco",
-    "nginx"
    ],
    "pyme": true,
    "kev": false,
@@ -2607,7 +2607,7 @@
    "incidents": [
     {
      "title": "Service Degradation Affecting Zoom Phone Services in the North America Region",
-     "status": "investigating",
+     "status": "monitoring",
      "impact": "degraded",
      "url": "https://stspg.io/g7qn54jqxkn2"
     },
@@ -2682,7 +2682,7 @@
    "incidents": [
     {
      "title": "Intermittent Issues with Release Downloads",
-     "status": "investigating",
+     "status": "monitoring",
      "impact": "degraded",
      "url": "https://stspg.io/f3bpwqxlk6tb"
     }
@@ -2707,7 +2707,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 579,
+   "latency_ms": 654,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2719,7 +2719,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 932,
+   "latency_ms": 1142,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2731,7 +2731,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1004,
+   "latency_ms": 764,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2743,7 +2743,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1225,
+   "latency_ms": 730,
    "since": "2026-12-01T17:07:40Z",
    "detail": "",
    "fails": 0
@@ -2755,7 +2755,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 204,
+   "latency_ms": 70,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2767,7 +2767,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 547,
+   "latency_ms": 818,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2779,7 +2779,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 295,
+   "latency_ms": 379,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2791,7 +2791,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 497,
+   "latency_ms": 557,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2803,7 +2803,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1186,
+   "latency_ms": 1361,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2815,7 +2815,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 770,
+   "latency_ms": 780,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2827,7 +2827,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 919,
+   "latency_ms": 1095,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2839,7 +2839,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 827,
+   "latency_ms": 648,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2851,7 +2851,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 148,
+   "latency_ms": 508,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2863,7 +2863,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 67,
+   "latency_ms": 120,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2875,7 +2875,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 127,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2887,7 +2887,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 51,
+   "latency_ms": 43,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2899,7 +2899,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 236,
+   "latency_ms": 105,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2911,7 +2911,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 573,
+   "latency_ms": 759,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2923,7 +2923,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 777,
+   "latency_ms": 945,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2935,7 +2935,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 579,
+   "latency_ms": 444,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2947,7 +2947,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 622,
+   "latency_ms": 837,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2959,7 +2959,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1255,
+   "latency_ms": 1273,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3794,5 +3794,5 @@
    "components": []
   }
  ],
- "fingerprint": "ed43e196613d4bd873aeaba5c47f5ed78f5b49b7b14ee2dcdabef3f653cd62c9"
+ "fingerprint": "ff42032febda3e41e8ba76b6d80d77e2822b8ac09d0c10a4e2c19a4fe91b10e5"
 }
