@@ -81,13 +81,13 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-01T09:07:39Z",
+ "generated_at": "2026-12-01T10:08:12Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 82,
-  "alerts_critical_24h": 2,
+  "alerts_critical_24h": 3,
   "alerts_critical_7d": 9,
   "kev_7d": 15,
   "services_down": 3,
@@ -97,6 +97,21 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:f95c4691ef5e0e6b",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Omisión de autenticación en phpMiniAdmin de Osalabs",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-phpminiadmin-de-osalabs",
+   "published": "2026-12-01T08:26:47Z",
+   "severity": "critical",
+   "summary": "Afecta a: phpMiniAdmin de Osalabs, versiones desde la 1.9.150108 hasta la 1.9.240801, ambas incluidas. — INCIBE ha coordinado la publicación de una vulnerabilidad en phpMiniAdmin de Osalabs, una aplicación web de administración de bases de datos MySQL. El hallazgo se atribuye a Hector Ruiz Ruiz y @NaxusAI. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vec…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-cisco:249c596b12296e6d",
    "source_id": "psirt-cisco",
@@ -385,21 +400,6 @@
    "published": "2026-11-25T09:13:41Z",
    "severity": "high",
    "summary": "Afecta a: Plataforma web Vorecol (HRMS/ERP SaaS). — INCIBE ha coordinado la publicación de 3 vulnerabilidades, 1 de severidad alta y 2 de severidad media, que afectan a la plataforma web de Vorecol, solución en la nube para la gestión de recursos humanos. Las vulnerabilidades han sido descubiertas por Miguel Jiménez Cámara. A estas vulnerabilidades se les han asignado los siguientes códigos, punt…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:5ffd0d3c29655989",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "[Actualización 26/11/2026] Múltiples vulnerabilidades en Serv-U de SolarWinds",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-serv-u-de-solarwinds-0",
-   "published": "2026-11-25T08:46:53Z",
-   "severity": "critical",
-   "summary": "Afecta a: SolarWinds Serv-U 2026.3 y versiones anteriores, en Linux y Windows. El impacto máximo corresponde a las instalaciones en Linux. — SolarWinds ha publicado 2 vulnerabilidades de severidad crítica en Serv-U para Linux. Un atacante remoto que ya disponga de privilegios elevados en Serv-U podría obtener los del usuario root y tomar el control del servidor Linux. SolarWinds también identific…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -1883,7 +1883,7 @@
     {
      "name": "Dedicados",
      "status": "degraded",
-     "detail": "1 de 48 componente(s) con incidencias"
+     "detail": "4 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1917,16 +1917,16 @@
      "url": "https://stspg.io/mxb4jm9m15t4"
     },
     {
+     "title": "[GLOBAL][Dedicated Servers] - IPv6 configuration change on selected Linux distributions",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/jmpvnkw8h9z7"
+    },
+    {
      "title": "[RBX3][Cooling System] - Rack 46J13 maintenance notification",
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/3fxwy0gxd58h"
-    },
-    {
-     "title": "[US/CA][Network] - Backbone Maintenance Notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/crgjgsc8j506"
     }
    ]
   },
@@ -2315,7 +2315,7 @@
    "group": "Perímetro, red y seguridad",
    "url": "https://status.eset.com",
    "status": "maintenance",
-   "description": "Afectado: ESET PROTECT (UE)",
+   "description": "Afectado: ESET PROTECT (UE), Business Account / Hub",
    "components": [
     {
      "name": "ESET PROTECT (UE)",
@@ -2334,11 +2334,17 @@
     },
     {
      "name": "Business Account / Hub",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
+     "status": "maintenance",
+     "detail": "1 de 2 componente(s) con incidencias"
     }
    ],
    "incidents": [
+    {
+     "title": "[ESET Business Account] planned maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/4kl7dqg2z3ql"
+    },
     {
      "title": "[ESET PROTECT] planned maintenance",
      "status": "mantenimiento",
@@ -2684,7 +2690,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 557,
+   "latency_ms": 809,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2696,7 +2702,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 908,
+   "latency_ms": 1378,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2708,7 +2714,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 502,
+   "latency_ms": 414,
    "since": "2026-12-01T06:07:38Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +2726,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1018,
+   "latency_ms": 793,
    "since": "2026-12-01T06:07:38Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +2738,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 166,
+   "latency_ms": 519,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2750,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 608,
+   "latency_ms": 933,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2762,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 302,
+   "latency_ms": 483,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2774,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 490,
+   "latency_ms": 611,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2786,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1138,
+   "latency_ms": 1618,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2798,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 747,
+   "latency_ms": 992,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2810,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 972,
+   "latency_ms": 1362,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2816,7 +2822,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 249,
+   "latency_ms": 643,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2828,7 +2834,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 173,
+   "latency_ms": 407,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2840,7 +2846,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 327,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2858,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 67,
+   "latency_ms": 433,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2870,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 55,
+   "latency_ms": 227,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2876,7 +2882,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 165,
+   "latency_ms": 118,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2888,7 +2894,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 600,
+   "latency_ms": 856,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2900,7 +2906,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 202,
-   "latency_ms": 455,
+   "latency_ms": 562,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2912,7 +2918,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 670,
+   "latency_ms": 641,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2924,7 +2930,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 641,
+   "latency_ms": 834,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2936,7 +2942,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 956,
+   "latency_ms": 1290,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3370,6 +3376,7 @@
    "end": null,
    "detail": "[ESET PROTECT] planned maintenance",
    "components": [
+    "Business Account / Hub",
     "ESET PROTECT (UE)"
    ]
   },
@@ -3718,5 +3725,5 @@
    "components": []
   }
  ],
- "fingerprint": "8b67c00d2123b522f89ae58a785e72709c35952723e7499b7e1883580336e301"
+ "fingerprint": "e470a59bd8e4a0e31d0b95fc854a39993c451bf498a76da9c88cbe2335558859"
 }
