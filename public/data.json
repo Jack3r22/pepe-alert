@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-01T23:38:27Z",
+ "generated_at": "2026-12-02T00:07:50Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 83,
   "alerts_critical_24h": 5,
-  "alerts_critical_7d": 10,
-  "kev_7d": 15,
+  "alerts_critical_7d": 9,
+  "kev_7d": 5,
   "services_down": 3,
-  "services_degraded": 4,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1858,112 +1858,6 @@
    ]
   },
   {
-   "id": "ovhcloud",
-   "name": "OVHcloud",
-   "group": "VPS, hosting y servidores",
-   "url": "https://web-cloud.status-ovhcloud.com",
-   "status": "partial_outage",
-   "description": "Afectado: Hosting web, Dedicados",
-   "components": [
-    {
-     "name": "Hosting web",
-     "status": "partial_outage",
-     "detail": "25 de 40 componente(s) con incidencias"
-    },
-    {
-     "name": "Correo",
-     "status": "operational",
-     "detail": "12 componente(s) operativo(s)"
-    },
-    {
-     "name": "DNS",
-     "status": "operational",
-     "detail": "34 componente(s) operativo(s)"
-    },
-    {
-     "name": "Dominios",
-     "status": "operational",
-     "detail": "5 componente(s) operativo(s)"
-    },
-    {
-     "name": "VPS",
-     "status": "operational",
-     "detail": "105 componente(s) operativo(s)"
-    },
-    {
-     "name": "Dedicados",
-     "status": "maintenance",
-     "detail": "2 de 48 componente(s) con incidencias"
-    },
-    {
-     "name": "Backbone",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "[Global][Web Hosting] - All Clusters incident notification",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/xn8gdsby87zk"
-    },
-    {
-     "title": "[GLOBAL][Web Hosting] - Clusters 100 to 151 Maintenance Notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/3kwp245fh6wf"
-    },
-    {
-     "title": "[Global][Web Hosting] - Cloudweb maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/x7qylv744bcz"
-    },
-    {
-     "title": "[RBX4][Dedicated Servers] - Servers relocation maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/np9w4474m0gr"
-    },
-    {
-     "title": "[GRA1][Dedicated Servers] - Servers relocation maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/0nmgr7vxrhy7"
-    }
-   ]
-  },
-  {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": "https://www.arsys-status.es",
-   "status": "degraded",
-   "description": "Minor Service Outage",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/n6m3z0kmj7kl"
-    },
-    {
-     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/g7y3flj1qp2q"
-    },
-    {
-     "title": "Detenida la contratación de servidores VPS y creación de Servidores Cloud en Cloud Datacenter",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/5qnk5shhy6kv"
-    }
-   ]
-  },
-  {
    "id": "ionos-cloud",
    "name": "IONOS Cloud (IaaS)",
    "group": "VPS, hosting y servidores",
@@ -2001,6 +1895,46 @@
      "url": "https://stspg.io/pdgpfcn0z848"
     }
    ]
+  },
+  {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "hostinger",
+   "name": "Hostinger",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "ovhcloud",
+   "name": "OVHcloud",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "sered",
+   "name": "Sered",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
   },
   {
    "id": "linode",
@@ -2101,42 +2035,6 @@
    "incidents": []
   },
   {
-   "id": "hostinger",
-   "name": "Hostinger",
-   "group": "VPS, hosting y servidores",
-   "url": "https://statuspage.hostinger.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Hosting compartido (UE)",
-     "status": "operational",
-     "detail": "6 componente(s) operativo(s)"
-    },
-    {
-     "name": "Cloud Hosting (UE)",
-     "status": "operational",
-     "detail": "6 componente(s) operativo(s)"
-    },
-    {
-     "name": "VPS",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Correo",
-     "status": "operational",
-     "detail": "9 componente(s) operativo(s)"
-    },
-    {
-     "name": "hPanel y área de cliente",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
    "id": "nominalia",
    "name": "Nominalia",
    "group": "VPS, hosting y servidores",
@@ -2204,32 +2102,6 @@
      "url": "https://stspg.io/b8gt4p45tw18"
     }
    ]
-  },
-  {
-   "id": "sered",
-   "name": "Sered",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.sered.net",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "CPD Aire Networks Madrid",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "CPD Aire Networks Talavera",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Área de clientes",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
   },
   {
    "id": "upcloud",
@@ -2314,6 +2186,39 @@
    "incidents": []
   },
   {
+   "id": "meraki",
+   "name": "Cisco Meraki (Europa)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.meraki.net",
+   "status": "partial_outage",
+   "description": "Afectado: Conectividad",
+   "components": [
+    {
+     "name": "Dashboard / API",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Conectividad",
+     "status": "partial_outage",
+     "detail": "1 de 2 componente(s) con incidencias"
+    },
+    {
+     "name": "Equipos (AP, switch, MX)",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Device Claim / New Device Registration issues",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://stspg.io/q5mfylhggxf8"
+    }
+   ]
+  },
+  {
    "id": "eset",
    "name": "ESET",
    "group": "Perímetro, red y seguridad",
@@ -2364,6 +2269,26 @@
    ]
   },
   {
+   "id": "forticloud",
+   "name": "FortiCloud",
+   "group": "Perímetro, red y seguridad",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "group": "Perímetro, red y seguridad",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2387,42 +2312,6 @@
      "detail": "3 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
-  },
-  {
-   "id": "meraki",
-   "name": "Cisco Meraki (Europa)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.meraki.net",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Dashboard / API",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Conectividad",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Equipos (AP, switch, MX)",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "forticloud",
-   "name": "FortiCloud",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.forticloud.com",
-   "status": "operational",
-   "description": "All Systems Operational",
-   "components": [],
    "incidents": []
   },
   {
@@ -2504,37 +2393,6 @@
      "name": "UniFi Hosting / Teleport",
      "status": "operational",
      "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "watchguard",
-   "name": "WatchGuard Cloud (EMEA)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.watchguard.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "WatchGuard Cloud",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Gestión de Firebox",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "AuthPoint (MFA)",
-     "status": "operational",
-     "detail": "8 componente(s) operativo(s)"
-    },
-    {
-     "name": "Endpoint Security",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2700,7 +2558,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 831,
+   "latency_ms": 405,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2570,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 951,
+   "latency_ms": 675,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2582,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 567,
+   "latency_ms": 399,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2594,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1016,
+   "latency_ms": 510,
    "since": "2026-12-01T17:07:40Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2606,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 218,
+   "latency_ms": 53,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2618,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 417,
+   "latency_ms": 478,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2630,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 318,
+   "latency_ms": 236,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2642,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 586,
+   "latency_ms": 412,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2654,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1456,
+   "latency_ms": 867,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2666,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 731,
+   "latency_ms": 510,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2678,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 957,
+   "latency_ms": 705,
    "since": "2026-11-28T17:20:42Z",
    "detail": "",
    "fails": 0
@@ -2832,7 +2690,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 651,
+   "latency_ms": 206,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2844,7 +2702,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 184,
+   "latency_ms": 387,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2856,7 +2714,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 67,
+   "latency_ms": 96,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2868,7 +2726,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 67,
+   "latency_ms": 59,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2880,7 +2738,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 134,
+   "latency_ms": 37,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2750,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 221,
+   "latency_ms": 114,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2904,7 +2762,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 541,
+   "latency_ms": 468,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2916,7 +2774,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 765,
+   "latency_ms": 625,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2928,7 +2786,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 595,
+   "latency_ms": 340,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2940,7 +2798,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 726,
+   "latency_ms": 367,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2952,7 +2810,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1311,
+   "latency_ms": 948,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3097,20 +2955,20 @@
   {
    "id": "arsys",
    "name": "Estado Arsys",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arsys-status.es', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-02T00:07:50Z",
+   "transient": true
   },
   {
    "id": "ovhcloud",
    "name": "Estado OVHcloud",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='web-cloud.status-ovhcloud.com', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-02T00:07:50Z",
+   "transient": true
   },
   {
    "id": "ionos-cloud",
@@ -3142,11 +3000,11 @@
   {
    "id": "hostinger",
    "name": "Estado Hostinger",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='statuspage.hostinger.com', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-02T00:07:50Z",
+   "transient": true
   },
   {
    "id": "scaleway",
@@ -3160,11 +3018,11 @@
   {
    "id": "sered",
    "name": "Estado Sered",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.sered.net', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-02T00:07:50Z",
+   "transient": true
   },
   {
    "id": "cpanel",
@@ -3178,11 +3036,11 @@
   {
    "id": "forticloud",
    "name": "Estado FortiCloud",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.forticloud.com', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-02T00:07:50Z",
+   "transient": true
   },
   {
    "id": "paloalto",
@@ -3196,11 +3054,11 @@
   {
    "id": "watchguard",
    "name": "Estado WatchGuard Cloud (EMEA)",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.watchguard.com', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-02T00:07:50Z",
+   "transient": true
   },
   {
    "id": "meraki",
@@ -3375,6 +3233,20 @@
   }
  ],
  "history": [
+  {
+   "id": "meraki@2026-12-02T00:07:50Z",
+   "svc": "meraki",
+   "name": "Cisco Meraki (Europa)",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "partial_outage",
+   "start": "2026-12-02T00:07:50Z",
+   "end": null,
+   "detail": "Device Claim / New Device Registration issues",
+   "components": [
+    "Conectividad"
+   ]
+  },
   {
    "id": "seg-social@2026-12-01T17:37:45Z",
    "svc": "seg-social",
@@ -3788,5 +3660,5 @@
    "components": []
   }
  ],
- "fingerprint": "6dc87061d196a70d5621b8e0627abe6c046fe973d81ffa85484e94852c1ba93d"
+ "fingerprint": "e70ace93abf6bd0dcd71868c00f4baf6a246642b29fa354677ae555c453e06c6"
 }
