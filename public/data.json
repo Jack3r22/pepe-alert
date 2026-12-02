@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-02T19:37:51Z",
+ "generated_at": "2026-12-02T20:07:42Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,12 +91,31 @@
   "alerts_critical_7d": 11,
   "kev_7d": 5,
   "services_down": 4,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-cisco:249c596b12296e6d",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-12-02T19:47:23Z",
+   "severity": "critical",
+   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content. For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulner…",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:3730865c96ed05d2",
    "source_id": "incibe-cert",
@@ -249,25 +268,6 @@
    "tags": [
     "Apache",
     "Sophos"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-cisco:249c596b12296e6d",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-11-30T21:31:10Z",
-   "severity": "critical",
-   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content. For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulner…",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "tags": [
-    "Cisco"
    ],
    "pyme": true,
    "kev": false,
@@ -2309,7 +2309,7 @@
    "incidents": [
     {
      "title": "Network Performance Issues in Dallas–Fort Worth",
-     "status": "identified",
+     "status": "monitoring",
      "impact": "degraded",
      "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
     }
@@ -2542,6 +2542,29 @@
    "incidents": []
   },
   {
+   "id": "ninjaone",
+   "name": "NinjaOne",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.ninjaone.com",
+   "status": "maintenance",
+   "description": "Afectado: Instancia UE",
+   "components": [
+    {
+     "name": "Instancia UE",
+     "status": "maintenance",
+     "detail": "1 de 1 componente(s) con incidencias"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Infrastructure Maintenance - EU",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/lvvgwbsmsynk"
+    }
+   ]
+  },
+  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2558,22 +2581,6 @@
      "name": "Cuenta y portal",
      "status": "operational",
      "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "ninjaone",
-   "name": "NinjaOne",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.ninjaone.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Instancia UE",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2709,7 +2716,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 632,
+   "latency_ms": 373,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2721,7 +2728,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1137,
+   "latency_ms": 660,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2733,7 +2740,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 349,
+   "latency_ms": 850,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2745,7 +2752,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1230,
+   "latency_ms": 511,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2757,7 +2764,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 46,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2769,7 +2776,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 251,
+   "latency_ms": 491,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2781,7 +2788,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 424,
+   "latency_ms": 202,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2793,7 +2800,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 635,
+   "latency_ms": 429,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2805,7 +2812,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1417,
+   "latency_ms": 943,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2817,7 +2824,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 843,
+   "latency_ms": 533,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2829,7 +2836,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1073,
+   "latency_ms": 715,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2841,7 +2848,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 234,
+   "latency_ms": 774,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2853,7 +2860,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 599,
+   "latency_ms": 204,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2865,7 +2872,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 135,
+   "latency_ms": 139,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2877,7 +2884,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 153,
+   "latency_ms": 75,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2889,7 +2896,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 219,
+   "latency_ms": 31,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2901,7 +2908,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 109,
+   "latency_ms": 112,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2913,7 +2920,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 715,
+   "latency_ms": 465,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2925,7 +2932,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 984,
+   "latency_ms": 658,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2937,7 +2944,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 434,
+   "latency_ms": 404,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2949,7 +2956,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 839,
+   "latency_ms": 576,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2961,7 +2968,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1316,
+   "latency_ms": 966,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3384,6 +3391,20 @@
   }
  ],
  "history": [
+  {
+   "id": "ninjaone@2026-12-02T20:07:42Z",
+   "svc": "ninjaone",
+   "name": "NinjaOne",
+   "kind": "cloud",
+   "group": "Acceso remoto y RMM",
+   "status": "maintenance",
+   "start": "2026-12-02T20:07:42Z",
+   "end": null,
+   "detail": "Infrastructure Maintenance - EU",
+   "components": [
+    "Instancia UE"
+   ]
+  },
   {
    "id": "cloudflare@2026-12-02T19:07:43Z",
    "svc": "cloudflare",
@@ -3947,5 +3968,5 @@
    "components": []
   }
  ],
- "fingerprint": "3bab02b3d0a3ccdee925a2099082f035aca70626386c37966f7e6896751cafdb"
+ "fingerprint": "186b06c1210f205cc2b6ddd8ddaa71812e4ec6c94275eebb7d7e4ec800c303c4"
 }
