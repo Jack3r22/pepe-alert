@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-02T09:07:54Z",
+ "generated_at": "2026-12-02T09:37:44Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 82,
-  "alerts_critical_24h": 4,
-  "alerts_critical_7d": 9,
+  "alerts_total": 83,
+  "alerts_critical_24h": 6,
+  "alerts_critical_7d": 11,
   "kev_7d": 5,
   "services_down": 4,
   "services_degraded": 3,
@@ -97,6 +97,38 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:662407fbb7210bb3",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Networking Central On-Premises de HPE",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-networking-central-premises-de-hpe",
+   "published": "2026-12-02T09:19:37Z",
+   "severity": "critical",
+   "summary": "Afecta a: HPE Networking Central On-Premises (COP) 2.5.8.12 y versiones anteriores. HPE recomienda migrar las instalaciones que hayan superado su periodo de soporte a una versión mantenida. — HPE Networking ha informado sobre 21 vulnerabilidades en Central On-Premises, 12 de severidad crítica, 8 altas y 1 media. Su explotación podría permitir a un atacante sin autenticar obtener el control admini…",
+   "cves": [],
+   "tags": [
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:2cd7d16c48b13774",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Inyección de objetos PHP en Joomla",
+   "url": "https://www.incibe.es/empresas/avisos/inyeccion-de-objetos-php-en-joomla",
+   "published": "2026-12-02T08:32:44Z",
+   "severity": "critical",
+   "summary": "Afecta a: Joomla CMS desde 1.5.0 hasta 5.4.11 y 6.0.0 hasta 6.2.1, estas incluidas. — Nicolas Markitanis (R3D) ha informado sobre 1 vulnerabilidad de severidad crítica. Si la web utiliza la caché de archivos, un atacante con privilegios elevados podría conseguir que el servidor ejecutase instrucciones no autorizadas. Esto podría permitirle modificar la web de la empresa o acceder a información. I…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-paloalto:b8e119c2458cab7b",
    "source_id": "psirt-paloalto",
@@ -448,21 +480,6 @@
     "Pagos"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:51211380eefc3589",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Cross-Site Scripting almacenado en JobRouter Premium de JobRouter",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-almacenado-en-jobrouter-premium-de-jobrouter",
-   "published": "2026-11-26T08:29:05Z",
-   "severity": "medium",
-   "summary": "Afecta a: JobRouter Premium versión 2025.1.11, funcionalidad Favoritos. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a JobRouter Premium de JobRouter, plataforma para la automatización de procesos empresariales. La vulnerabilidad ha sido descubierta por Sergio Mahía Rello. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVS…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1803,7 +1820,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://status.hetzner.com",
    "status": "partial_outage",
-   "description": "3 incidencia(s) abierta(s)",
+   "description": "1 incidencia(s) abierta(s)",
    "components": [],
    "incidents": [
     {
@@ -1811,18 +1828,6 @@
      "status": "act. 01/12 09:05",
      "impact": "partial_outage",
      "url": "https://status.hetzner.com/incident/1191747f-9db3-401b-959d-5420c4630a56"
-    },
-    {
-     "title": "Maintenance UPS systems in HEL1-DC4",
-     "status": "act. 01/12 08:21",
-     "impact": "maintenance",
-     "url": "https://status.hetzner.com/incident/962ec312-0599-4246-a603-fb7cdde44f86"
-    },
-    {
-     "title": "UPS function tests in HEL1-DC4",
-     "status": "act. 02/12 08:02",
-     "impact": "degraded",
-     "url": "https://status.hetzner.com/incident/d75ef9cb-879d-490b-86b7-abe79102c80c"
     }
    ]
   },
@@ -1891,7 +1896,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Dominios",
+   "description": "Afectado: Hosting web, Dominios, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -1920,8 +1925,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "operational",
-     "detail": "48 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1955,16 +1960,16 @@
      "url": "https://stspg.io/x7qylv744bcz"
     },
     {
+     "title": "[RBX6][Dedicated Servers] - Rack 46J13 incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/wz480ckqw42g"
+    },
+    {
      "title": "[RBX3][Cooling System] - Rack 45A23 maintenance notification",
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/7360ljy68tkq"
-    },
-    {
-     "title": "[US/CA][Network] - Backbone maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/317mqz3jfw71"
     }
    ]
   },
@@ -2705,7 +2710,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 608,
+   "latency_ms": 666,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2722,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 883,
+   "latency_ms": 963,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2734,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 640,
+   "latency_ms": 615,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2746,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1140,
+   "latency_ms": 1182,
    "since": "2026-12-02T07:37:39Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2758,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 155,
+   "latency_ms": 568,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2770,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 640,
+   "latency_ms": 699,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2782,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 317,
+   "latency_ms": 440,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2794,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 540,
+   "latency_ms": 607,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2806,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1244,
+   "latency_ms": 1401,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2818,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 640,
+   "latency_ms": 903,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2830,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1062,
+   "latency_ms": 1138,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2842,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 300,
+   "latency_ms": 332,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2854,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 345,
+   "latency_ms": 543,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2866,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 70,
+   "latency_ms": 107,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2878,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 117,
+   "latency_ms": 256,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2890,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 43,
+   "latency_ms": 167,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2897,7 +2902,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 301,
+   "latency_ms": 114,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2909,7 +2914,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 606,
+   "latency_ms": 714,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2921,7 +2926,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 946,
+   "latency_ms": 934,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2933,7 +2938,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 637,
+   "latency_ms": 569,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2945,7 +2950,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 671,
+   "latency_ms": 860,
    "since": "2026-12-02T07:37:40Z",
    "detail": "",
    "fails": 0
@@ -2957,7 +2962,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1340,
+   "latency_ms": 1281,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3857,5 +3862,5 @@
    "components": []
   }
  ],
- "fingerprint": "b199ceb9fc047de4e47241603474c814de6960f6cb63f1d3abe6ea091f6e76e1"
+ "fingerprint": "9cce09c16f13c57524b8d6d024b3e9588b65aeb37a8c346298237dcbcafd2b33"
 }
