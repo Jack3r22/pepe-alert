@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-02T21:37:38Z",
+ "generated_at": "2026-12-02T22:07:38Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,8 +90,8 @@
   "alerts_critical_24h": 4,
   "alerts_critical_7d": 11,
   "kev_7d": 5,
-  "services_down": 4,
-  "services_degraded": 6,
+  "services_down": 3,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1777,41 +1777,6 @@
    "incidents": []
   },
   {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": "https://www.arsys-status.es",
-   "status": "partial_outage",
-   "description": "Partial System Outage",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Atención al cliente",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/9dz16yj63xs0"
-    },
-    {
-     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
-     "status": "identified",
-     "impact": "maintenance",
-     "url": "https://stspg.io/n6m3z0kmj7kl"
-    },
-    {
-     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
-     "status": "identified",
-     "impact": "maintenance",
-     "url": "https://stspg.io/g7y3flj1qp2q"
-    },
-    {
-     "title": "Detenida la contratación de servidores VPS y creación de Servidores Cloud en Cloud Datacenter",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/5qnk5shhy6kv"
-    }
-   ]
-  },
-  {
    "id": "hetzner",
    "name": "Hetzner",
    "group": "VPS, hosting y servidores",
@@ -1917,7 +1882,7 @@
     {
      "name": "Dedicados",
      "status": "degraded",
-     "detail": "3 de 48 componente(s) con incidencias"
+     "detail": "4 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1951,16 +1916,45 @@
      "url": "https://stspg.io/x7qylv744bcz"
     },
     {
+     "title": "[SBG3][Dedicated Servers] - Rack S351B03 Incident Notification",
+     "status": "investigating",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/2ssw9g7kt05q"
+    },
+    {
      "title": "[GRA1][Dedicated Servers] - Multiple Racks incident notification",
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/q6bytpgq88h8"
+    }
+   ]
+  },
+  {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.arsys-status.es",
+   "status": "degraded",
+   "description": "Minor Service Outage",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
+     "status": "identified",
+     "impact": "maintenance",
+     "url": "https://stspg.io/n6m3z0kmj7kl"
     },
     {
-     "title": "[RBX4][Dedicated Servers] - Servers relocation maintenance notification",
-     "status": "mantenimiento",
+     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
+     "status": "identified",
      "impact": "maintenance",
-     "url": "https://stspg.io/899bv3xw36nj"
+     "url": "https://stspg.io/g7y3flj1qp2q"
+    },
+    {
+     "title": "Detenida la contratación de servidores VPS y creación de Servidores Cloud en Cloud Datacenter",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://stspg.io/5qnk5shhy6kv"
     }
    ]
   },
@@ -2716,7 +2710,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 565,
+   "latency_ms": 386,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2728,7 +2722,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 894,
+   "latency_ms": 640,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2740,7 +2734,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1151,
+   "latency_ms": 172,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2752,7 +2746,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1038,
+   "latency_ms": 795,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2764,7 +2758,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 151,
+   "latency_ms": 90,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2776,7 +2770,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 435,
+   "latency_ms": 490,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2788,7 +2782,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 317,
+   "latency_ms": 235,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2800,7 +2794,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 541,
+   "latency_ms": 394,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2812,7 +2806,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1660,
+   "latency_ms": 918,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2824,7 +2818,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 716,
+   "latency_ms": 549,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2836,7 +2830,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1208,
+   "latency_ms": 709,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2848,7 +2842,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 517,
+   "latency_ms": 283,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2860,7 +2854,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 176,
+   "latency_ms": 163,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2872,7 +2866,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 137,
+   "latency_ms": 129,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2884,7 +2878,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 88,
+   "latency_ms": 222,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2896,7 +2890,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 79,
+   "latency_ms": 73,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2908,7 +2902,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 209,
+   "latency_ms": 108,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2920,7 +2914,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 536,
+   "latency_ms": 466,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2932,7 +2926,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 805,
+   "latency_ms": 646,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2944,7 +2938,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 722,
+   "latency_ms": 247,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2956,7 +2950,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 724,
+   "latency_ms": 426,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2968,7 +2962,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1007,
+   "latency_ms": 787,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3982,5 +3976,5 @@
    "components": []
   }
  ],
- "fingerprint": "2eada0421b61b6b20236c83a2bf9b6485ce2a2e74892972e16367c91db14ff30"
+ "fingerprint": "1c231dc5a4e19a19cbe646cc14819c54fcdaad7e61c7093a530af71a51db90c3"
 }
