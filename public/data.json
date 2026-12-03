@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-03T11:07:51Z",
+ "generated_at": "2026-12-03T11:37:47Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,7 +90,7 @@
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 10,
   "kev_7d": 5,
-  "services_down": 2,
+  "services_down": 4,
   "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
@@ -2254,7 +2254,7 @@
    "group": "CDN y DNS",
    "url": "https://www.cloudflarestatus.com",
    "status": "degraded",
-   "description": "Afectado: CDN",
+   "description": "Afectado: CDN, Zero Trust, Tunnels",
    "components": [
     {
      "name": "DNS",
@@ -2273,13 +2273,13 @@
     },
     {
      "name": "Zero Trust",
-     "status": "operational",
-     "detail": "6 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 6 componente(s) con incidencias"
     },
     {
      "name": "Tunnels",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 1 componente(s) con incidencias"
     },
     {
      "name": "Nodo Madrid (MAD)",
@@ -2293,6 +2293,12 @@
     }
    ],
    "incidents": [
+    {
+     "title": "Cloudflare Tunnel and Cloudflare One Client Registration Issues",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
+    },
     {
      "title": "Network Performance Issues in Dallas–Fort Worth",
      "status": "monitoring",
@@ -2591,6 +2597,40 @@
    "incidents": []
   },
   {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.dropbox.com",
+   "status": "partial_outage",
+   "description": "Partial System Outage",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Replay is not working as expected for some users",
+     "status": "investigating",
+     "impact": "major_outage",
+     "url": "https://stspg.io/k424fs40znsz"
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "group": "Colaboración y desarrollo",
+   "url": "https://www.githubstatus.com",
+   "status": "partial_outage",
+   "description": "Partial System Outage",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Disruption with some GitHub services",
+     "status": "investigating",
+     "impact": "major_outage",
+     "url": "https://stspg.io/44r0zc0cdyxh"
+    }
+   ]
+  },
+  {
    "id": "zoom",
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
@@ -2638,26 +2678,6 @@
    "incidents": []
   },
   {
-   "id": "dropbox",
-   "name": "Dropbox",
-   "group": "Colaboración y desarrollo",
-   "url": "https://status.dropbox.com",
-   "status": "operational",
-   "description": "All Systems Operational",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "github",
-   "name": "GitHub",
-   "group": "Colaboración y desarrollo",
-   "url": "https://www.githubstatus.com",
-   "status": "operational",
-   "description": "All Systems Operational",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "slack",
    "name": "Slack",
    "group": "Colaboración y desarrollo",
@@ -2676,7 +2696,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 640,
+   "latency_ms": 381,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2708,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1123,
+   "latency_ms": 555,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2720,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 263,
+   "latency_ms": 110,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2732,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1170,
+   "latency_ms": 856,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2744,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 63,
+   "latency_ms": 68,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2756,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 262,
+   "latency_ms": 234,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2768,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 381,
+   "latency_ms": 200,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2780,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 698,
+   "latency_ms": 351,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2792,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1364,
+   "latency_ms": 860,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2804,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 897,
+   "latency_ms": 556,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2816,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1105,
+   "latency_ms": 690,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2828,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 215,
+   "latency_ms": 659,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2840,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 453,
+   "latency_ms": 207,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2832,7 +2852,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 159,
+   "latency_ms": 106,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2844,7 +2864,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 101,
+   "latency_ms": 67,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2856,7 +2876,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 63,
+   "latency_ms": 62,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2868,7 +2888,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 277,
+   "latency_ms": 126,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2880,7 +2900,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 724,
+   "latency_ms": 478,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2912,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 902,
+   "latency_ms": 774,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2904,7 +2924,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 494,
+   "latency_ms": 217,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2916,7 +2936,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 701,
+   "latency_ms": 453,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2928,7 +2948,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1405,
+   "latency_ms": 1278,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3352,6 +3372,30 @@
  ],
  "history": [
   {
+   "id": "dropbox@2026-12-03T11:37:47Z",
+   "svc": "dropbox",
+   "name": "Dropbox",
+   "kind": "cloud",
+   "group": "Colaboración y desarrollo",
+   "status": "partial_outage",
+   "start": "2026-12-03T11:37:47Z",
+   "end": null,
+   "detail": "Replay is not working as expected for some users",
+   "components": []
+  },
+  {
+   "id": "github@2026-12-03T11:37:47Z",
+   "svc": "github",
+   "name": "GitHub",
+   "kind": "cloud",
+   "group": "Colaboración y desarrollo",
+   "status": "partial_outage",
+   "start": "2026-12-03T11:37:47Z",
+   "end": null,
+   "detail": "Disruption with some GitHub services",
+   "components": []
+  },
+  {
    "id": "upcloud@2026-12-02T21:07:40Z",
    "svc": "upcloud",
    "name": "UpCloud",
@@ -3390,7 +3434,9 @@
    "end": null,
    "detail": "Network Performance Issues in Dallas–Fort Worth",
    "components": [
-    "CDN"
+    "CDN",
+    "Tunnels",
+    "Zero Trust"
    ]
   },
   {
@@ -3942,5 +3988,5 @@
    "components": []
   }
  ],
- "fingerprint": "bbbe0a3f0245d30824ead24d63bf5cf3889d32ed0eb759fa4d487d08f0e59cda"
+ "fingerprint": "2b3caef11abdafbd9ec1fc50bc3c500c8d7c756ee827470a2412a54b8a3eef9d"
 }
