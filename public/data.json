@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-03T19:08:20Z",
+ "generated_at": "2026-12-03T19:26:20Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 12,
   "kev_7d": 6,
   "services_down": 2,
-  "services_degraded": 9,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1986,6 +1986,12 @@
    ],
    "incidents": [
     {
+     "title": "[SERVERLESS-CONTAINERS] - [all regions] - Container creation in console blocked",
+     "status": "investigating",
+     "impact": "maintenance",
+     "url": "https://stspg.io/rpjn1xtbb457"
+    },
+    {
      "title": "[MAILS] Email deliverability degradation due to UCEPROTECT Level 2 and Level 3 listings",
      "status": "investigating",
      "impact": "degraded",
@@ -2230,8 +2236,8 @@
    "name": "Cloudflare",
    "group": "CDN y DNS",
    "url": "https://www.cloudflarestatus.com",
-   "status": "degraded",
-   "description": "Afectado: CDN",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
    "components": [
     {
      "name": "DNS",
@@ -2240,8 +2246,8 @@
     },
     {
      "name": "CDN",
-     "status": "degraded",
-     "detail": "1 de 2 componente(s) con incidencias"
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
     },
     {
      "name": "WAF",
@@ -2269,14 +2275,7 @@
      "detail": "1 componente(s) operativo(s)"
     }
    ],
-   "incidents": [
-    {
-     "title": "Network Performance Issues in Dallas–Fort Worth",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
-    }
-   ]
+   "incidents": []
   },
   {
    "id": "eset",
@@ -2568,23 +2567,6 @@
    "incidents": []
   },
   {
-   "id": "digitalocean",
-   "name": "DigitalOcean",
-   "group": "Colaboración y desarrollo",
-   "url": "https://status.digitalocean.com",
-   "status": "degraded",
-   "description": "Partially Degraded Service",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Managed Kubernetes Worker Node Connectivity",
-     "status": "investigating",
-     "impact": "degraded",
-     "url": "https://stspg.io/v5c1nmrzf8v3"
-    }
-   ]
-  },
-  {
    "id": "zoom",
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
@@ -2610,6 +2592,23 @@
    "description": "All Systems Operational",
    "components": [],
    "incidents": []
+  },
+  {
+   "id": "digitalocean",
+   "name": "DigitalOcean",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.digitalocean.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Managed Kubernetes Worker Node Connectivity",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/v5c1nmrzf8v3"
+    }
+   ]
   },
   {
    "id": "docker",
@@ -2660,7 +2659,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 430,
+   "latency_ms": 395,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2672,7 +2671,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 710,
+   "latency_ms": 702,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2684,7 +2683,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 427,
+   "latency_ms": 331,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2694,12 +2693,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-03T19:08:20Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 761,
+   "since": "2026-12-03T19:26:15Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "clave",
@@ -2708,7 +2707,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 26,
+   "latency_ms": 375,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +2719,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 368,
+   "latency_ms": 462,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +2731,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 211,
+   "latency_ms": 225,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2743,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 467,
+   "latency_ms": 414,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2755,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 982,
+   "latency_ms": 942,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2767,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 502,
+   "latency_ms": 599,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2779,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 724,
+   "latency_ms": 751,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2791,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 282,
+   "latency_ms": 180,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2803,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 175,
+   "latency_ms": 605,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2816,7 +2815,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 153,
+   "latency_ms": 114,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2828,7 +2827,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 84,
+   "latency_ms": 80,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2840,7 +2839,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 108,
+   "latency_ms": 92,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2851,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 112,
+   "latency_ms": 135,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2863,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 679,
+   "latency_ms": 488,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2876,7 +2875,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 662,
+   "latency_ms": 664,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2888,7 +2887,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 188,
+   "latency_ms": 258,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2898,12 +2897,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "degraded",
-   "http_code": 503,
-   "latency_ms": 584,
-   "since": "2026-12-03T19:07:52Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 464,
+   "since": "2026-12-03T19:26:15Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -2912,7 +2911,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 978,
+   "latency_ms": 833,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3343,7 +3342,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-03T19:08:20Z",
-   "end": null,
+   "end": "2026-12-03T19:26:20Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3355,7 +3354,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-03T19:08:20Z",
-   "end": null,
+   "end": "2026-12-03T19:26:20Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3379,7 +3378,7 @@
    "group": "Colaboración y desarrollo",
    "status": "degraded",
    "start": "2026-12-03T13:07:50Z",
-   "end": null,
+   "end": "2026-12-03T19:26:20Z",
    "detail": "Managed Kubernetes Worker Node Connectivity",
    "components": []
   },
@@ -3469,7 +3468,7 @@
    "group": "CDN y DNS",
    "status": "degraded",
    "start": "2026-12-02T19:07:43Z",
-   "end": null,
+   "end": "2026-12-03T19:26:20Z",
    "detail": "Network Performance Issues in Dallas–Fort Worth",
    "components": [
     "CDN",
@@ -4026,5 +4025,5 @@
    "components": []
   }
  ],
- "fingerprint": "5d148c7ea5dff955963627bdbd212045ffd2d06682f9111754a1b67c8aec27b1"
+ "fingerprint": "3e5f57cfca9a307112a4b3298146e754b08124ccfeb3fbaf2bc0a4ee24e12d00"
 }
