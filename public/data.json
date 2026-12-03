@@ -81,13 +81,13 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-03T09:07:37Z",
+ "generated_at": "2026-12-03T09:37:39Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 82,
-  "alerts_critical_24h": 2,
+  "alerts_critical_24h": 1,
   "alerts_critical_7d": 11,
   "kev_7d": 5,
   "services_down": 2,
@@ -97,6 +97,21 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:c11659800a2d7f65",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades de XSS en la aplicación web de GVET",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gvet",
+   "published": "2026-12-03T08:41:32Z",
+   "severity": "medium",
+   "summary": "Afecta a: Aplicación web de GVET. Las versiones afectadas están pendientes de identificar. — INCIBE ha coordinado la publicación de 5 vulnerabilidades de severidad media en GVET, una aplicación web de gestión para clínicas y hospitales veterinarios. Las vulnerabilidades han sido descubiertas por David Padilla Alvarado. A estas vulnerabilidades se les han asignado los siguientes códigos, puntuacio…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-cisco:249c596b12296e6d",
    "source_id": "psirt-cisco",
@@ -462,21 +477,6 @@
     "nginx"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:9a0e630dd4b37a09",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Omisión del control de acceso en Drupal",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-del-control-de-acceso-en-drupal",
-   "published": "2026-11-26T10:14:04Z",
-   "severity": "medium",
-   "summary": "Afecta a: Drupal en versiones anteriores a 10.6.23. Drupal desde 11.0.0 hasta antes de 11.3.23. Drupal 11.4.x en versiones anteriores a 11.4.14. La exposición depende de que el instalador sea accesible de forma remota y del estado de la instalación. Según Drupal, los sitios que ya habían protegido el instalador frente al acceso remoto están protegidos frente a este fallo. La interfaz de administr…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1845,7 +1845,7 @@
     {
      "name": "Dedicados",
      "status": "degraded",
-     "detail": "3 de 48 componente(s) con incidencias"
+     "detail": "4 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1868,9 +1868,15 @@
     },
     {
      "title": "[RBX8][Dedicated Servers] - Rack R832A04 incident notification",
-     "status": "investigating",
+     "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/98pkth9nv4s0"
+    },
+    {
+     "title": "[WAW1][Infrastructure] - Rack W15A04 maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/vlgc5t45n36z"
     },
     {
      "title": "[GRA2][Cooling System] - Rack G233A07 maintenance notification",
@@ -1883,12 +1889,6 @@
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/zwmc9g0scss4"
-    },
-    {
-     "title": "[GRA2][Dedicated Servers] - Rack G233A01 servers relocation maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/tg7hjhhtds1m"
     }
    ]
   },
@@ -2676,7 +2676,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 478,
+   "latency_ms": 557,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2688,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 782,
+   "latency_ms": 666,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2700,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 299,
+   "latency_ms": 304,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2712,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 895,
+   "latency_ms": 868,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2724,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 95,
+   "latency_ms": 84,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2736,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 516,
+   "latency_ms": 495,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2748,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 327,
+   "latency_ms": 412,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2760,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 566,
+   "latency_ms": 467,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2772,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1132,
+   "latency_ms": 1136,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2784,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 654,
+   "latency_ms": 770,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2796,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 830,
+   "latency_ms": 877,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2808,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 202,
+   "latency_ms": 239,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2820,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 169,
+   "latency_ms": 153,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2832,7 +2832,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 248,
+   "latency_ms": 98,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2844,7 +2844,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 103,
+   "latency_ms": 104,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2856,7 +2856,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 82,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2868,7 +2868,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 150,
+   "latency_ms": 110,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2880,7 +2880,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 521,
+   "latency_ms": 509,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2892,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 741,
+   "latency_ms": 737,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2904,7 +2904,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 653,
+   "latency_ms": 332,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2916,7 +2916,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 565,
+   "latency_ms": 531,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2928,7 +2928,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1106,
+   "latency_ms": 1632,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2938,20 +2938,20 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "fails": 1,
-   "failing_since": "2026-12-03T09:07:37Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.incibe.es/empresas/avisos/feed",
-   "fails": 1,
-   "failing_since": "2026-12-03T09:07:37Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3942,5 +3942,5 @@
    "components": []
   }
  ],
- "fingerprint": "f2653aea6b26ab964d02579798fc6ba824330674a213a34ef3bcdbeb66b332ed"
+ "fingerprint": "79dc7d0117b105017bf01bdd723cb55be9f16527cf45c462f53ea24178f03ad8"
 }
