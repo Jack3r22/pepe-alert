@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-03T08:37:41Z",
+ "generated_at": "2026-12-03T09:07:37Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -1845,7 +1845,7 @@
     {
      "name": "Dedicados",
      "status": "degraded",
-     "detail": "4 de 48 componente(s) con incidencias"
+     "detail": "3 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1867,28 +1867,28 @@
      "url": "https://stspg.io/hnjbg1d4jvh1"
     },
     {
-     "title": "[Global][Web Hosting] - Cloudweb maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/x7qylv744bcz"
-    },
-    {
      "title": "[RBX8][Dedicated Servers] - Rack R832A04 incident notification",
      "status": "investigating",
      "impact": "partial_outage",
      "url": "https://stspg.io/98pkth9nv4s0"
     },
     {
-     "title": "[GRA2][Dedicated Servers] - Racks G233A16, G233A17 incident notification",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/07tvd0km5nck"
-    },
-    {
-     "title": "[RBX3][Cooling System] - Rack 46E03 maintenance notification",
+     "title": "[GRA2][Cooling System] - Rack G233A07 maintenance notification",
      "status": "mantenimiento",
      "impact": "maintenance",
-     "url": "https://stspg.io/kxyftx7nkz2d"
+     "url": "https://stspg.io/pr42xr0jsjl7"
+    },
+    {
+     "title": "[GRA2][Dedicated Servers] - Rack G233A05 maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/zwmc9g0scss4"
+    },
+    {
+     "title": "[GRA2][Dedicated Servers] - Rack G233A01 servers relocation maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/tg7hjhhtds1m"
     }
    ]
   },
@@ -2676,7 +2676,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 520,
+   "latency_ms": 478,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2688,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 927,
+   "latency_ms": 782,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2700,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 320,
+   "latency_ms": 299,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2712,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1010,
+   "latency_ms": 895,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2724,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 79,
+   "latency_ms": 95,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2736,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 594,
+   "latency_ms": 516,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2748,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 299,
+   "latency_ms": 327,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2760,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 2427,
+   "latency_ms": 566,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2772,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1150,
+   "latency_ms": 1132,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2784,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 715,
+   "latency_ms": 654,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2796,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 932,
+   "latency_ms": 830,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2808,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 269,
+   "latency_ms": 202,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2820,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 293,
+   "latency_ms": 169,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2832,7 +2832,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 92,
+   "latency_ms": 248,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2844,7 +2844,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 155,
+   "latency_ms": 103,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2856,7 +2856,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 69,
+   "latency_ms": 76,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2868,7 +2868,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 159,
+   "latency_ms": 150,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2880,7 +2880,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 622,
+   "latency_ms": 521,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2892,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 889,
+   "latency_ms": 741,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2904,7 +2904,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 696,
+   "latency_ms": 653,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2916,7 +2916,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 567,
+   "latency_ms": 565,
    "since": "2026-12-02T13:37:37Z",
    "detail": "",
    "fails": 0
@@ -2928,7 +2928,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 964,
+   "latency_ms": 1106,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2938,20 +2938,20 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
+   "fails": 1,
+   "failing_since": "2026-12-03T09:07:37Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.incibe.es/empresas/avisos/feed",
+   "fails": 1,
+   "failing_since": "2026-12-03T09:07:37Z",
+   "transient": true
   },
   {
    "id": "psirt-fortinet",
@@ -3942,5 +3942,5 @@
    "components": []
   }
  ],
- "fingerprint": "84687fd8050314499b8ce69d892588ce8b59a25d625912e179c7cfc15febf973"
+ "fingerprint": "f2653aea6b26ab964d02579798fc6ba824330674a213a34ef3bcdbeb66b332ed"
 }
