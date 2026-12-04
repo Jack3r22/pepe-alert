@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-04T01:37:44Z",
+ "generated_at": "2026-12-04T02:08:23Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -1855,6 +1855,12 @@
      "url": "https://stspg.io/jbsp00g52r6v"
     },
     {
+     "title": "[EU][Backbone] - Backbone Incident Notification",
+     "status": "identified",
+     "impact": "maintenance",
+     "url": "https://stspg.io/9pp9bnkzpwk9"
+    },
+    {
      "title": "[Global][Network] - Backbone Maintenance Notification",
      "status": "mantenimiento",
      "impact": "maintenance",
@@ -2627,7 +2633,7 @@
    "incidents": [
     {
      "title": "Incident with Actions",
-     "status": "investigating",
+     "status": "monitoring",
      "impact": "degraded",
      "url": "https://stspg.io/ty2lj8g7ps5q"
     }
@@ -2652,7 +2658,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 588,
+   "latency_ms": 557,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2664,7 +2670,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 942,
+   "latency_ms": 955,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2676,7 +2682,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 305,
+   "latency_ms": 428,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2694,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1020,
+   "latency_ms": 1103,
    "since": "2026-12-04T00:37:40Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2706,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 420,
+   "latency_ms": 172,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2718,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 701,
+   "latency_ms": 620,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2730,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 310,
+   "latency_ms": 314,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2742,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 452,
+   "latency_ms": 477,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2754,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1010,
+   "latency_ms": 1179,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2766,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 551,
+   "latency_ms": 686,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2778,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1067,
+   "latency_ms": 946,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2790,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 680,
+   "latency_ms": 904,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2802,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 180,
+   "latency_ms": 414,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2814,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 117,
+   "latency_ms": 107,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2826,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 99,
+   "latency_ms": 168,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2832,7 +2838,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 32,
+   "latency_ms": 70,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2844,7 +2850,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 127,
+   "latency_ms": 166,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2856,7 +2862,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 506,
+   "latency_ms": 606,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2868,7 +2874,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 902,
+   "latency_ms": 898,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2880,7 +2886,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 291,
+   "latency_ms": 584,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2898,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 575,
+   "latency_ms": 587,
    "since": "2026-12-03T19:26:15Z",
    "detail": "",
    "fails": 0
@@ -2904,7 +2910,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1367,
+   "latency_ms": 1429,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -4042,5 +4048,5 @@
    "components": []
   }
  ],
- "fingerprint": "938d4c54389627b95a60bd35c8947b1e38690bb5ac2cfa39ba67b276b6f911be"
+ "fingerprint": "d3f4bd791f037fb9fba1bfdedaf6dc20281589063013d02d21da810fbb1e9dd7"
 }
