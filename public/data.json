@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-04T13:38:00Z",
+ "generated_at": "2026-12-04T14:37:43Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -779,7 +779,7 @@
    "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-productos-de-veeam-0",
    "published": "2026-11-23T08:46:44Z",
    "severity": "critical",
-   "summary": "Affected Resources Veeam Software Appliance 13.1 y Veeam Infrastructure Appliance 13.1. Equipos virtuales de Veeam Plug-In for AWS, Veeam Plug-In for Google Cloud y Veeam Plug-In for Microsoft Azure, hasta instalar la actualización de seguridad. Veeam Backup for Salesforce 3.2.1 instalado y administrado por la empresa. Veeam Data Cloud for Salesforce, Veeam Data Cloud for Microsoft Azure y Veeam…",
+   "summary": "Afecta a: Veeam Software Appliance 13.1 y Veeam Infrastructure Appliance 13.1. Equipos virtuales de Veeam Plug-In for AWS, Veeam Plug-In for Google Cloud y Veeam Plug-In for Microsoft Azure, hasta instalar la actualización de seguridad. Veeam Backup for Salesforce 3.2.1 instalado y administrado por la empresa. Veeam Data Cloud for Salesforce, Veeam Data Cloud for Microsoft Azure y Veeam Data Clou…",
    "cves": [],
    "tags": [
     "Microsoft",
@@ -1028,7 +1028,7 @@
    "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-equipos-de-red-de-zyxel",
    "published": "2026-11-17T08:44:15Z",
    "severity": "critical",
-   "summary": "Affected Resources Versiones de firmware de estos modelos, según las tablas de Zyxel por vulnerabilidad . Equipos DSL/Ethernet (CPE): DX3300-T0, DX3300-T1, DX3301-T0, DX4510-B0, DX4510-B1, DX5401-B1, EE3301-00, EE5301-00, EE6510-10, EMG3525-T50B, EMG5523-T50B, EMG6726-B10A, EX2210-T0, EX3300-T0, EX3300-T1, EX3301-T0, EX3500-T0, EX3501-T0, EX3510-B0, EX3510-B1, EX3600-T0, EX5401-B1, EX5510-B0, EX5…",
+   "summary": "Afecta a: Versiones de firmware de estos modelos, según las tablas de Zyxel por vulnerabilidad . Equipos DSL/Ethernet (CPE): DX3300-T0, DX3300-T1, DX3301-T0, DX4510-B0, DX4510-B1, DX5401-B1, EE3301-00, EE5301-00, EE6510-10, EMG3525-T50B, EMG5523-T50B, EMG6726-B10A, EX2210-T0, EX3300-T0, EX3300-T1, EX3301-T0, EX3500-T0, EX3501-T0, EX3510-B0, EX3510-B1, EX3600-T0, EX5401-B1, EX5510-B0, EX5512-T0, E…",
    "cves": [],
    "tags": [
     "Zyxel"
@@ -1045,7 +1045,7 @@
    "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-productos-de-onyx-graphics",
    "published": "2026-11-17T08:44:14Z",
    "severity": "critical",
-   "summary": "Affected Resources ONYX Thrive, ONYX PosterShop y ONYX RIPCenter 25.5 para Windows. ONYX Data Access para Windows, en su versión actualmente distribuida. Versiones anteriores de estos productos, según Onyx Graphics. Description Onyx Graphics, en coordinación con el equipo de seguridad de Canon EMEA, ha publicado información sobre 2 vulnerabilidades de severidad crítica en Java, componente incluid…",
+   "summary": "Afecta a: ONYX Thrive, ONYX PosterShop y ONYX RIPCenter 25.5 para Windows. ONYX Data Access para Windows, en su versión actualmente distribuida. Versiones anteriores de estos productos, según Onyx Graphics. — Onyx Graphics, en coordinación con el equipo de seguridad de Canon EMEA, ha publicado información sobre 2 vulnerabilidades de severidad crítica en Java, componente incluido en sus productos.…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -1079,7 +1079,7 @@
    "url": "https://www.incibe.es/empresas/avisos/omision-de-autenticacion-en-smartermail-de-smartertools",
    "published": "2026-11-16T12:41:54Z",
    "severity": "critical",
-   "summary": "Affected Resources Instalaciones de SmarterMail anteriores a la compilación 9735 que utilicen contraseñas de aplicación. Description Shaber Tseng ha informado sobre 1 vulnerabilidad de severidad crítica en SmarterMail de SmarterTools. El fallo podría permitir a un atacante acceder al servicio de correo sin autorización. Identificador INCIBE-2026-899 Solution Actualizar SmarterMail a la compilació…",
+   "summary": "Afecta a: Instalaciones de SmarterMail anteriores a la compilación 9735 que utilicen contraseñas de aplicación. — Shaber Tseng ha informado sobre 1 vulnerabilidad de severidad crítica en SmarterMail de SmarterTools. El fallo podría permitir a un atacante acceder al servicio de correo sin autorización. Identificador INCIBE-2026-899 Solución: Actualizar SmarterMail a la compilación 9735 o posterior…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -1932,12 +1932,12 @@
    "group": "VPS, hosting y servidores",
    "url": "https://status.scaleway.com",
    "status": "degraded",
-   "description": "Afectado: Dedibox",
+   "description": "Afectado: Instancias, Dedibox",
    "components": [
     {
      "name": "Instancias",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 1 componente(s) con incidencias"
     },
     {
      "name": "París (fr-par)",
@@ -1961,6 +1961,12 @@
     }
    ],
    "incidents": [
+    {
+     "title": "[Instance Orchestration] Terraform state reconciliation issue with Placement Groups",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/pr0wfc4mk9cf"
+    },
     {
      "title": "[DC2] Public switch down in room S101, rack K31",
      "status": "investigating",
@@ -2641,7 +2647,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 584,
+   "latency_ms": 391,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2653,7 +2659,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 970,
+   "latency_ms": 602,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2665,7 +2671,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 542,
+   "latency_ms": 524,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2677,7 +2683,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1067,
+   "latency_ms": 807,
    "since": "2026-12-04T12:07:37Z",
    "detail": "",
    "fails": 0
@@ -2689,7 +2695,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 136,
+   "latency_ms": 341,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2701,7 +2707,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 696,
+   "latency_ms": 98,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2713,7 +2719,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 338,
+   "latency_ms": 207,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2725,7 +2731,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 553,
+   "latency_ms": 425,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2737,7 +2743,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1241,
+   "latency_ms": 906,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2749,7 +2755,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 788,
+   "latency_ms": 612,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2761,7 +2767,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1031,
+   "latency_ms": 647,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2773,7 +2779,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 270,
+   "latency_ms": 464,
    "since": "2026-11-30T00:37:38Z",
    "detail": "",
    "fails": 0
@@ -2785,7 +2791,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1215,
+   "latency_ms": 125,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2797,7 +2803,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 160,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2809,7 +2815,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 116,
+   "latency_ms": 76,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2821,7 +2827,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 37,
+   "latency_ms": 19,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2833,7 +2839,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 255,
+   "latency_ms": 99,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2845,7 +2851,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 641,
+   "latency_ms": 473,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2857,7 +2863,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 829,
+   "latency_ms": 752,
    "since": "2026-12-04T11:07:39Z",
    "detail": "",
    "fails": 0
@@ -2869,7 +2875,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 695,
+   "latency_ms": 244,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2881,7 +2887,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 736,
+   "latency_ms": 580,
    "since": "2026-12-04T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2893,7 +2899,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1532,
+   "latency_ms": 1101,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3459,7 +3465,8 @@
    "end": null,
    "detail": "[MAILS] Email deliverability degradation due to UCEPROTECT Level 2 and Level 3 listings",
    "components": [
-    "Dedibox"
+    "Dedibox",
+    "Instancias"
    ]
   },
   {
@@ -4092,5 +4099,5 @@
    "components": []
   }
  ],
- "fingerprint": "f6c5203ee5d130bb7c6e2ee17e024826158a37ee7e3abd395afa59a5089ca9d4"
+ "fingerprint": "4d5a82ac543ff38e32060a2ca93f7ad21ffa1f334bb62bc39fa5540376f995e8"
 }
