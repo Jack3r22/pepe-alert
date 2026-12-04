@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-04T09:38:45Z",
+ "generated_at": "2026-12-04T09:58:39Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -97,6 +97,21 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:946c47e30798fac9",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Escritura fuera de límites en Hyprland de hyprwm",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-fuera-de-limites-en-hyprland-de-hyprwm",
+   "published": "2026-12-04T09:34:16Z",
+   "severity": "high",
+   "summary": "Afecta a: Hyprland para Linux, versiones 0.56.0 a 0.56.2, ambas incluidas. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Hyprland de hyprwm, un compositor Wayland para Linux. La vulnerabilidad ha sido descubierta por Ismail Abjij Alazhari. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-cisco:0face1e51f033238",
    "source_id": "psirt-cisco",
@@ -407,21 +422,6 @@
    ],
    "pyme": false,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:d619af12fa927298",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Escritura parcial de archivos de sesión de PHP en Carbon Black App Control Server de Broadcom",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-parcial-de-archivos-de-sesion-de-php-en-carbon-black-app-control",
-   "published": "2026-11-27T08:14:10Z",
-   "severity": "critical",
-   "summary": "Afecta a: Carbon Black App Control Server. El boletín público 39673 confirma la afectación del servidor y clasifica Carbon Black App Control Agent como no afectado. Broadcom mantiene en investigación Content Analysis (CAS), Symantec Endpoint Detection and Response (EDR) en instalaciones locales y Symantec Endpoint Protection Manager (SEPM). — El investigador zplinn ha informado al proyecto PHP so…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -1954,12 +1954,6 @@
    ],
    "incidents": [
     {
-     "title": "[SERVERLESS-CONTAINERS] - [all regions] - Container creation in console blocked",
-     "status": "investigating",
-     "impact": "maintenance",
-     "url": "https://stspg.io/rpjn1xtbb457"
-    },
-    {
      "title": "[MAILS] Email deliverability degradation due to UCEPROTECT Level 2 and Level 3 listings",
      "status": "investigating",
      "impact": "degraded",
@@ -2535,29 +2529,6 @@
    "incidents": []
   },
   {
-   "id": "zoom",
-   "name": "Zoom",
-   "group": "Colaboración y desarrollo",
-   "url": "https://status.zoom.us",
-   "status": "degraded",
-   "description": "Partially Degraded Service",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Service Degradation Affecting Zoom Billing and Payments Pages.",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/9njbq9flk6d0"
-    },
-    {
-     "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/5h9vjfq5clpj"
-    }
-   ]
-  },
-  {
    "id": "digitalocean",
    "name": "DigitalOcean",
    "group": "Colaboración y desarrollo",
@@ -2577,6 +2548,23 @@
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/fmtxvy9nrrwh"
+    }
+   ]
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.zoom.us",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/5h9vjfq5clpj"
     }
    ]
   },
@@ -2639,7 +2627,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 560,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2651,7 +2639,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 948,
+   "latency_ms": 932,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2663,7 +2651,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 389,
+   "latency_ms": 601,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2675,7 +2663,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1017,
+   "latency_ms": 1184,
    "since": "2026-12-04T00:37:40Z",
    "detail": "",
    "fails": 0
@@ -2699,7 +2687,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 639,
+   "latency_ms": 133,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2711,7 +2699,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 292,
+   "latency_ms": 352,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2723,7 +2711,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 527,
+   "latency_ms": 515,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2735,7 +2723,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1161,
+   "latency_ms": 1213,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2747,7 +2735,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 763,
+   "latency_ms": 560,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2759,7 +2747,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1052,
+   "latency_ms": 977,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2783,7 +2771,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 195,
+   "latency_ms": 173,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2795,7 +2783,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 115,
+   "latency_ms": 182,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2807,7 +2795,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 61,
+   "latency_ms": 78,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +2807,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 131,
+   "latency_ms": 33,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2831,7 +2819,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 188,
+   "latency_ms": 150,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2843,7 +2831,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 532,
+   "latency_ms": 546,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2855,7 +2843,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 797,
+   "latency_ms": 859,
    "since": "2026-12-02T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2867,7 +2855,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 800,
+   "latency_ms": 612,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2879,7 +2867,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 623,
+   "latency_ms": 631,
    "since": "2026-12-04T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2891,7 +2879,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1354,
+   "latency_ms": 1158,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -4065,5 +4053,5 @@
    "components": []
   }
  ],
- "fingerprint": "421bdd9a6632d4ce64deeae98dff643db940b337f10385a96366d3cc3d1c2aea"
+ "fingerprint": "55a5d787d9b68757b2044ef2ac4ffc85c45700e517089c9e63abdfe6895548dd"
 }
