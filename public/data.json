@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-05T16:39:25Z",
+ "generated_at": "2026-12-05T17:08:11Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 12,
   "kev_7d": 6,
   "services_down": 1,
-  "services_degraded": 5,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 1,
   "sources_total": 46
@@ -2349,6 +2349,44 @@
    ]
   },
   {
+   "id": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.watchguard.com",
+   "status": "maintenance",
+   "description": "Afectado: WatchGuard Cloud",
+   "components": [
+    {
+     "name": "WatchGuard Cloud",
+     "status": "maintenance",
+     "detail": "3 de 4 componente(s) con incidencias"
+    },
+    {
+     "name": "Gestión de Firebox",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "AuthPoint (MFA)",
+     "status": "operational",
+     "detail": "8 componente(s) operativo(s)"
+    },
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "WatchGuard Cloud - Account and Operator Administration Global Maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/zmcxhhbd947j"
+    }
+   ]
+  },
+  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2489,37 +2527,6 @@
      "name": "UniFi Hosting / Teleport",
      "status": "operational",
      "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "watchguard",
-   "name": "WatchGuard Cloud (EMEA)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.watchguard.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "WatchGuard Cloud",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Gestión de Firebox",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "AuthPoint (MFA)",
-     "status": "operational",
-     "detail": "8 componente(s) operativo(s)"
-    },
-    {
-     "name": "Endpoint Security",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2686,7 +2693,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 633,
+   "latency_ms": 648,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2698,7 +2705,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1114,
+   "latency_ms": 944,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2710,7 +2717,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 547,
+   "latency_ms": 1342,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2722,7 +2729,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1135,
+   "latency_ms": 1000,
    "since": "2026-12-05T09:37:35Z",
    "detail": "",
    "fails": 0
@@ -2734,7 +2741,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 47,
+   "latency_ms": 145,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2746,7 +2753,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 371,
+   "latency_ms": 499,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2758,7 +2765,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 385,
+   "latency_ms": 263,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2770,7 +2777,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 524,
+   "latency_ms": 477,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2782,7 +2789,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1321,
+   "latency_ms": 1088,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2794,7 +2801,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 878,
+   "latency_ms": 685,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2806,7 +2813,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1045,
+   "latency_ms": 896,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2818,7 +2825,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 361,
+   "latency_ms": 324,
    "since": "2026-12-04T15:37:39Z",
    "detail": "",
    "fails": 0
@@ -2830,7 +2837,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 678,
+   "latency_ms": 191,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2842,7 +2849,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 121,
+   "latency_ms": 77,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2854,7 +2861,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 167,
+   "latency_ms": 67,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2866,7 +2873,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 58,
+   "latency_ms": 103,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2878,7 +2885,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 265,
+   "latency_ms": 205,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2890,7 +2897,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 755,
+   "latency_ms": 555,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2902,7 +2909,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1313,
+   "latency_ms": 769,
    "since": "2026-12-05T08:37:36Z",
    "detail": "",
    "fails": 0
@@ -2914,7 +2921,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 355,
+   "latency_ms": 465,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2926,7 +2933,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 683,
+   "latency_ms": 635,
    "since": "2026-12-05T16:37:39Z",
    "detail": "",
    "fails": 0
@@ -2938,7 +2945,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1248,
+   "latency_ms": 1062,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2959,7 +2966,7 @@
    "name": "INCIBE · Avisos para empresas",
    "ok": false,
    "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
-   "fails": 4,
+   "fails": 5,
    "failing_since": "2026-12-05T11:09:22Z",
    "transient": false
   },
@@ -3361,6 +3368,20 @@
   }
  ],
  "history": [
+  {
+   "id": "watchguard@2026-12-05T17:08:11Z",
+   "svc": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "maintenance",
+   "start": "2026-12-05T17:08:11Z",
+   "end": null,
+   "detail": "WatchGuard Cloud - Account and Operator Administration Global Maintenance",
+   "components": [
+    "WatchGuard Cloud"
+   ]
+  },
   {
    "id": "arsys-web@2026-12-05T16:09:23Z",
    "svc": "arsys-web",
@@ -4246,5 +4267,5 @@
    "components": []
   }
  ],
- "fingerprint": "e3d9191c2106b31a7838af647970bebdae0d4cab6a34eef40761b55ab91df73b"
+ "fingerprint": "99f34fe26a144bb8f2118f99180df4e1fa177e775b878b6b70ac43d7d2050408"
 }
