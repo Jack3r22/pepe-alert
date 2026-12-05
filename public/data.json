@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-05T19:38:03Z",
+ "generated_at": "2026-12-05T20:08:11Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 12,
   "kev_7d": 6,
   "services_down": 1,
-  "services_degraded": 7,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2349,44 +2349,6 @@
    ]
   },
   {
-   "id": "watchguard",
-   "name": "WatchGuard Cloud (EMEA)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.watchguard.com",
-   "status": "maintenance",
-   "description": "Afectado: WatchGuard Cloud",
-   "components": [
-    {
-     "name": "WatchGuard Cloud",
-     "status": "maintenance",
-     "detail": "3 de 4 componente(s) con incidencias"
-    },
-    {
-     "name": "Gestión de Firebox",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "AuthPoint (MFA)",
-     "status": "operational",
-     "detail": "8 componente(s) operativo(s)"
-    },
-    {
-     "name": "Endpoint Security",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "WatchGuard Cloud - Account and Operator Administration Global Maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/zmcxhhbd947j"
-    }
-   ]
-  },
-  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2527,6 +2489,37 @@
      "name": "UniFi Hosting / Teleport",
      "status": "operational",
      "detail": "2 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.watchguard.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "WatchGuard Cloud",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Gestión de Firebox",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "AuthPoint (MFA)",
+     "status": "operational",
+     "detail": "8 componente(s) operativo(s)"
+    },
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2693,7 +2686,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 399,
+   "latency_ms": 686,
    "since": "2026-12-05T19:37:35Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2698,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 608,
+   "latency_ms": 1179,
    "since": "2026-12-05T19:37:36Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2710,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 446,
+   "latency_ms": 570,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2722,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 782,
+   "latency_ms": 1140,
    "since": "2026-12-05T18:07:35Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2734,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 360,
+   "latency_ms": 571,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2746,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 177,
+   "latency_ms": 948,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2758,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 235,
+   "latency_ms": 426,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2770,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 357,
+   "latency_ms": 707,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2782,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 848,
+   "latency_ms": 1390,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2794,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 575,
+   "latency_ms": 1155,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2806,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 696,
+   "latency_ms": 1130,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2823,11 +2816,11 @@
    "name": "Redsys · TPV virtual (SIS)",
    "group": "Pagos",
    "url": "https://sis.redsys.es/sis/realizarPago",
-   "status": "degraded",
+   "status": "operational",
    "http_code": 200,
-   "latency_ms": 9793,
-   "since": "2026-12-05T19:37:45Z",
-   "detail": "Respuesta lenta (9793 ms)",
+   "latency_ms": 1085,
+   "since": "2026-12-05T20:07:37Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -2837,7 +2830,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 366,
+   "latency_ms": 634,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2842,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 103,
+   "latency_ms": 158,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2854,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 53,
+   "latency_ms": 129,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2866,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 88,
+   "latency_ms": 43,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2878,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 116,
+   "latency_ms": 125,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2897,7 +2890,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 450,
+   "latency_ms": 754,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2909,7 +2902,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 620,
+   "latency_ms": 887,
    "since": "2026-12-05T08:37:36Z",
    "detail": "",
    "fails": 0
@@ -2921,7 +2914,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 267,
+   "latency_ms": 524,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2933,7 +2926,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 460,
+   "latency_ms": 876,
    "since": "2026-12-05T16:37:39Z",
    "detail": "",
    "fails": 0
@@ -2945,7 +2938,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1616,
+   "latency_ms": 1161,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2964,11 +2957,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
+   "fails": 1,
+   "failing_since": "2026-12-05T20:08:11Z",
+   "transient": true
   },
   {
    "id": "psirt-fortinet",
@@ -3376,7 +3369,7 @@
    "group": "Pagos",
    "status": "degraded",
    "start": "2026-12-05T19:38:03Z",
-   "end": null,
+   "end": "2026-12-05T20:08:11Z",
    "detail": "Respuesta lenta (9793 ms)",
    "components": []
   },
@@ -3424,7 +3417,7 @@
    "group": "Perímetro, red y seguridad",
    "status": "maintenance",
    "start": "2026-12-05T17:08:11Z",
-   "end": null,
+   "end": "2026-12-05T20:08:11Z",
    "detail": "WatchGuard Cloud - Account and Operator Administration Global Maintenance",
    "components": [
     "WatchGuard Cloud"
@@ -4303,5 +4296,5 @@
    "components": []
   }
  ],
- "fingerprint": "295ff4b3f56f749f5071d58ee5f9f3716804a18de2f793ecad79beeb6a0fd570"
+ "fingerprint": "868b0919476894a5a8294f8b16018cc946e8fb678c3805ad90cac24b5b6a56bc"
 }
