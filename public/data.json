@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-05T03:09:53Z",
+ "generated_at": "2026-12-05T03:39:21Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -93,7 +93,7 @@
   "services_down": 1,
   "services_degraded": 5,
   "services_total": 61,
-  "sources_failed": 2,
+  "sources_failed": 1,
   "sources_total": 46
  },
  "alerts": [
@@ -2686,7 +2686,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 392,
+   "latency_ms": 559,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2698,7 +2698,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 714,
+   "latency_ms": 933,
    "since": "2026-11-30T11:37:35Z",
    "detail": "",
    "fails": 0
@@ -2710,7 +2710,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 233,
+   "latency_ms": 585,
    "since": "2026-12-01T18:07:39Z",
    "detail": "",
    "fails": 0
@@ -2722,7 +2722,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 794,
+   "latency_ms": 1043,
    "since": "2026-12-05T02:07:36Z",
    "detail": "",
    "fails": 0
@@ -2734,7 +2734,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 94,
+   "latency_ms": 171,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2746,7 +2746,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 455,
+   "latency_ms": 513,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2758,7 +2758,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 211,
+   "latency_ms": 307,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2770,7 +2770,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 380,
+   "latency_ms": 447,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2782,7 +2782,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 856,
+   "latency_ms": 1098,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2794,7 +2794,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 386,
+   "latency_ms": 720,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2806,7 +2806,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 703,
+   "latency_ms": 932,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2818,7 +2818,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 253,
+   "latency_ms": 677,
    "since": "2026-12-04T15:37:39Z",
    "detail": "",
    "fails": 0
@@ -2830,7 +2830,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 536,
+   "latency_ms": 173,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2842,7 +2842,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 89,
+   "latency_ms": 94,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2854,7 +2854,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 90,
+   "latency_ms": 71,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2866,7 +2866,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 77,
+   "latency_ms": 155,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2878,7 +2878,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 117,
+   "latency_ms": 145,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2890,7 +2890,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 453,
+   "latency_ms": 584,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2902,7 +2902,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 619,
+   "latency_ms": 752,
    "since": "2026-12-04T11:07:39Z",
    "detail": "",
    "fails": 0
@@ -2914,7 +2914,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 316,
+   "latency_ms": 466,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2926,7 +2926,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 443,
+   "latency_ms": 680,
    "since": "2026-12-04T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2938,7 +2938,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1315,
+   "latency_ms": 1448,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2950,17 +2950,17 @@
    "name": "INCIBE-CERT · Avisos técnicos",
    "ok": false,
    "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 4,
+   "fails": 5,
    "failing_since": "2026-12-05T01:40:18Z",
    "transient": false
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 3,
-   "failing_since": "2026-12-05T02:09:04Z",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
    "transient": false
   },
   {
@@ -4174,5 +4174,5 @@
    "components": []
   }
  ],
- "fingerprint": "14d9f2bb485cc8e8f69db5114c4099413f0c899507d0e08184caae117ed418e7"
+ "fingerprint": "6decd2899e8e44f93d835b8573dee9d4c95bc69d56be338ac87013e97a80cb30"
 }
