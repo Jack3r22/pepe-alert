@@ -81,12 +81,12 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-06T11:39:21Z",
+ "generated_at": "2026-12-06T14:39:45Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 83,
+  "alerts_total": 82,
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 12,
   "kev_7d": 6,
@@ -1600,26 +1600,6 @@
    "pyme": false,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "psirt-cisco:15e6400510fa110a",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Vulnerabilities in PHP Affecting Cisco Products: October 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-php-october26-Jj384Daq?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20PHP%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
-   "published": "2026-11-06T14:21:13Z",
-   "severity": "critical",
-   "summary": "On October 21, the PHP Foundation announced the availability of a Critical PHP Security release addressing two critical vulnerabilities: CVE-2026-109618 - RCE via OOM corruption CVE-2026-109619 - RCE via stale global state For information about these vulnerabilities, see the advisories GHSA-w8hw-w9fx-j79w and GHSA-6wmf-4rv5-p3rp . These vulnerabilities are being referenced as PHP2shell. For infor…",
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "tags": [
-    "Cisco"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -2660,7 +2640,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 454,
+   "latency_ms": 825,
    "since": "2026-12-05T19:37:35Z",
    "detail": "",
    "fails": 0
@@ -2672,7 +2652,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 641,
+   "latency_ms": 1412,
    "since": "2026-12-05T19:37:36Z",
    "detail": "",
    "fails": 0
@@ -2684,7 +2664,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1088,
+   "latency_ms": 333,
    "since": "2026-12-06T07:07:35Z",
    "detail": "",
    "fails": 0
@@ -2696,7 +2676,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 892,
+   "latency_ms": 775,
    "since": "2026-12-05T18:07:35Z",
    "detail": "",
    "fails": 0
@@ -2708,7 +2688,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 362,
+   "latency_ms": 87,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +2700,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 768,
+   "latency_ms": 824,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +2712,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 264,
+   "latency_ms": 458,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2724,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 417,
+   "latency_ms": 639,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2736,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 942,
+   "latency_ms": 1580,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2748,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 678,
+   "latency_ms": 958,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2760,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 761,
+   "latency_ms": 1313,
    "since": "2026-12-02T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2772,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 379,
+   "latency_ms": 253,
    "since": "2026-12-05T20:07:37Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2784,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 464,
+   "latency_ms": 858,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2816,7 +2796,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 255,
+   "latency_ms": 349,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2828,7 +2808,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 222,
+   "latency_ms": 435,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2840,7 +2820,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 258,
+   "latency_ms": 144,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2832,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 107,
    "since": "2026-12-02T15:37:48Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2844,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 554,
+   "latency_ms": 744,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2876,7 +2856,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 684,
+   "latency_ms": 1339,
    "since": "2026-12-05T08:37:36Z",
    "detail": "",
    "fails": 0
@@ -2888,7 +2868,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 361,
+   "latency_ms": 483,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2900,7 +2880,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 494,
+   "latency_ms": 790,
    "since": "2026-12-05T16:37:39Z",
    "detail": "",
    "fails": 0
@@ -2912,7 +2892,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1218,
+   "latency_ms": 1361,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2922,18 +2902,18 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-06T11:39:21Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
    "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /empresas/avisos/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 2,
    "failing_since": "2026-12-06T11:39:21Z",
    "transient": true
   },
@@ -4245,5 +4225,5 @@
    "components": []
   }
  ],
- "fingerprint": "f651beb9c2d4781a393082a15cf3fd8c6f20f620ff16744b7df859ac7b492df9"
+ "fingerprint": "9aeb3e2622a5d8e1eba1468ece6d6b40fcdcbf98f83662f6717b9b0fd77b0c16"
 }
