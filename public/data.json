@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-07T07:37:38Z",
+ "generated_at": "2026-12-07T08:10:07Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,7 +90,7 @@
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 12,
   "kev_7d": 4,
-  "services_down": 1,
+  "services_down": 2,
   "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
@@ -1759,6 +1759,23 @@
    "incidents": []
   },
   {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "partial_outage",
+   "description": "1 incidencia(s) abierta(s)",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Fault report for UPS systems in NBG1-DC2",
+     "status": "act. 07/12 09:00",
+     "impact": "partial_outage",
+     "url": "https://status.hetzner.com/incident/1191747f-9db3-401b-959d-5420c4630a56"
+    }
+   ]
+  },
+  {
    "id": "ovhcloud",
    "name": "OVHcloud",
    "group": "VPS, hosting y servidores",
@@ -2048,16 +2065,6 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
-  },
-  {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "operational",
-   "description": "Sin incidencias abiertas",
-   "components": [],
    "incidents": []
   },
   {
@@ -2645,7 +2652,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 387,
+   "latency_ms": 398,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2664,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 654,
+   "latency_ms": 545,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2676,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 407,
+   "latency_ms": 225,
    "since": "2026-12-06T07:07:35Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2688,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 799,
+   "latency_ms": 780,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2700,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 58,
+   "latency_ms": 79,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2712,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 480,
+   "latency_ms": 248,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2724,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 243,
+   "latency_ms": 238,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2736,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 359,
+   "latency_ms": 376,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2748,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 884,
+   "latency_ms": 867,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2760,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 528,
+   "latency_ms": 521,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2772,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 718,
+   "latency_ms": 753,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2784,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 191,
+   "latency_ms": 706,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2796,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 541,
+   "latency_ms": 591,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2808,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 114,
+   "latency_ms": 53,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2820,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 67,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2832,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 45,
+   "latency_ms": 77,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2844,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 124,
+   "latency_ms": 125,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2856,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 489,
+   "latency_ms": 484,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2868,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 619,
+   "latency_ms": 625,
    "since": "2026-12-07T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2880,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 360,
+   "latency_ms": 227,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2892,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 500,
+   "latency_ms": 458,
    "since": "2026-12-07T06:37:41Z",
    "detail": "",
    "fails": 0
@@ -2897,7 +2904,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1062,
+   "latency_ms": 1341,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2916,11 +2923,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 1,
+   "failing_since": "2026-12-07T08:10:07Z",
+   "transient": true
   },
   {
    "id": "psirt-fortinet",
@@ -3320,6 +3327,18 @@
   }
  ],
  "history": [
+  {
+   "id": "hetzner@2026-12-07T08:10:07Z",
+   "svc": "hetzner",
+   "name": "Hetzner",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "partial_outage",
+   "start": "2026-12-07T08:10:07Z",
+   "end": null,
+   "detail": "Fault report for UPS systems in NBG1-DC2",
+   "components": []
+  },
   {
    "id": "aeat@2026-12-07T07:27:55Z",
    "svc": "aeat",
@@ -4271,18 +4290,6 @@
    ]
   },
   {
-   "id": "hetzner@2026-11-30T07:07:41Z",
-   "svc": "hetzner",
-   "name": "Hetzner",
-   "kind": "cloud",
-   "group": "VPS, hosting y servidores",
-   "status": "maintenance",
-   "start": "2026-11-30T07:07:41Z",
-   "end": "2026-11-30T08:07:47Z",
-   "detail": "Maintenance work Hetzner konsoleH",
-   "components": []
-  },
-  {
    "id": "ovhcloud@2026-11-28T10:08:44Z",
    "svc": "ovhcloud",
    "name": "OVHcloud",
@@ -4326,5 +4333,5 @@
    "components": []
   }
  ],
- "fingerprint": "31bf5e87f4ce463116b5af029e4a14819646b4ff0a97fe4d226aa43b50305303"
+ "fingerprint": "cedc75dd80ebedec886ce1d5b3bde3fded03f5cc6f205792709d91ed508ca9bd"
 }
