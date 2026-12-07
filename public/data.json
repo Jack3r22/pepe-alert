@@ -81,22 +81,44 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-07T18:09:41Z",
+ "generated_at": "2026-12-07T18:38:58Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 82,
-  "alerts_critical_24h": 0,
-  "alerts_critical_7d": 12,
-  "kev_7d": 4,
+  "alerts_total": 83,
+  "alerts_critical_24h": 1,
+  "alerts_critical_7d": 13,
+  "kev_7d": 5,
   "services_down": 2,
-  "services_degraded": 9,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "cisa-kev:CVE-2026-145693",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+   "published": "2026-12-07T00:00:00Z",
+   "severity": "critical",
+   "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user. Acción requerida: Apply mitigations in accorda…",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "tags": [
+    "Exchange",
+    "Explotada",
+    "Microsoft",
+    "Office/M365"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:946c47e30798fac9",
    "source_id": "incibe-cert",
@@ -2667,7 +2689,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 2326,
+   "latency_ms": 442,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2679,7 +2701,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 684,
+   "latency_ms": 744,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2691,7 +2713,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 341,
+   "latency_ms": 1263,
    "since": "2026-12-06T07:07:35Z",
    "detail": "",
    "fails": 0
@@ -2701,11 +2723,11 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "degraded",
+   "status": "operational",
    "http_code": 200,
-   "latency_ms": 3182,
-   "since": "2026-12-07T18:07:38Z",
-   "detail": "Respuesta lenta (3182 ms)",
+   "latency_ms": 424,
+   "since": "2026-12-07T18:37:46Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -2715,7 +2737,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 30,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2727,7 +2749,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 286,
+   "latency_ms": 545,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2739,7 +2761,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 208,
+   "latency_ms": 220,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2751,7 +2773,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 369,
+   "latency_ms": 377,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2761,11 +2783,11 @@
    "name": "FACe · Facturas",
    "group": "Administración",
    "url": "https://face.gob.es/",
-   "status": "degraded",
+   "status": "operational",
    "http_code": 200,
-   "latency_ms": 3363,
-   "since": "2026-12-07T18:07:39Z",
-   "detail": "Respuesta lenta (3363 ms)",
+   "latency_ms": 946,
+   "since": "2026-12-07T18:37:47Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -2775,7 +2797,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 544,
+   "latency_ms": 507,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2787,7 +2809,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 709,
+   "latency_ms": 766,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2799,7 +2821,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 314,
+   "latency_ms": 143,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2811,7 +2833,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 134,
+   "latency_ms": 222,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2823,7 +2845,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 143,
+   "latency_ms": 135,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2835,7 +2857,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 151,
+   "latency_ms": 95,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2847,7 +2869,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 23,
+   "latency_ms": 81,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2859,7 +2881,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 124,
+   "latency_ms": 100,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2871,7 +2893,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 486,
+   "latency_ms": 648,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2883,7 +2905,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 668,
+   "latency_ms": 679,
    "since": "2026-12-07T10:07:39Z",
    "detail": "",
    "fails": 0
@@ -2895,7 +2917,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 210,
+   "latency_ms": 265,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2907,7 +2929,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 400,
+   "latency_ms": 752,
    "since": "2026-12-07T16:37:40Z",
    "detail": "",
    "fails": 0
@@ -2919,7 +2941,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1101,
+   "latency_ms": 1199,
    "since": "2026-12-07T17:37:37Z",
    "detail": "",
    "fails": 0
@@ -2929,20 +2951,20 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
-   "fails": 1,
-   "failing_since": "2026-12-07T18:09:41Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-07T18:09:41Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3362,7 +3384,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-07T18:09:41Z",
-   "end": null,
+   "end": "2026-12-07T18:38:58Z",
    "detail": "Respuesta lenta (3182 ms)",
    "components": []
   },
@@ -3374,7 +3396,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-07T18:09:41Z",
-   "end": null,
+   "end": "2026-12-07T18:38:58Z",
    "detail": "Respuesta lenta (3363 ms)",
    "components": []
   },
@@ -4395,5 +4417,5 @@
    "components": []
   }
  ],
- "fingerprint": "d6be391b360b41e54cc2c4ce172c93b50970ad39a3a8c0f933264655656c23fd"
+ "fingerprint": "dc5b41a7fc2b80bb5c8a735a36feb0b173be441a5e95567e0d865f6bee637670"
 }
