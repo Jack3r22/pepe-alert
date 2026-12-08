@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-08T14:07:42Z",
+ "generated_at": "2026-12-08T14:38:14Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -97,6 +97,26 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-sophos:f99694d49b9e706e",
+   "source_id": "psirt-sophos",
+   "source": "Sophos · Avisos de seguridad",
+   "title": "Advisory: Linux Kernel TCP Vulnerability (CVE-2026-98432)",
+   "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261102-linux-kernel-tcp",
+   "published": "2026-12-08T00:00:00Z",
+   "severity": "high",
+   "summary": "Severity: High CVE: CVE-2026-98432 First Published: Mon, 02 Nov 2026 16:00:00 GMT Updated: Tue, 08 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261102-linux-kernel-tcp Article Version: 7",
+   "cves": [
+    "CVE-2026-98432"
+   ],
+   "tags": [
+    "Linux",
+    "Sophos"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "cisa-kev:CVE-2026-145693",
    "source_id": "cisa-kev",
@@ -919,26 +939,6 @@
    "cves": [],
    "tags": [],
    "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-sophos:f99694d49b9e706e",
-   "source_id": "psirt-sophos",
-   "source": "Sophos · Avisos de seguridad",
-   "title": "Advisory: Linux Kernel TCP Vulnerability (CVE-2026-98432)",
-   "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261102-linux-kernel-tcp",
-   "published": "2026-11-20T00:00:00Z",
-   "severity": "high",
-   "summary": "Severity: High CVE: CVE-2026-98432 First Published: Mon, 02 Nov 2026 16:00:00 GMT Updated: Fri, 20 Nov 2026 00:00:00 GMT Publication ID: sophos-sa-20261102-linux-kernel-tcp Article Version: 6",
-   "cves": [
-    "CVE-2026-98432"
-   ],
-   "tags": [
-    "Linux",
-    "Sophos"
-   ],
-   "pyme": true,
    "kev": false,
    "ransomware": false
   },
@@ -2682,7 +2682,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 454,
+   "latency_ms": 678,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2694,7 +2694,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 620,
+   "latency_ms": 1115,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2706,7 +2706,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 656,
+   "latency_ms": 559,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2718,7 +2718,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 919,
+   "latency_ms": 1288,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2730,7 +2730,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 130,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2742,7 +2742,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 593,
+   "latency_ms": 541,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2754,7 +2754,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 272,
+   "latency_ms": 363,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2766,7 +2766,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 398,
+   "latency_ms": 839,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2778,7 +2778,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 964,
+   "latency_ms": 1445,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2790,7 +2790,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 564,
+   "latency_ms": 1084,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2802,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 778,
+   "latency_ms": 1166,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2814,7 +2814,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 543,
+   "latency_ms": 909,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2826,7 +2826,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 417,
+   "latency_ms": 535,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2838,7 +2838,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 227,
+   "latency_ms": 169,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2850,7 +2850,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 212,
+   "latency_ms": 130,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2862,7 +2862,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 239,
+   "latency_ms": 73,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2874,7 +2874,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 318,
+   "latency_ms": 185,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2886,7 +2886,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 567,
+   "latency_ms": 755,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2898,7 +2898,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 675,
+   "latency_ms": 1395,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2910,7 +2910,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 267,
+   "latency_ms": 406,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2922,7 +2922,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 465,
+   "latency_ms": 870,
    "since": "2026-12-08T11:07:38Z",
    "detail": "",
    "fails": 0
@@ -2934,7 +2934,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 961,
+   "latency_ms": 1355,
    "since": "2026-12-07T23:07:38Z",
    "detail": "",
    "fails": 0
@@ -2944,11 +2944,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
+   "fails": 1,
+   "failing_since": "2026-12-08T14:38:14Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
@@ -4500,5 +4500,5 @@
    "components": []
   }
  ],
- "fingerprint": "89b8bbe0d4010b0b69dbcc4f994cb8105431a7b2a3ad361e47b6e84f544d4add"
+ "fingerprint": "64927f6614eef5fb83636bcb742405bb2a7e4f807a2dfb2d913d44e8eb783441"
 }
