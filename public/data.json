@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-08T17:09:21Z",
+ "generated_at": "2026-12-08T17:37:53Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -93,7 +93,7 @@
   "services_down": 2,
   "services_degraded": 6,
   "services_total": 61,
-  "sources_failed": 1,
+  "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
@@ -2259,8 +2259,8 @@
    "name": "Cloudflare",
    "group": "CDN y DNS",
    "url": "https://www.cloudflarestatus.com",
-   "status": "maintenance",
-   "description": "Afectado: Nodo Madrid (MAD)",
+   "status": "degraded",
+   "description": "Afectado: Zero Trust, Nodo Madrid (MAD)",
    "components": [
     {
      "name": "DNS",
@@ -2279,8 +2279,8 @@
     },
     {
      "name": "Zero Trust",
-     "status": "operational",
-     "detail": "6 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 6 componente(s) con incidencias"
     },
     {
      "name": "Tunnels",
@@ -2298,7 +2298,14 @@
      "detail": "1 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Access Configuration Update Delays",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"
+    }
+   ]
   },
   {
    "id": "eset",
@@ -2676,7 +2683,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 391,
+   "latency_ms": 807,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2695,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 669,
+   "latency_ms": 2709,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2707,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 417,
+   "latency_ms": 602,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2719,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 791,
+   "latency_ms": 2109,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2731,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 210,
+   "latency_ms": 515,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2743,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 292,
+   "latency_ms": 792,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2755,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 224,
+   "latency_ms": 402,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2767,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 363,
+   "latency_ms": 626,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2779,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 885,
+   "latency_ms": 2660,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2791,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 411,
+   "latency_ms": 802,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2803,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 835,
+   "latency_ms": 1343,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2815,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 365,
+   "latency_ms": 372,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2827,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 146,
+   "latency_ms": 1066,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2832,7 +2839,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 160,
+   "latency_ms": 330,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2844,7 +2851,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 214,
+   "latency_ms": 463,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2856,7 +2863,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 51,
+   "latency_ms": 352,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2868,7 +2875,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 137,
+   "latency_ms": 103,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2880,7 +2887,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 500,
+   "latency_ms": 804,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2899,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 648,
+   "latency_ms": 971,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2904,7 +2911,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 312,
+   "latency_ms": 445,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2916,7 +2923,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 438,
+   "latency_ms": 797,
    "since": "2026-12-08T11:07:38Z",
    "detail": "",
    "fails": 0
@@ -2928,7 +2935,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1018,
+   "latency_ms": 1364,
    "since": "2026-12-07T23:07:38Z",
    "detail": "",
    "fails": 0
@@ -2938,20 +2945,20 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 3,
-   "failing_since": "2026-12-08T14:38:14Z",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
    "transient": false
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 2,
-   "failing_since": "2026-12-08T16:39:48Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3425,12 +3432,13 @@
    "name": "Cloudflare",
    "kind": "cloud",
    "group": "CDN y DNS",
-   "status": "maintenance",
+   "status": "degraded",
    "start": "2026-12-08T05:07:50Z",
    "end": null,
    "detail": "Afectado: Nodo Madrid (MAD)",
    "components": [
-    "Nodo Madrid (MAD)"
+    "Nodo Madrid (MAD)",
+    "Zero Trust"
    ]
   },
   {
@@ -4482,5 +4490,5 @@
    "components": []
   }
  ],
- "fingerprint": "2a1cda66370d1c96fd0ba7cf013175c09cbf54fea3e4e4b16072d88670108bb4"
+ "fingerprint": "04213afa60e6584feadc8bb082f4b820765f513763842d9fa24d4b84a265441f"
 }
