@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-08T11:37:52Z",
+ "generated_at": "2026-12-08T12:08:48Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 11,
   "kev_7d": 5,
   "services_down": 2,
-  "services_degraded": 5,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1930,21 +1930,34 @@
    "id": "ionos-cloud",
    "name": "IONOS Cloud (IaaS)",
    "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "sered",
-   "name": "Sered",
-   "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
+   "url": "https://status.ionos.cloud",
+   "status": "degraded",
+   "description": "Afectado: Logroño (ES/VIT), Frankfurt (DE/FRA)",
+   "components": [
+    {
+     "name": "Logroño (ES/VIT)",
+     "status": "degraded",
+     "detail": "1 de 10 componente(s) con incidencias"
+    },
+    {
+     "name": "Frankfurt (DE/FRA)",
+     "status": "degraded",
+     "detail": "3 de 20 componente(s) con incidencias"
+    },
+    {
+     "name": "API y panel",
+     "status": "operational",
+     "detail": "5 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "MK8s: Control Plane Service Degradation",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://stspg.io/pdgpfcn0z848"
+    }
+   ]
   },
   {
    "id": "linode",
@@ -2196,6 +2209,32 @@
      "url": "https://stspg.io/pqdphsf42p0s"
     }
    ]
+  },
+  {
+   "id": "sered",
+   "name": "Sered",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.sered.net",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "CPD Aire Networks Madrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "CPD Aire Networks Talavera",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Área de clientes",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
   },
   {
    "id": "upcloud",
@@ -2655,7 +2694,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 617,
+   "latency_ms": 557,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2667,7 +2706,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1067,
+   "latency_ms": 966,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2679,7 +2718,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 436,
+   "latency_ms": 613,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2691,7 +2730,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1138,
+   "latency_ms": 1044,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2703,7 +2742,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 128,
+   "latency_ms": 170,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2715,7 +2754,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 608,
+   "latency_ms": 635,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2727,7 +2766,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 352,
+   "latency_ms": 338,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2739,7 +2778,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 552,
+   "latency_ms": 485,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2751,7 +2790,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1318,
+   "latency_ms": 1122,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2763,7 +2802,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 893,
+   "latency_ms": 803,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2775,7 +2814,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1130,
+   "latency_ms": 952,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2787,7 +2826,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 796,
+   "latency_ms": 294,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2799,7 +2838,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 430,
+   "latency_ms": 173,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2811,7 +2850,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 121,
+   "latency_ms": 117,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2823,7 +2862,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 127,
+   "latency_ms": 81,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2835,7 +2874,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 183,
+   "latency_ms": 105,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2847,7 +2886,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 188,
+   "latency_ms": 155,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2859,7 +2898,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 692,
+   "latency_ms": 548,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2871,7 +2910,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1028,
+   "latency_ms": 784,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2883,7 +2922,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 777,
+   "latency_ms": 387,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2895,7 +2934,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 688,
+   "latency_ms": 616,
    "since": "2026-12-08T11:07:38Z",
    "detail": "",
    "fails": 0
@@ -2907,7 +2946,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1296,
+   "latency_ms": 940,
    "since": "2026-12-07T23:07:38Z",
    "detail": "",
    "fails": 0
@@ -3070,11 +3109,11 @@
   {
    "id": "ionos-cloud",
    "name": "Estado IONOS Cloud (IaaS)",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='status.ionos.cloud', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
-   "failing_since": "2026-12-08T11:37:52Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "upcloud",
@@ -3115,11 +3154,11 @@
   {
    "id": "sered",
    "name": "Estado Sered",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='status.sered.net', port=443): Read timed out. (read timeout=15)",
-   "fails": 2,
-   "failing_since": "2026-12-08T11:07:51Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "cpanel",
@@ -4372,20 +4411,6 @@
    "components": []
   },
   {
-   "id": "paloalto@2026-12-01T11:38:40Z",
-   "svc": "paloalto",
-   "name": "Palo Alto Networks (cloud)",
-   "kind": "cloud",
-   "group": "Perímetro, red y seguridad",
-   "status": "maintenance",
-   "start": "2026-12-01T11:38:40Z",
-   "end": "2026-12-01T12:08:42Z",
-   "detail": "WildFire Europe Cloud Service Scheduled Maintenance",
-   "components": [
-    "WildFire UE"
-   ]
-  },
-  {
    "id": "eset@2026-12-01T07:07:44Z",
    "svc": "eset",
    "name": "ESET",
@@ -4487,5 +4512,5 @@
    "components": []
   }
  ],
- "fingerprint": "140c0f6cafaecee2de28d4c4f12f373ba160ce71ffe233e7552638d990ce4f3d"
+ "fingerprint": "f654ee7f7f2e4d103beeab0eee525535281ea1a75d48fddf7eceb1b12fc1093a"
 }
