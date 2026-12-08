@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-08T05:37:48Z",
+ "generated_at": "2026-12-08T06:37:48Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 13,
   "kev_7d": 5,
   "services_down": 2,
-  "services_degraded": 8,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2384,49 +2384,6 @@
    ]
   },
   {
-   "id": "paloalto",
-   "name": "Palo Alto Networks (cloud)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.paloaltonetworks.com",
-   "status": "maintenance",
-   "description": "Afectado: WildFire UE",
-   "components": [
-    {
-     "name": "Prisma Access",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Strata Cloud Manager",
-     "status": "operational",
-     "detail": "20 componente(s) operativo(s)"
-    },
-    {
-     "name": "Content Updates",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "WildFire UE",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
-    },
-    {
-     "name": "URL Filtering / DNS Security",
-     "status": "operational",
-     "detail": "29 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "WildFire Europe Cloud Service Scheduled Maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/t5yrc1d0fv8g"
-    }
-   ]
-  },
-  {
    "id": "meraki",
    "name": "Cisco Meraki (Europa)",
    "group": "Perímetro, red y seguridad",
@@ -2460,6 +2417,42 @@
    "status": "operational",
    "description": "All Systems Operational",
    "components": [],
+   "incidents": []
+  },
+  {
+   "id": "paloalto",
+   "name": "Palo Alto Networks (cloud)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.paloaltonetworks.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Prisma Access",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Strata Cloud Manager",
+     "status": "operational",
+     "detail": "20 componente(s) operativo(s)"
+    },
+    {
+     "name": "Content Updates",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "WildFire UE",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "URL Filtering / DNS Security",
+     "status": "operational",
+     "detail": "29 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
@@ -2696,7 +2689,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 614,
+   "latency_ms": 452,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2708,7 +2701,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1032,
+   "latency_ms": 740,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +2713,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 372,
+   "latency_ms": 697,
    "since": "2026-12-06T07:07:35Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +2725,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1142,
+   "latency_ms": 840,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2737,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 127,
+   "latency_ms": 84,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2749,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 436,
+   "latency_ms": 203,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2761,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 387,
+   "latency_ms": 384,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2773,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 544,
+   "latency_ms": 442,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2785,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1285,
+   "latency_ms": 1022,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2797,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 958,
+   "latency_ms": 632,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2816,7 +2809,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1031,
+   "latency_ms": 835,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2828,7 +2821,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 792,
+   "latency_ms": 184,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2840,7 +2833,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 142,
+   "latency_ms": 174,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2845,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 150,
+   "latency_ms": 90,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2857,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 127,
+   "latency_ms": 114,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2876,7 +2869,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 110,
+   "latency_ms": 41,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2888,7 +2881,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 208,
+   "latency_ms": 122,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2900,7 +2893,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 708,
+   "latency_ms": 537,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2912,7 +2905,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1063,
+   "latency_ms": 837,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2924,7 +2917,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 835,
+   "latency_ms": 494,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2936,7 +2929,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 832,
+   "latency_ms": 565,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2948,7 +2941,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1274,
+   "latency_ms": 1548,
    "since": "2026-12-07T23:07:38Z",
    "detail": "",
    "fails": 0
@@ -3394,7 +3387,7 @@
    "group": "Perímetro, red y seguridad",
    "status": "maintenance",
    "start": "2026-12-08T05:37:48Z",
-   "end": null,
+   "end": "2026-12-08T06:37:48Z",
    "detail": "WildFire Europe Cloud Service Scheduled Maintenance",
    "components": [
     "WildFire UE"
@@ -4415,44 +4408,6 @@
    "components": []
   },
   {
-   "id": "seg-social@2026-12-01T05:38:11Z",
-   "svc": "seg-social",
-   "name": "Seguridad Social · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-01T05:38:11Z",
-   "end": "2026-12-01T06:07:46Z",
-   "detail": "Respuesta lenta (3164 ms)",
-   "components": []
-  },
-  {
-   "id": "sepe@2026-12-01T05:38:11Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-01T05:38:11Z",
-   "end": "2026-12-01T06:07:46Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "watchguard@2026-11-30T16:07:41Z",
-   "svc": "watchguard",
-   "name": "WatchGuard Cloud (EMEA)",
-   "kind": "cloud",
-   "group": "Perímetro, red y seguridad",
-   "status": "degraded",
-   "start": "2026-11-30T16:07:41Z",
-   "end": "2026-12-01T06:37:45Z",
-   "detail": "2026-11-30- EMEA&AMER - Firebox device configuration issues.",
-   "components": [
-    "Gestión de Firebox"
-   ]
-  },
-  {
    "id": "ionos@2026-11-30T15:37:44Z",
    "svc": "ionos",
    "name": "IONOS (hosting, VPS y correo)",
@@ -4527,5 +4482,5 @@
    "components": []
   }
  ],
- "fingerprint": "9b878f2c0c4628c54af135c60e59523f6183e4a081f8c92fbb4493c26d65b2a4"
+ "fingerprint": "f0f4d035ecabc0d64885cca833cdf3ff57a11785e82f1eee03ae01e6ef396879"
 }
