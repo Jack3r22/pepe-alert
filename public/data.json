@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T10:07:38Z",
+ "generated_at": "2026-12-09T10:37:53Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 7,
   "kev_7d": 5,
   "services_down": 2,
-  "services_degraded": 6,
+  "services_degraded": 8,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2229,6 +2229,49 @@
    "incidents": []
   },
   {
+   "id": "paloalto",
+   "name": "Palo Alto Networks (cloud)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.paloaltonetworks.com",
+   "status": "maintenance",
+   "description": "Afectado: WildFire UE",
+   "components": [
+    {
+     "name": "Prisma Access",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Strata Cloud Manager",
+     "status": "operational",
+     "detail": "20 componente(s) operativo(s)"
+    },
+    {
+     "name": "Content Updates",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "WildFire UE",
+     "status": "maintenance",
+     "detail": "1 de 1 componente(s) con incidencias"
+    },
+    {
+     "name": "URL Filtering / DNS Security",
+     "status": "operational",
+     "detail": "29 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "WildFire EU Cloud Service Scheduled Maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/mb99l544sz54"
+    }
+   ]
+  },
+  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2341,42 +2384,6 @@
    "incidents": []
   },
   {
-   "id": "paloalto",
-   "name": "Palo Alto Networks (cloud)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.paloaltonetworks.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Prisma Access",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Strata Cloud Manager",
-     "status": "operational",
-     "detail": "20 componente(s) operativo(s)"
-    },
-    {
-     "name": "Content Updates",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "WildFire UE",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "URL Filtering / DNS Security",
-     "status": "operational",
-     "detail": "29 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
    "id": "sentinelone",
    "name": "SentinelOne",
    "group": "Perímetro, red y seguridad",
@@ -2455,6 +2462,29 @@
    "incidents": []
   },
   {
+   "id": "ninjaone",
+   "name": "NinjaOne",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.ninjaone.com",
+   "status": "degraded",
+   "description": "Afectado: Instancia UE",
+   "components": [
+    {
+     "name": "Instancia UE",
+     "status": "degraded",
+     "detail": "1 de 1 componente(s) con incidencias"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "EU - Issues with data availability and automations",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/9jd39922h5yz"
+    }
+   ]
+  },
+  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2471,22 +2501,6 @@
      "name": "Cuenta y portal",
      "status": "operational",
      "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "ninjaone",
-   "name": "NinjaOne",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.ninjaone.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Instancia UE",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2617,7 +2631,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 385,
+   "latency_ms": 383,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2629,7 +2643,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 689,
+   "latency_ms": 593,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2641,7 +2655,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 484,
+   "latency_ms": 1652,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2653,7 +2667,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 896,
+   "latency_ms": 502,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2665,7 +2679,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 66,
+   "latency_ms": 67,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2677,7 +2691,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 235,
+   "latency_ms": 264,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2689,7 +2703,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 237,
+   "latency_ms": 210,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2701,7 +2715,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 405,
+   "latency_ms": 379,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2713,7 +2727,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 948,
+   "latency_ms": 874,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2725,7 +2739,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 525,
+   "latency_ms": 516,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2737,7 +2751,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 767,
+   "latency_ms": 971,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2749,7 +2763,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 424,
+   "latency_ms": 339,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2761,7 +2775,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 568,
+   "latency_ms": 176,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2773,7 +2787,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 74,
+   "latency_ms": 46,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2785,7 +2799,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 64,
+   "latency_ms": 57,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2797,7 +2811,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 104,
+   "latency_ms": 33,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2809,7 +2823,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 130,
+   "latency_ms": 137,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2821,7 +2835,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 467,
+   "latency_ms": 459,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2832,8 +2846,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 202,
-   "latency_ms": 591,
+   "http_code": 200,
+   "latency_ms": 677,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2845,7 +2859,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 325,
+   "latency_ms": 332,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2857,7 +2871,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 515,
+   "latency_ms": 470,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2869,7 +2883,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1046,
+   "latency_ms": 906,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3292,6 +3306,34 @@
   }
  ],
  "history": [
+  {
+   "id": "paloalto@2026-12-09T10:37:53Z",
+   "svc": "paloalto",
+   "name": "Palo Alto Networks (cloud)",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "maintenance",
+   "start": "2026-12-09T10:37:53Z",
+   "end": null,
+   "detail": "WildFire EU Cloud Service Scheduled Maintenance",
+   "components": [
+    "WildFire UE"
+   ]
+  },
+  {
+   "id": "ninjaone@2026-12-09T10:37:53Z",
+   "svc": "ninjaone",
+   "name": "NinjaOne",
+   "kind": "cloud",
+   "group": "Acceso remoto y RMM",
+   "status": "degraded",
+   "start": "2026-12-09T10:37:53Z",
+   "end": null,
+   "detail": "EU - Issues with data availability and automations",
+   "components": [
+    "Instancia UE"
+   ]
+  },
   {
    "id": "hetzner@2026-12-09T09:07:45Z",
    "svc": "hetzner",
@@ -4426,5 +4468,5 @@
    "components": []
   }
  ],
- "fingerprint": "f8ee43043e31849a7cce060f5eb5fd0ac3273bf615bda02aaebd344f4367bf1c"
+ "fingerprint": "b186963b2f6fc988d88ab45d9256d7d4b26c981f6dcf487679eaa0f277bcc32e"
 }
