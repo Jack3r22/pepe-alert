@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T19:07:47Z",
+ "generated_at": "2026-12-09T20:07:39Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 83,
-  "alerts_critical_24h": 14,
-  "alerts_critical_7d": 17,
+  "alerts_critical_24h": 13,
+  "alerts_critical_7d": 16,
   "kev_7d": 9,
   "services_down": 2,
-  "services_degraded": 6,
+  "services_degraded": 8,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1842,7 +1842,7 @@
     },
     {
      "title": "[RBX4][Dedicated Servers] - Rows 54B/53B/52B/51B Incident Notification",
-     "status": "investigating",
+     "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/q8vsq9h01v4s"
     }
@@ -2001,6 +2001,29 @@
    ]
   },
   {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "maintenance",
+   "description": "2 incidencia(s) abierta(s)",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Hetzner Accounts routine maintenance work",
+     "status": "act. 09/12 21:00",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/5741c508-37e5-4a7f-9f06-290607bf0e54"
+    },
+    {
+     "title": "Robot routine maintenance work",
+     "status": "act. 09/12 21:00",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/fe7fd1d9-6c90-453b-ada1-9c1c15adba32"
+    }
+   ]
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2086,16 +2109,6 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
-  },
-  {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "operational",
-   "description": "Sin incidencias abiertas",
-   "components": [],
    "incidents": []
   },
   {
@@ -2529,6 +2542,35 @@
    "incidents": []
   },
   {
+   "id": "ninjaone",
+   "name": "NinjaOne",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.ninjaone.com",
+   "status": "maintenance",
+   "description": "Afectado: Instancia UE",
+   "components": [
+    {
+     "name": "Instancia UE",
+     "status": "maintenance",
+     "detail": "1 de 1 componente(s) con incidencias"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "EU - Issues with data availability and automations",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/9jd39922h5yz"
+    },
+    {
+     "title": "Release v16.0.20 - EU",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/r8gpyk9lyf6t"
+    }
+   ]
+  },
+  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2548,29 +2590,6 @@
     }
    ],
    "incidents": []
-  },
-  {
-   "id": "ninjaone",
-   "name": "NinjaOne",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.ninjaone.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Instancia UE",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "EU - Issues with data availability and automations",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://stspg.io/9jd39922h5yz"
-    }
-   ]
   },
   {
    "id": "teamviewer",
@@ -2631,12 +2650,6 @@
    "description": "All Systems Operational",
    "components": [],
    "incidents": [
-    {
-     "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://stspg.io/9d72b8zl0lyg"
-    },
     {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
      "status": "mantenimiento",
@@ -2704,7 +2717,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 594,
+   "latency_ms": 571,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2716,7 +2729,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1051,
+   "latency_ms": 776,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2728,7 +2741,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 966,
+   "latency_ms": 992,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2740,7 +2753,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1105,
+   "latency_ms": 659,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2752,7 +2765,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 75,
+   "latency_ms": 126,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2764,7 +2777,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 352,
+   "latency_ms": 590,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2776,7 +2789,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 355,
+   "latency_ms": 296,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2788,7 +2801,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 526,
+   "latency_ms": 451,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2800,7 +2813,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1279,
+   "latency_ms": 1159,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2812,7 +2825,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 819,
+   "latency_ms": 686,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2824,7 +2837,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 999,
+   "latency_ms": 949,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2836,7 +2849,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 754,
+   "latency_ms": 408,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2848,7 +2861,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 378,
+   "latency_ms": 429,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2860,7 +2873,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 168,
+   "latency_ms": 109,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2872,7 +2885,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 157,
+   "latency_ms": 143,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2884,7 +2897,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 103,
+   "latency_ms": 104,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2896,7 +2909,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 237,
+   "latency_ms": 142,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2908,7 +2921,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 703,
+   "latency_ms": 608,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2920,7 +2933,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1066,
+   "latency_ms": 777,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2932,7 +2945,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 570,
+   "latency_ms": 518,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2944,7 +2957,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 650,
+   "latency_ms": 611,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2956,7 +2969,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1622,
+   "latency_ms": 1324,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3379,6 +3392,32 @@
   }
  ],
  "history": [
+  {
+   "id": "hetzner@2026-12-09T20:07:39Z",
+   "svc": "hetzner",
+   "name": "Hetzner",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-09T20:07:39Z",
+   "end": null,
+   "detail": "Hetzner Accounts routine maintenance work",
+   "components": []
+  },
+  {
+   "id": "ninjaone@2026-12-09T20:07:39Z",
+   "svc": "ninjaone",
+   "name": "NinjaOne",
+   "kind": "cloud",
+   "group": "Acceso remoto y RMM",
+   "status": "maintenance",
+   "start": "2026-12-09T20:07:39Z",
+   "end": null,
+   "detail": "EU - Issues with data availability and automations",
+   "components": [
+    "Instancia UE"
+   ]
+  },
   {
    "id": "paloalto@2026-12-09T10:37:53Z",
    "svc": "paloalto",
@@ -4367,18 +4406,6 @@
    ]
   },
   {
-   "id": "github@2026-12-02T16:37:45Z",
-   "svc": "github",
-   "name": "GitHub",
-   "kind": "cloud",
-   "group": "Colaboración y desarrollo",
-   "status": "partial_outage",
-   "start": "2026-12-02T16:37:45Z",
-   "end": "2026-12-02T19:37:51Z",
-   "detail": "Incident with Webhooks and Actions",
-   "components": []
-  },
-  {
    "id": "eset@2026-12-01T07:07:44Z",
    "svc": "eset",
    "name": "ESET",
@@ -4481,5 +4508,5 @@
    "components": []
   }
  ],
- "fingerprint": "9d45aa929943bc8422daf937b0ef28c8fabeb9446c347b4005446c08391dcd14"
+ "fingerprint": "7a5409e11d2317d5659405df8104c769fd928b4725f12c0a21740e631f73fa55"
 }
