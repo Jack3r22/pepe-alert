@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T20:37:47Z",
+ "generated_at": "2026-12-09T21:08:30Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 85,
+  "alerts_total": 84,
   "alerts_critical_24h": 14,
   "alerts_critical_7d": 17,
   "kev_7d": 11,
   "services_down": 2,
-  "services_degraded": 7,
+  "services_degraded": 9,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1651,25 +1651,6 @@
    "pyme": true,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-11-09T21:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -1984,29 +1965,6 @@
    ]
   },
   {
-   "id": "contabo",
-   "name": "Contabo",
-   "group": "VPS, hosting y servidores",
-   "url": "https://contabo-status.com",
-   "status": "degraded",
-   "description": "2 incidencia(s) abierta(s)",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Auto Backup – Delays (global)",
-     "status": "act. 07/12 21:40",
-     "impact": "degraded",
-     "url": "https://contabo-status.com#233"
-    },
-    {
-     "title": "Object Storage – Performance degradation (global)",
-     "status": "act. 07/12 21:39",
-     "impact": "degraded",
-     "url": "https://contabo-status.com#232"
-    }
-   ]
-  },
-  {
    "id": "ionos-cloud",
    "name": "IONOS Cloud (IaaS)",
    "group": "VPS, hosting y servidores",
@@ -2040,6 +1998,66 @@
    ]
   },
   {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "maintenance",
+   "description": "1 incidencia(s) abierta(s)",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Maintenance work on the webmail system (webmail.your-server.de)",
+     "status": "act. 09/12 09:41",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/3f7d367c-6ccc-4e47-8f2b-a3316a667679"
+    }
+   ]
+  },
+  {
+   "id": "upcloud",
+   "name": "UpCloud",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.upcloud.com",
+   "status": "maintenance",
+   "description": "Afectado: Frankfurt",
+   "components": [
+    {
+     "name": "Madrid · servidores",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · red",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · almacenamiento",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · BBDD y Kubernetes",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "maintenance",
+     "detail": "1 de 10 componente(s) con incidencias"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[DE-FRA1]: Emergency Network Maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/6g61svgbv0xx"
+    }
+   ]
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2068,6 +2086,16 @@
      "detail": "1 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "contabo",
+   "name": "Contabo",
+   "group": "VPS, hosting y servidores",
+   "url": "https://contabo-status.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
    "incidents": []
   },
   {
@@ -2125,16 +2153,6 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
-  },
-  {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "operational",
-   "description": "Sin incidencias abiertas",
-   "components": [],
    "incidents": []
   },
   {
@@ -2266,48 +2284,12 @@
    "incidents": []
   },
   {
-   "id": "upcloud",
-   "name": "UpCloud",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.upcloud.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Madrid · servidores",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · red",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · almacenamiento",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · BBDD y Kubernetes",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Frankfurt",
-     "status": "operational",
-     "detail": "10 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
    "id": "cloudflare",
    "name": "Cloudflare",
    "group": "CDN y DNS",
    "url": "https://www.cloudflarestatus.com",
-   "status": "maintenance",
-   "description": "Afectado: Nodo Madrid (MAD)",
+   "status": "degraded",
+   "description": "Afectado: Zero Trust, Nodo Madrid (MAD)",
    "components": [
     {
      "name": "DNS",
@@ -2326,8 +2308,8 @@
     },
     {
      "name": "Zero Trust",
-     "status": "operational",
-     "detail": "6 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 6 componente(s) con incidencias"
     },
     {
      "name": "Tunnels",
@@ -2345,7 +2327,14 @@
      "detail": "1 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Consumer WARP Errors",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"
+    }
+   ]
   },
   {
    "id": "bitdefender",
@@ -2597,6 +2586,45 @@
    ]
   },
   {
+   "id": "teamviewer",
+   "name": "TeamViewer",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.teamviewer.com",
+   "status": "maintenance",
+   "description": "Afectado: Conexiones, Management Console",
+   "components": [
+    {
+     "name": "Conexiones",
+     "status": "maintenance",
+     "detail": "1 de 1 componente(s) con incidencias"
+    },
+    {
+     "name": "Management Console",
+     "status": "maintenance",
+     "detail": "1 de 1 componente(s) con incidencias"
+    },
+    {
+     "name": "Remote Management",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Blocked connections - Security Bulletin",
+     "status": "monitoring",
+     "impact": "maintenance",
+     "url": "https://stspg.io/cgn81m4fw32k"
+    },
+    {
+     "title": "Remote & Tensor : Scheduled Maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/w86kswlkxhqc"
+    }
+   ]
+  },
+  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2616,39 +2644,6 @@
     }
    ],
    "incidents": []
-  },
-  {
-   "id": "teamviewer",
-   "name": "TeamViewer",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.teamviewer.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Conexiones",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Management Console",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Remote Management",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "Blocked connections - Security Bulletin",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://stspg.io/cgn81m4fw32k"
-    }
-   ]
   },
   {
    "id": "slack",
@@ -2743,7 +2738,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 553,
+   "latency_ms": 594,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2755,7 +2750,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 931,
+   "latency_ms": 1082,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2767,7 +2762,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 896,
+   "latency_ms": 661,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2779,7 +2774,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 923,
+   "latency_ms": 710,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2791,7 +2786,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 507,
+   "latency_ms": 89,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2803,7 +2798,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 661,
+   "latency_ms": 395,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2815,7 +2810,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 282,
+   "latency_ms": 369,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2827,7 +2822,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 461,
+   "latency_ms": 504,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2839,7 +2834,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1141,
+   "latency_ms": 1251,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2851,7 +2846,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 669,
+   "latency_ms": 634,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2863,7 +2858,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 944,
+   "latency_ms": 1046,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2875,7 +2870,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 258,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2887,7 +2882,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 202,
+   "latency_ms": 626,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2899,7 +2894,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 84,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2911,7 +2906,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 56,
+   "latency_ms": 147,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2923,7 +2918,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 123,
+   "latency_ms": 260,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2935,7 +2930,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 180,
+   "latency_ms": 216,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2947,7 +2942,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 562,
+   "latency_ms": 695,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2959,7 +2954,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 767,
+   "latency_ms": 1224,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2971,7 +2966,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 631,
+   "latency_ms": 598,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2983,7 +2978,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 611,
+   "latency_ms": 673,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2995,7 +2990,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1217,
+   "latency_ms": 1494,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3419,6 +3414,47 @@
  ],
  "history": [
   {
+   "id": "hetzner@2026-12-09T21:08:30Z",
+   "svc": "hetzner",
+   "name": "Hetzner",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-09T21:08:30Z",
+   "end": null,
+   "detail": "Maintenance work on the webmail system (webmail.your-server.de)",
+   "components": []
+  },
+  {
+   "id": "upcloud@2026-12-09T21:08:30Z",
+   "svc": "upcloud",
+   "name": "UpCloud",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-09T21:08:30Z",
+   "end": null,
+   "detail": "[DE-FRA1]: Emergency Network Maintenance",
+   "components": [
+    "Frankfurt"
+   ]
+  },
+  {
+   "id": "teamviewer@2026-12-09T21:08:30Z",
+   "svc": "teamviewer",
+   "name": "TeamViewer",
+   "kind": "cloud",
+   "group": "Acceso remoto y RMM",
+   "status": "maintenance",
+   "start": "2026-12-09T21:08:30Z",
+   "end": null,
+   "detail": "Blocked connections - Security Bulletin",
+   "components": [
+    "Conexiones",
+    "Management Console"
+   ]
+  },
+  {
    "id": "hetzner@2026-12-09T20:07:39Z",
    "svc": "hetzner",
    "name": "Hetzner",
@@ -3700,7 +3736,7 @@
    "group": "VPS, hosting y servidores",
    "status": "degraded",
    "start": "2026-12-07T20:57:46Z",
-   "end": null,
+   "end": "2026-12-09T21:08:30Z",
    "detail": "Auto Backup – Delays (global)",
    "components": []
   },
@@ -4534,5 +4570,5 @@
    "components": []
   }
  ],
- "fingerprint": "ab0400851970672e2110f03f369c31956a338412a706740f6de326e8e2103adf"
+ "fingerprint": "dbe07a86571f7f39fa8c0436afe75bb9978b2eb72a71df91e299db7064958ba9"
 }
