@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T11:37:43Z",
+ "generated_at": "2026-12-09T12:08:30Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 79,
-  "alerts_critical_24h": 4,
-  "alerts_critical_7d": 10,
+  "alerts_total": 80,
+  "alerts_critical_24h": 11,
+  "alerts_critical_7d": 14,
   "kev_7d": 5,
   "services_down": 2,
   "services_degraded": 7,
@@ -97,6 +97,121 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:62f24594293f800f",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de HPE",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-5",
+   "published": "2026-12-09T11:10:37Z",
+   "severity": "critical",
+   "summary": "Afecta a: HPE 16-port WW Serial Console Server (Q1P52A) y 48-port WW Serial Console Server (Q1P53A) con firmware anterior a 2.32.6. HPE Superdome Flex 280 Server con versión anterior a 2.18.01 y HPE Superdome Flex Server con versión anterior a 4.18.01. — HD Moore y Tod Beardsley, de runZero, y Alex Matrosov y Dan Holmes-Mitra han informado sobre 2 vulnerabilidades de severidad crítica en componen…",
+   "cves": [],
+   "tags": [
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:4b69cfbd85487322",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de Ivanti",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-ivanti-6",
+   "published": "2026-12-09T11:06:34Z",
+   "severity": "critical",
+   "summary": "Afecta a: Ivanti IT Service Management anterior a 2026.3.1.3. Ivanti IT Service Management en instalaciones locales de las ramas 2025.3, 2025.4, 2026.1 y 2026.2 sin el parche de seguridad de noviembre de 2026. Ivanti Virtual Traffic Manager anterior a 22.9R7. — Ivanti ha publicado 6 vulnerabilidades, 2 de severidad crítica y 4 altas, en IT Service Management y Virtual Traffic Manager. Un atacante…",
+   "cves": [],
+   "tags": [
+    "Ivanti"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:e3b7404b2a0d311a",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de MediaTek",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mediatek-2",
+   "published": "2026-12-09T11:02:29Z",
+   "severity": "critical",
+   "summary": "Afecta a: Las 3 vulnerabilidades críticas afectan al módem de los siguientes conjuntos de chips de MediaTek. MT2716, MT2718, MT2735, MT2737, MT6739, MT6761, MT6762, MT6763, MT6765, MT6767, MT6768, MT6769, MT6771, MT6779, MT6781, MT6783, MT6785, MT6789, MT6833, MT6835, MT6853, MT6855, MT6858, MT6873, MT6875, MT6877, MT6878, MT6879, MT6880, MT6881, MT6883, MT6885, MT6886, MT6889, MT6890, MT6891, MT…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:82a18f67605af4cd",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Boletín de seguridad de Android: diciembre 2026",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-android-diciembre-2026",
+   "published": "2026-12-09T10:52:43Z",
+   "severity": "critical",
+   "summary": "Afecta a: Android 14, 15, 16, 16 QPR2, 17 y 17 QPR2, según el componente, con nivel de parche anterior al 5 de diciembre de 2026. Componentes Framework y System, controladores Arm Mali e Imagination PowerVR y componentes de código cerrado de Qualcomm. — Google ha publicado 21 vulnerabilidades en el boletín de Android de diciembre, 3 de severidad crítica y 18 altas según la clasificación de Androi…",
+   "cves": [],
+   "tags": [
+    "Android"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:9bcf5abe5e6d835f",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Omisión de autenticación en TeamCity On-Premises de JetBrains",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-teamcity-premises-de-jetbrains",
+   "published": "2026-12-09T10:47:20Z",
+   "severity": "critical",
+   "summary": "Afecta a: TeamCity On-Premises en las ramas anteriores a 2026.1, en 2026.1 antes de 2026.1.7 y en 2026.2 antes de 2026.2.3. JetBrains ya ha protegido TeamCity Cloud. Sus clientes no tienen que intervenir. — Jiawei Guo ha informado sobre 1 vulnerabilidad de severidad crítica en el registro de agentes de TeamCity On-Premises. Un atacante sin autenticar con acceso al servidor por HTTP o HTTPS podría…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:6149474b75774811",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Ejecución remota de código en productos de TeamViewer",
+   "url": "https://www.incibe.es/empresas/avisos/ejecucion-remota-de-codigo-en-productos-de-teamviewer",
+   "published": "2026-12-09T10:11:44Z",
+   "severity": "critical",
+   "summary": "Afecta a: Clientes de TeamViewer Remote, Tensor y ONE anteriores a la versión corregida de cada rama. TeamViewer DEX, Frontline y Engage no están afectados. Ordenadores. Full Client, Host y QuickSupport en Windows, macOS y Linux, Portable en Windows y cliente para Windows ARM, anteriores a 15.84.7 en la rama actual. Móviles. QuickSupport anterior a 15.84.325 en Android o 15.84.419 en iOS. Host an…",
+   "cves": [],
+   "tags": [
+    "Android",
+    "Apple",
+    "TeamViewer"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:bcfc9ae9c4c1cafc",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en WhatsUp Gold de Progress",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-whatsup-gold-de-progress",
+   "published": "2026-12-09T10:04:46Z",
+   "severity": "critical",
+   "summary": "Afecta a: WhatsUp Gold anterior a 26.1.0. El fallo de caducidad de sesiones afecta a las versiones desde 24.0.3 hasta las anteriores a 26.1.0. — Shinya Murakami y Dany Bach han informado sobre 2 de las 15 vulnerabilidades publicadas por Progress en WhatsUp Gold, 1 de severidad crítica, 12 altas y 2 medias. Un atacante podría ejecutar código sin autenticarse, consultar o modificar datos sin autori…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:4d4abcb7618e8e57",
    "source_id": "incibe-cert",
@@ -232,53 +347,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-cert:946c47e30798fac9",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Escritura fuera de límites en Hyprland de hyprwm",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-fuera-de-limites-en-hyprland-de-hyprwm",
-   "published": "2026-12-04T09:34:16Z",
-   "severity": "high",
-   "summary": "Afecta a: Hyprland para Linux, versiones 0.56.0 a 0.56.2, ambas incluidas. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Hyprland de hyprwm, un compositor Wayland para Linux. La vulnerabilidad ha sido descubierta por Ismail Abjij Alazhari. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:da13546b4aea8932",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de Mitel",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-0",
-   "published": "2026-12-04T08:36:04Z",
-   "severity": "medium",
-   "summary": "Afecta a: MiCollab, versión 10.3 (10.3.0.18) y anteriores. MiVoice Business Solution Virtual Instance (MiVB SVI), versión R2.1.0.9-2 y anteriores. La evaluación de Mitel abarca las versiones con soporte del fabricante. — Mitel ha confirmado la explotación activa de vulnerabilidades en MiCollab y MiVoice Business Solution Virtual Instance (MiVB SVI) y califica la severidad global del aviso como cr…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:57ad42a1bb767d3f",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Central Management System de Synology",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-central-management-system-de-synology",
-   "published": "2026-12-04T08:36:03Z",
-   "severity": "critical",
-   "summary": "Afecta a: Central Management System para DSM 7.4, 7.3 y 7.2, versiones del paquete anteriores a la 3.2.1-1259. Central Management System para DSM 7.1, versiones del paquete anteriores a la 3.1.2-1025. Central Management System para DSM 6.2, versiones del paquete anteriores a la 2.1.5-0744. — Synology ha publicado 8 vulnerabilidades en el paquete Central Management System de DiskStation Manager (D…",
-   "cves": [],
-   "tags": [
-    "Synology"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "cisa-kev:CVE-2026-139934",
    "source_id": "cisa-kev",
    "source": "CISA KEV · Explotadas activamente",
@@ -334,53 +402,6 @@
    ],
    "pyme": false,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:a31d15f9a58142c7",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Cross-Site Scripting (XSS) almacenado en GoAnywhere MFT de Fortra",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-xss-almacenado-en-goanywhere-mft-de-fortra",
-   "published": "2026-12-03T10:40:02Z",
-   "severity": "critical",
-   "summary": "Afecta a: GoAnywhere MFT, versiones anteriores a la 7.10.3. El componente afectado es Recent Web User Logins , que muestra los accesos web recientes en el panel de administración. — xtromera, de Zerosploit, ha informado a Fortra sobre 1 vulnerabilidad de severidad crítica en GoAnywhere MFT, descubierta por ZeyadZonkorany y 0xkalawy, del mismo equipo. Un atacante remoto sin autenticar podría intro…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:eedc4968b5376d34",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Endpoint Security de WatchGuard",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-endpoint-security-de-watchguard",
-   "published": "2026-12-03T10:40:01Z",
-   "severity": "critical",
-   "summary": "Afecta a: WatchGuard Endpoint Security para Windows, versiones anteriores a la 8.00.26.00013. — WatchGuard ha publicado 7 vulnerabilidades de severidad crítica en Endpoint Security para Windows. Un atacante remoto sin autenticar podría ejecutar código o provocar la caída del controlador que inspecciona el tráfico de correo POP3. Otros fallos podrían interrumpir el análisis de contenido, alterar l…",
-   "cves": [],
-   "tags": [
-    "WatchGuard"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:c11659800a2d7f65",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades de XSS en la aplicación web de GVET",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gvet",
-   "published": "2026-12-03T08:41:32Z",
-   "severity": "medium",
-   "summary": "Afecta a: Aplicación web de GVET. Las versiones afectadas están pendientes de identificar. — INCIBE ha coordinado la publicación de 5 vulnerabilidades de severidad media en GVET, una aplicación web de gestión para clínicas y hospitales veterinarios. Las vulnerabilidades han sido descubiertas por David Padilla Alvarado. A estas vulnerabilidades se les han asignado los siguientes códigos, puntuacio…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -2632,7 +2653,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 599,
+   "latency_ms": 414,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2644,7 +2665,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 965,
+   "latency_ms": 677,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2656,7 +2677,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 478,
+   "latency_ms": 270,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2668,7 +2689,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1118,
+   "latency_ms": 806,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2680,7 +2701,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 90,
+   "latency_ms": 61,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2692,7 +2713,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 197,
+   "latency_ms": 473,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2704,7 +2725,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 346,
+   "latency_ms": 264,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2716,7 +2737,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 512,
+   "latency_ms": 502,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2728,7 +2749,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1259,
+   "latency_ms": 881,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2740,7 +2761,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 481,
+   "latency_ms": 523,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2752,7 +2773,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1005,
+   "latency_ms": 832,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2764,7 +2785,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1022,
+   "latency_ms": 302,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2776,7 +2797,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 529,
+   "latency_ms": 489,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2788,7 +2809,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 90,
+   "latency_ms": 70,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2800,7 +2821,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 112,
+   "latency_ms": 124,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2812,7 +2833,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 70,
+   "latency_ms": 116,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2824,7 +2845,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 202,
+   "latency_ms": 133,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2836,7 +2857,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 692,
+   "latency_ms": 486,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2848,7 +2869,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1241,
+   "latency_ms": 637,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2860,7 +2881,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 577,
+   "latency_ms": 252,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2872,7 +2893,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 682,
+   "latency_ms": 403,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2884,7 +2905,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1599,
+   "latency_ms": 1136,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -4343,30 +4364,6 @@
    "components": []
   },
   {
-   "id": "sepe@2026-12-02T11:38:18Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-02T11:38:18Z",
-   "end": "2026-12-02T12:08:23Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "arsys-web@2026-12-02T11:38:18Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-02T11:38:18Z",
-   "end": "2026-12-02T12:08:23Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "eset@2026-12-01T07:07:44Z",
    "svc": "eset",
    "name": "ESET",
@@ -4469,5 +4466,5 @@
    "components": []
   }
  ],
- "fingerprint": "b7970d0b80c02803c419163ad9535848e0ec9634d593181de15b3215a46c5491"
+ "fingerprint": "8c66c97f1ce7da7d82630a911f0e1a42152b26596d38b4532301d1c09a699736"
 }
