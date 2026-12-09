@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T15:09:23Z",
+ "generated_at": "2026-12-09T15:37:56Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,8 +90,8 @@
   "alerts_critical_24h": 12,
   "alerts_critical_7d": 15,
   "kev_7d": 5,
-  "services_down": 2,
-  "services_degraded": 4,
+  "services_down": 1,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1731,83 +1731,6 @@
    "incidents": []
   },
   {
-   "id": "ovhcloud",
-   "name": "OVHcloud",
-   "group": "VPS, hosting y servidores",
-   "url": "https://web-cloud.status-ovhcloud.com",
-   "status": "partial_outage",
-   "description": "Afectado: Hosting web, Correo, Dedicados",
-   "components": [
-    {
-     "name": "Hosting web",
-     "status": "partial_outage",
-     "detail": "23 de 41 componente(s) con incidencias"
-    },
-    {
-     "name": "Correo",
-     "status": "degraded",
-     "detail": "2 de 12 componente(s) con incidencias"
-    },
-    {
-     "name": "DNS",
-     "status": "operational",
-     "detail": "34 componente(s) operativo(s)"
-    },
-    {
-     "name": "Dominios",
-     "status": "operational",
-     "detail": "5 componente(s) operativo(s)"
-    },
-    {
-     "name": "VPS",
-     "status": "operational",
-     "detail": "105 componente(s) operativo(s)"
-    },
-    {
-     "name": "Dedicados",
-     "status": "degraded",
-     "detail": "1 de 48 componente(s) con incidencias"
-    },
-    {
-     "name": "Backbone",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "[Global][Collaborative Solutions] - MX Plan incident notification",
-     "status": "investigating",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/yrghqzvplyhl"
-    },
-    {
-     "title": "[Global][Web Hosting] - All Clusters incident notification",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/xn8gdsby87zk"
-    },
-    {
-     "title": "[GRA][Web Hosting] - Cluster120/Filerz12 incident notification",
-     "status": "monitoring",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/kgcpf0bm8xv9"
-    },
-    {
-     "title": "[RBX4][Dedicated Servers] - Rows 54B/53B/52B/51B Incident Notification",
-     "status": "investigating",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/q8vsq9h01v4s"
-    },
-    {
-     "title": "[Mumbai][Network] - Backbone maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/n41hmk1hpzh6"
-    }
-   ]
-  },
-  {
    "id": "scaleway",
    "name": "Scaleway",
    "group": "VPS, hosting y servidores",
@@ -1892,6 +1815,39 @@
    ]
   },
   {
+   "id": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.ionos.cloud",
+   "status": "degraded",
+   "description": "Afectado: Logroño (ES/VIT), Frankfurt (DE/FRA)",
+   "components": [
+    {
+     "name": "Logroño (ES/VIT)",
+     "status": "degraded",
+     "detail": "1 de 10 componente(s) con incidencias"
+    },
+    {
+     "name": "Frankfurt (DE/FRA)",
+     "status": "degraded",
+     "detail": "2 de 20 componente(s) con incidencias"
+    },
+    {
+     "name": "API y panel",
+     "status": "operational",
+     "detail": "5 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "MK8s: Control Plane Service Degradation",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://stspg.io/pdgpfcn0z848"
+    }
+   ]
+  },
+  {
    "id": "arsys",
    "name": "Arsys",
    "group": "VPS, hosting y servidores",
@@ -1902,8 +1858,18 @@
    "incidents": []
   },
   {
-   "id": "ionos-cloud",
-   "name": "IONOS Cloud (IaaS)",
+   "id": "cpanel",
+   "name": "cPanel (servicios de licencia)",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "ovhcloud",
+   "name": "OVHcloud",
    "group": "VPS, hosting y servidores",
    "url": null,
    "status": "unknown",
@@ -1948,32 +1914,6 @@
      "name": "Frankfurt",
      "status": "operational",
      "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "cpanel",
-   "name": "cPanel (servicios de licencia)",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.cpanel.net",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Verificación de licencias",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Actualizaciones",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Manage2 / SSO",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2204,16 +2144,6 @@
    "incidents": []
   },
   {
-   "id": "eset",
-   "name": "ESET",
-   "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2264,6 +2194,56 @@
     }
    ],
    "incidents": []
+  },
+  {
+   "id": "eset",
+   "name": "ESET",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.eset.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "ESET PROTECT (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "ESET Inspect (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "LiveGrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Business Account / Hub",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[ESET Inspect] planned maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/9zhq724tv4q6"
+    },
+    {
+     "title": "[ESET Business Account, ESET MSP Administrator, ESET PROTECT Hub]",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/4wcp4kq7yb9m"
+    },
+    {
+     "title": "[ESET Business Account, ESET MSP Administrator, ESET PROTECT Hub] planned maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/hht3548y7sz1"
+    }
+   ]
   },
   {
    "id": "forticloud",
@@ -2559,7 +2539,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 648,
+   "latency_ms": 391,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2571,7 +2551,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1128,
+   "latency_ms": 655,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2583,7 +2563,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 764,
+   "latency_ms": 226,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2595,7 +2575,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 735,
+   "latency_ms": 769,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2607,7 +2587,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 64,
+   "latency_ms": 45,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2619,7 +2599,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 808,
+   "latency_ms": 419,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2631,7 +2611,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 401,
+   "latency_ms": 210,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2643,7 +2623,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 564,
+   "latency_ms": 356,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2655,7 +2635,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1479,
+   "latency_ms": 883,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2667,7 +2647,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 702,
+   "latency_ms": 404,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2679,7 +2659,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1090,
+   "latency_ms": 523,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2691,7 +2671,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 574,
+   "latency_ms": 394,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2703,7 +2683,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 637,
+   "latency_ms": 180,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2715,7 +2695,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 153,
+   "latency_ms": 231,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2727,7 +2707,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 158,
+   "latency_ms": 78,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2739,7 +2719,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 77,
+   "latency_ms": 76,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2751,7 +2731,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 117,
+   "latency_ms": 128,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2763,7 +2743,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 776,
+   "latency_ms": 635,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2775,7 +2755,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1444,
+   "latency_ms": 670,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2787,7 +2767,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 445,
+   "latency_ms": 279,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2799,7 +2779,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 821,
+   "latency_ms": 436,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2811,7 +2791,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1126,
+   "latency_ms": 1142,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -2958,27 +2938,27 @@
    "name": "Estado Arsys",
    "ok": false,
    "error": "ReadTimeout: HTTPSConnectionPool(host='www.arsys-status.es', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
+   "fails": 2,
    "failing_since": "2026-12-09T15:09:23Z",
    "transient": true
   },
   {
    "id": "ovhcloud",
    "name": "Estado OVHcloud",
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='network.status-ovhcloud.com', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-09T15:37:56Z",
+   "transient": true
+  },
+  {
+   "id": "ionos-cloud",
+   "name": "Estado IONOS Cloud (IaaS)",
    "ok": true,
    "error": null,
    "fails": 0,
    "failing_since": null,
    "transient": false
-  },
-  {
-   "id": "ionos-cloud",
-   "name": "Estado IONOS Cloud (IaaS)",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='status.ionos.cloud', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
-   "failing_since": "2026-12-09T15:09:23Z",
-   "transient": true
   },
   {
    "id": "upcloud",
@@ -3021,18 +3001,18 @@
    "name": "Estado Sered",
    "ok": false,
    "error": "ReadTimeout: HTTPSConnectionPool(host='status.sered.net', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
+   "fails": 2,
    "failing_since": "2026-12-09T15:09:23Z",
    "transient": true
   },
   {
    "id": "cpanel",
    "name": "Estado cPanel (servicios de licencia)",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.cpanel.net', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-09T15:37:56Z",
+   "transient": true
   },
   {
    "id": "forticloud",
@@ -3082,11 +3062,11 @@
   {
    "id": "eset",
    "name": "Estado ESET",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='status.eset.com', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
-   "failing_since": "2026-12-09T15:09:23Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "bitdefender",
@@ -4234,18 +4214,6 @@
    "components": []
   },
   {
-   "id": "google-login@2026-12-02T15:07:43Z",
-   "svc": "google-login",
-   "name": "Google (login)",
-   "kind": "check",
-   "group": "Accesos cloud",
-   "status": "degraded",
-   "start": "2026-12-02T15:07:43Z",
-   "end": "2026-12-02T15:37:49Z",
-   "detail": "Respuesta lenta (6851 ms)",
-   "components": []
-  },
-  {
    "id": "eset@2026-12-01T07:07:44Z",
    "svc": "eset",
    "name": "ESET",
@@ -4348,5 +4316,5 @@
    "components": []
   }
  ],
- "fingerprint": "f8bfbccc56765ff201ee92ce0d099d083c9cb3d191f52cdaa6b35492ead5c38f"
+ "fingerprint": "7984fff6c1d0c17570c7ba3e4e410413ca8b830a0dc32883d2aa8d55c79e31a4"
 }
