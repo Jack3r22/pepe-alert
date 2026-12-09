@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T14:10:11Z",
+ "generated_at": "2026-12-09T14:38:45Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 15,
   "kev_7d": 5,
   "services_down": 2,
-  "services_degraded": 7,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1736,7 +1736,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Dedicados",
+   "description": "Afectado: Hosting web, Correo, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -1745,8 +1745,8 @@
     },
     {
      "name": "Correo",
-     "status": "operational",
-     "detail": "12 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "2 de 12 componente(s) con incidencias"
     },
     {
      "name": "DNS",
@@ -1775,6 +1775,12 @@
     }
    ],
    "incidents": [
+    {
+     "title": "[Global][Collaborative Solutions] - MX Plan incident notification",
+     "status": "investigating",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/yrghqzvplyhl"
+    },
     {
      "title": "[Global][Web Hosting] - All Clusters incident notification",
      "status": "identified",
@@ -2488,29 +2494,6 @@
    "incidents": []
   },
   {
-   "id": "ninjaone",
-   "name": "NinjaOne",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.ninjaone.com",
-   "status": "degraded",
-   "description": "Afectado: Instancia UE",
-   "components": [
-    {
-     "name": "Instancia UE",
-     "status": "degraded",
-     "detail": "1 de 1 componente(s) con incidencias"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "EU - Issues with data availability and automations",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://stspg.io/9jd39922h5yz"
-    }
-   ]
-  },
-  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2530,6 +2513,29 @@
     }
    ],
    "incidents": []
+  },
+  {
+   "id": "ninjaone",
+   "name": "NinjaOne",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.ninjaone.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Instancia UE",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "EU - Issues with data availability and automations",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/9jd39922h5yz"
+    }
+   ]
   },
   {
    "id": "teamviewer",
@@ -2657,7 +2663,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 598,
+   "latency_ms": 396,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2675,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 977,
+   "latency_ms": 680,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2687,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 479,
+   "latency_ms": 497,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2699,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1075,
+   "latency_ms": 786,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2711,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 593,
+   "latency_ms": 93,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2735,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 348,
+   "latency_ms": 221,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2747,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 545,
+   "latency_ms": 519,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2759,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1289,
+   "latency_ms": 872,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2771,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 760,
+   "latency_ms": 525,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2783,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1063,
+   "latency_ms": 686,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2795,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 778,
+   "latency_ms": 222,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2807,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 171,
+   "latency_ms": 152,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2819,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 100,
+   "latency_ms": 122,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2831,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 125,
+   "latency_ms": 63,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2843,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 70,
+   "latency_ms": 59,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2855,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 200,
+   "latency_ms": 127,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2867,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 680,
+   "latency_ms": 483,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2879,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1010,
+   "latency_ms": 642,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2891,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 617,
+   "latency_ms": 329,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2897,7 +2903,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 693,
+   "latency_ms": 451,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2909,7 +2915,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1370,
+   "latency_ms": 1119,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -2919,20 +2925,20 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-09T14:10:11Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-09T14:10:11Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3354,7 +3360,7 @@
    "group": "Acceso remoto y RMM",
    "status": "degraded",
    "start": "2026-12-09T10:37:53Z",
-   "end": null,
+   "end": "2026-12-09T14:38:45Z",
    "detail": "EU - Issues with data availability and automations",
    "components": [
     "Instancia UE"
@@ -4446,5 +4452,5 @@
    "components": []
   }
  ],
- "fingerprint": "13c9f57014774ea6c9633242340e3d1c36ce523064903b176e338b505b615a36"
+ "fingerprint": "08c12cf1782ae9fff9bab20d9483b08eeade3645d0b939aa997f51fc8f2fdd3e"
 }
