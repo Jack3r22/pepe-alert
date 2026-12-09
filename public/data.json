@@ -81,12 +81,12 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T17:38:02Z",
+ "generated_at": "2026-12-09T18:08:06Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 84,
+  "alerts_total": 83,
   "alerts_critical_24h": 14,
   "alerts_critical_7d": 17,
   "kev_7d": 9,
@@ -1631,25 +1631,6 @@
    "pyme": true,
    "kev": false,
    "ransomware": false
-  },
-  {
-   "id": "psirt-cisco:4ec91830cee5b574",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Cisco Meraki Security Hardening Release: October 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
-   "published": "2026-11-09T17:55:54Z",
-   "severity": "critical",
-   "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, engineering teams conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities. These vulnerabilities were found during internal testing and are not known to be actively exploited. To assist customers in patching an…",
-   "cves": [],
-   "tags": [
-    "Cisco",
-    "Meraki",
-    "Teams"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -2022,12 +2003,6 @@
      "status": "identified",
      "impact": "degraded",
      "url": "https://stspg.io/pdgpfcn0z848"
-    },
-    {
-     "title": "Scheduled maintenance – Managed Kubernetes, de/fra",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/68z0vb4p8jj3"
     }
    ]
   },
@@ -2729,7 +2704,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 675,
+   "latency_ms": 848,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2716,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1115,
+   "latency_ms": 1422,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2728,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 307,
+   "latency_ms": 499,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2740,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1154,
+   "latency_ms": 1165,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2752,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 83,
+   "latency_ms": 127,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2764,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 512,
+   "latency_ms": 788,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2776,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 408,
+   "latency_ms": 402,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2788,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 547,
+   "latency_ms": 623,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2800,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1352,
+   "latency_ms": 1623,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2812,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 729,
+   "latency_ms": 647,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2824,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1108,
+   "latency_ms": 1336,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2836,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 458,
+   "latency_ms": 465,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2848,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 479,
+   "latency_ms": 369,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2860,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 129,
+   "latency_ms": 268,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2897,7 +2872,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 132,
+   "latency_ms": 465,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2909,7 +2884,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 124,
+   "latency_ms": 123,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2921,7 +2896,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 151,
+   "latency_ms": 119,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2933,7 +2908,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 750,
+   "latency_ms": 772,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2945,7 +2920,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 929,
+   "latency_ms": 999,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2957,7 +2932,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 359,
+   "latency_ms": 581,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2969,7 +2944,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 803,
+   "latency_ms": 742,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2981,7 +2956,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1091,
+   "latency_ms": 1263,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -4506,5 +4481,5 @@
    "components": []
   }
  ],
- "fingerprint": "22948d8f9485a59a5c8542dcc9ec1a87ff2724b696321379c306e8e0815bfad4"
+ "fingerprint": "9ba8e32eaf658b463a72a0e970f4d9600ae16589bc585b65cb7514195736ec09"
 }
