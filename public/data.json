@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T07:37:47Z",
+ "generated_at": "2026-12-09T08:07:40Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,8 +90,8 @@
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 9,
   "kev_7d": 5,
-  "services_down": 2,
-  "services_degraded": 7,
+  "services_down": 1,
+  "services_degraded": 8,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1704,23 +1704,6 @@
    "incidents": []
   },
   {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "partial_outage",
-   "description": "1 incidencia(s) abierta(s)",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Fault report for UPS systems in NBG1-DC2",
-     "status": "act. 07/12 09:00",
-     "impact": "partial_outage",
-     "url": "https://status.hetzner.com/incident/1191747f-9db3-401b-959d-5420c4630a56"
-    }
-   ]
-  },
-  {
    "id": "ovhcloud",
    "name": "OVHcloud",
    "group": "VPS, hosting y servidores",
@@ -1871,6 +1854,67 @@
    ]
   },
   {
+   "id": "scaleway",
+   "name": "Scaleway",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.scaleway.com",
+   "status": "maintenance",
+   "description": "Afectado: Ámsterdam (nl-ams)",
+   "components": [
+    {
+     "name": "Instancias",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "París (fr-par)",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Ámsterdam (nl-ams)",
+     "status": "maintenance",
+     "detail": "3 de 3 componente(s) con incidencias"
+    },
+    {
+     "name": "Dedibox",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Web Hosting",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[DC2] Public switch down in room S101, rack K31",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/pdhjk44w6rkv"
+    },
+    {
+     "title": "[MAILS] Email deliverability degradation due to UCEPROTECT Level 2 and Level 3 listings",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/m3f9hqjk9yzt"
+    },
+    {
+     "title": "[DC3] Two Public Switch down in room S44 rack C11 & C12",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/b8gt4p45tw18"
+    },
+    {
+     "title": "[NL-AMS] Maintenance on Managed DB for PostgreSQL instances",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/ryf3hvtdzslx"
+    }
+   ]
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -1956,6 +2000,16 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
    "incidents": []
   },
   {
@@ -2059,61 +2113,6 @@
    "description": "Sin incidencias abiertas",
    "components": [],
    "incidents": []
-  },
-  {
-   "id": "scaleway",
-   "name": "Scaleway",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.scaleway.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Instancias",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "París (fr-par)",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "Ámsterdam (nl-ams)",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "Dedibox",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "Web Hosting",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "[DC2] Public switch down in room S101, rack K31",
-     "status": "investigating",
-     "impact": "degraded",
-     "url": "https://stspg.io/pdhjk44w6rkv"
-    },
-    {
-     "title": "[MAILS] Email deliverability degradation due to UCEPROTECT Level 2 and Level 3 listings",
-     "status": "investigating",
-     "impact": "degraded",
-     "url": "https://stspg.io/m3f9hqjk9yzt"
-    },
-    {
-     "title": "[DC3] Two Public Switch down in room S44 rack C11 & C12",
-     "status": "investigating",
-     "impact": "degraded",
-     "url": "https://stspg.io/b8gt4p45tw18"
-    }
-   ]
   },
   {
    "id": "sered",
@@ -2612,7 +2611,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 441,
+   "latency_ms": 522,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2624,7 +2623,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 723,
+   "latency_ms": 965,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2636,7 +2635,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 429,
+   "latency_ms": 573,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2648,7 +2647,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 426,
+   "latency_ms": 1016,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2660,7 +2659,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 26,
+   "latency_ms": 160,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2672,7 +2671,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 68,
+   "latency_ms": 624,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2684,7 +2683,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 240,
+   "latency_ms": 277,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2696,7 +2695,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 386,
+   "latency_ms": 564,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2708,7 +2707,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 976,
+   "latency_ms": 1129,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +2719,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 622,
+   "latency_ms": 701,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +2731,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 827,
+   "latency_ms": 978,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2743,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 281,
+   "latency_ms": 429,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2755,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 538,
+   "latency_ms": 233,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2767,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 159,
+   "latency_ms": 113,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2779,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 82,
+   "latency_ms": 61,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2791,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 108,
+   "latency_ms": 111,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2803,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 95,
+   "latency_ms": 184,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2816,7 +2815,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 656,
+   "latency_ms": 577,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2827,8 +2826,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 202,
-   "latency_ms": 697,
+   "http_code": 200,
+   "latency_ms": 807,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2840,7 +2839,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 242,
+   "latency_ms": 410,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2851,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 754,
+   "latency_ms": 635,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2863,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1031,
+   "latency_ms": 951,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3288,6 +3287,20 @@
  ],
  "history": [
   {
+   "id": "scaleway@2026-12-09T08:07:40Z",
+   "svc": "scaleway",
+   "name": "Scaleway",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-09T08:07:40Z",
+   "end": null,
+   "detail": "[DC2] Public switch down in room S101, rack K31",
+   "components": [
+    "Ámsterdam (nl-ams)"
+   ]
+  },
+  {
    "id": "arsys-web@2026-12-09T07:07:50Z",
    "svc": "arsys-web",
    "name": "Arsys · Web",
@@ -3618,7 +3631,7 @@
    "group": "VPS, hosting y servidores",
    "status": "partial_outage",
    "start": "2026-12-07T08:10:07Z",
-   "end": null,
+   "end": "2026-12-09T08:07:40Z",
    "detail": "Fault report for UPS systems in NBG1-DC2",
    "components": []
   },
@@ -4380,5 +4393,5 @@
    "components": []
   }
  ],
- "fingerprint": "f504ccd544eda4825079a7ad9fa64fdc1885c16f3054afd2c8827e351fde2f95"
+ "fingerprint": "576066b144307245616467e5a1a154df1c5a76dc1aafabc3ac70dd2397e88e46"
 }
