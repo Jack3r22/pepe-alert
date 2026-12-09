@@ -81,22 +81,58 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T22:08:31Z",
+ "generated_at": "2026-12-09T22:37:51Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 84,
-  "alerts_critical_24h": 14,
-  "alerts_critical_7d": 17,
+  "alerts_total": 89,
+  "alerts_critical_24h": 18,
+  "alerts_critical_7d": 21,
   "kev_7d": 11,
   "services_down": 2,
-  "services_degraded": 8,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-paloalto:770ff4cd3f6860d6",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "published": "2026-12-09T22:20:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:c0c9c279869ba28f",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "published": "2026-12-09T22:20:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:e572b77a1e23de29",
    "source_id": "incibe-cert",
@@ -279,6 +315,70 @@
     "Office/M365"
    ],
    "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-fortinet:1969382d56812dda",
+   "source_id": "psirt-fortinet",
+   "source": "Fortinet PSIRT",
+   "title": "FortiManager, FortiAnalyzer: Authentication bypass in administrative interface",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+   "published": "2026-12-09T07:00:00Z",
+   "severity": "critical",
+   "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added…",
+   "cves": [],
+   "tags": [
+    "Fortinet"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-fortinet:eeb118b4b495e841",
+   "source_id": "psirt-fortinet",
+   "source": "Fortinet PSIRT",
+   "title": "FortiManager, FortiAnalyzer: Improper limitation of a pathname to a restricted directory in clusterd",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+   "published": "2026-12-09T07:00:00Z",
+   "severity": "critical",
+   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory [CWE-22] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud may allow an unauthenticated attacker to execute arbitrary code or commands via specially crafted packets. Revised on 2026-12-09 00:00:00",
+   "cves": [],
+   "tags": [
+    "Fortinet"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-fortinet:6ab77489b873deda",
+   "source_id": "psirt-fortinet",
+   "source": "Fortinet PSIRT",
+   "title": "Path confusion vulnerability in GUI",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+   "published": "2026-12-09T07:00:00Z",
+   "severity": "critical",
+   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-fortinet:bf9def9fade14178",
+   "source_id": "psirt-fortinet",
+   "source": "Fortinet PSIRT",
+   "title": "Weak password recovery mechanism for forgotten password",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+   "published": "2026-12-09T07:00:00Z",
+   "severity": "critical",
+   "summary": "CVSSv3 Score: 9.1 A Weak Password Recovery Mechanism for Forgotten Password [CWE-640] vulnerability may allow an unauthenticated attacker to gain unauthorized access to user accounts. Revised on 2026-12-09 00:00:00",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1516,23 +1616,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-fortinet:d88fbddcf2c8a7fa",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiMail: Improper neutralization of special elements used in an SQL command",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-216",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.4 An Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability [CWE-89] in FortiMail may allow an unauthenticated attacker to execute unauthorized code or commands via crafted requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "cisa-kev:CVE-2026-124194",
    "source_id": "cisa-kev",
    "source": "CISA KEV · Explotadas activamente",
@@ -2543,35 +2626,6 @@
    "incidents": []
   },
   {
-   "id": "ninjaone",
-   "name": "NinjaOne",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.ninjaone.com",
-   "status": "maintenance",
-   "description": "Afectado: Instancia UE",
-   "components": [
-    {
-     "name": "Instancia UE",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "EU - Issues with data availability and automations",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://stspg.io/9jd39922h5yz"
-    },
-    {
-     "title": "Release v16.0.20 - EU",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/r8gpyk9lyf6t"
-    }
-   ]
-  },
-  {
    "id": "teamviewer",
    "name": "TeamViewer",
    "group": "Acceso remoto y RMM",
@@ -2630,6 +2684,29 @@
     }
    ],
    "incidents": []
+  },
+  {
+   "id": "ninjaone",
+   "name": "NinjaOne",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.ninjaone.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Instancia UE",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Release v16.0.20 - EU",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/r8gpyk9lyf6t"
+    }
+   ]
   },
   {
    "id": "slack",
@@ -2730,7 +2807,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 583,
+   "latency_ms": 880,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2742,7 +2819,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 823,
+   "latency_ms": 1458,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2754,7 +2831,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 197,
+   "latency_ms": 664,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2766,7 +2843,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1073,
+   "latency_ms": 786,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2778,7 +2855,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 268,
+   "latency_ms": 87,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2790,7 +2867,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 804,
+   "latency_ms": 867,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2879,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 323,
+   "latency_ms": 441,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2814,7 +2891,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 556,
+   "latency_ms": 610,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2826,7 +2903,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1189,
+   "latency_ms": 1577,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2838,7 +2915,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 551,
+   "latency_ms": 810,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2850,7 +2927,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 916,
+   "latency_ms": 1327,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2862,7 +2939,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 310,
+   "latency_ms": 786,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2874,7 +2951,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 119,
+   "latency_ms": 461,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2886,7 +2963,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 117,
+   "latency_ms": 235,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2898,7 +2975,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 260,
+   "latency_ms": 328,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2910,7 +2987,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 154,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2922,7 +2999,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 220,
+   "latency_ms": 112,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2934,7 +3011,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 567,
+   "latency_ms": 768,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2946,7 +3023,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 918,
+   "latency_ms": 945,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2958,7 +3035,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 560,
+   "latency_ms": 373,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2970,7 +3047,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 634,
+   "latency_ms": 852,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2982,7 +3059,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1276,
+   "latency_ms": 1077,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3466,7 +3543,7 @@
    "group": "Acceso remoto y RMM",
    "status": "maintenance",
    "start": "2026-12-09T20:07:39Z",
-   "end": null,
+   "end": "2026-12-09T22:37:51Z",
    "detail": "EU - Issues with data availability and automations",
    "components": [
     "Instancia UE"
@@ -4562,5 +4639,5 @@
    "components": []
   }
  ],
- "fingerprint": "d0c9bfcaf075aa942efe4e13e95e979a0a71dbe14a79e640aac2010f034bbb74"
+ "fingerprint": "2f99f3cf0d996cfdb0619a131f0e78356545d6019b47dc0bd8b9f1b754fe8eef"
 }
