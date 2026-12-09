@@ -81,22 +81,77 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T11:08:38Z",
+ "generated_at": "2026-12-09T11:37:43Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 79,
-  "alerts_critical_24h": 1,
-  "alerts_critical_7d": 7,
+  "alerts_critical_24h": 4,
+  "alerts_critical_7d": 10,
   "kev_7d": 5,
   "services_down": 2,
-  "services_degraded": 8,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:4d4abcb7618e8e57",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de WatchGuard",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-watchguard",
+   "published": "2026-12-09T10:01:15Z",
+   "severity": "critical",
+   "summary": "Afecta a: Fireware OS desde 2025.1 hasta versiones anteriores a 2026.5 y desde 12.0 hasta versiones anteriores a 12.12.5 en los equipos de las ramas generales. Firebox T15 y T35 con Fireware OS desde 12.0 y anterior a 12.5.23. Para CVE-2026-129183, el fabricante incluye todas las versiones desde 12.0 en estos modelos cuando se usa administración centralizada. WatchGuard System Manager desde 12.0…",
+   "cves": [
+    "CVE-2026-129183"
+   ],
+   "tags": [
+    "WatchGuard"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:84e6c7873398b787",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de SAP",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-sap",
+   "published": "2026-12-09T09:54:36Z",
+   "severity": "critical",
+   "summary": "Afecta a: Productos y versiones indicados en las notas de diciembre, agrupados por componente. SAP Commerce Cloud (yForms) (COM_CLOUD 2211-JDK21). SAP BTP Kyma Runtime (API Gateway) (<= 3.12.1). S4CRM (S4CRM 204, 205, 206, S4CEXT 107, 108, 109, BBPCRM 713, 714). SEEBURGER BIS (bundled with SAP Global Trade Services) (SEEBISGTS 6.7). SAP Cloud SDK for JavaScript (>=1.41.0 <4.9.2). SAP HANA (networ…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:e2c6afd266425120",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de Microsoft",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-microsoft-0",
+   "published": "2026-12-09T09:48:38Z",
+   "severity": "critical",
+   "summary": "Afecta a: Azure API Management Classic en los niveles Developer, Basic, Standard y Premium. Los niveles v2 y Consumption quedan fuera del alcance de CVE-2026-139934. Exchange Server Subscription Edition con Outlook en la web y las versiones de Exchange Server y Exchange Online que figuran en las fichas correspondientes. Aplicaciones ASP.NET que permiten la compilación dinámica en .NET Framework 3…",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "tags": [
+    "Exchange",
+    "Microsoft",
+    "Office/M365"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:efc022e1fe4f699e",
    "source_id": "incibe-cert",
@@ -369,38 +424,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-cert:3730865c96ed05d2",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en PowerISO de PowerISO Computing",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-poweriso-de-poweriso-computing",
-   "published": "2026-12-02T09:46:17Z",
-   "severity": "high",
-   "summary": "Afecta a: PowerISO para Windows, controlador de modo kernel scdemu.sys. — INCIBE ha coordinado la publicación de 4 vulnerabilidades en PowerISO de PowerISO Computing, una aplicación para gestionar imágenes de disco. Una vulnerabilidad tiene severidad alta y tres tienen severidad media. Las vulnerabilidades han sido descubiertas por Antonio Requena. A continuación se indican los identificadores, l…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:662407fbb7210bb3",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Networking Central On-Premises de HPE",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-networking-central-premises-de-hpe",
-   "published": "2026-12-02T09:19:37Z",
-   "severity": "critical",
-   "summary": "Afecta a: HPE Networking Central On-Premises (COP) 2.5.8.12 y versiones anteriores. HPE recomienda migrar las instalaciones que hayan superado su periodo de soporte a una versión mantenida. — HPE Networking ha informado sobre 21 vulnerabilidades en Central On-Premises, 12 de severidad crítica, 8 altas y 1 media. Su explotación podría permitir a un atacante sin autenticar obtener el control admini…",
-   "cves": [],
-   "tags": [
-    "Hardware"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "incibe-empresas:2cd7d16c48b13774",
    "source_id": "incibe-empresas",
    "source": "INCIBE · Avisos para empresas",
@@ -448,23 +471,6 @@
    ],
    "tags": [
     "Cisco"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:4c964881ff7576a6",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Desbordamiento de búfer en productos de HPE",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-hpe",
-   "published": "2026-12-01T09:55:00Z",
-   "severity": "critical",
-   "summary": "Afecta a: Están afectados los siguientes equipos HPE con una versión de BIOS anterior a la indicada para su modelo. Gen12 y equipos asociados: v2.00_11-13-2026 — ProLiant Compute Gen12 DL320, DL340, DL360, DL380, DL380a, DL580, EL220, EL240 y ML350. También ProLiant Compute XD230, Synergy 480 Gen12 Compute Module y Alletra Storage Server 4210. v1.66_11-13-2026 — ProLiant Compute DL325 Gen12 y DL3…",
-   "cves": [],
-   "tags": [
-    "Hardware"
    ],
    "pyme": true,
    "kev": false,
@@ -2231,49 +2237,6 @@
    "incidents": []
   },
   {
-   "id": "paloalto",
-   "name": "Palo Alto Networks (cloud)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.paloaltonetworks.com",
-   "status": "maintenance",
-   "description": "Afectado: WildFire UE",
-   "components": [
-    {
-     "name": "Prisma Access",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Strata Cloud Manager",
-     "status": "operational",
-     "detail": "20 componente(s) operativo(s)"
-    },
-    {
-     "name": "Content Updates",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "WildFire UE",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
-    },
-    {
-     "name": "URL Filtering / DNS Security",
-     "status": "operational",
-     "detail": "29 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "WildFire EU Cloud Service Scheduled Maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/mb99l544sz54"
-    }
-   ]
-  },
-  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2383,6 +2346,42 @@
    "status": "operational",
    "description": "All Systems Operational",
    "components": [],
+   "incidents": []
+  },
+  {
+   "id": "paloalto",
+   "name": "Palo Alto Networks (cloud)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.paloaltonetworks.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Prisma Access",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Strata Cloud Manager",
+     "status": "operational",
+     "detail": "20 componente(s) operativo(s)"
+    },
+    {
+     "name": "Content Updates",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "WildFire UE",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "URL Filtering / DNS Security",
+     "status": "operational",
+     "detail": "29 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
@@ -2633,7 +2632,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 406,
+   "latency_ms": 599,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2645,7 +2644,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 576,
+   "latency_ms": 965,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2656,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 475,
+   "latency_ms": 478,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2668,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 920,
+   "latency_ms": 1118,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2680,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 183,
+   "latency_ms": 90,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2692,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 289,
+   "latency_ms": 197,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2704,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 218,
+   "latency_ms": 346,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2716,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 358,
+   "latency_ms": 512,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2728,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 877,
+   "latency_ms": 1259,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2740,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 523,
+   "latency_ms": 481,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2752,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 704,
+   "latency_ms": 1005,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2764,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 212,
+   "latency_ms": 1022,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2776,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 202,
+   "latency_ms": 529,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2788,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 221,
+   "latency_ms": 90,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2800,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 112,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2812,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 70,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2824,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 194,
+   "latency_ms": 202,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2836,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 472,
+   "latency_ms": 692,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2848,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 691,
+   "latency_ms": 1241,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2860,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 377,
+   "latency_ms": 577,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2872,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 427,
+   "latency_ms": 682,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2884,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1088,
+   "latency_ms": 1599,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3316,7 +3315,7 @@
    "group": "Perímetro, red y seguridad",
    "status": "maintenance",
    "start": "2026-12-09T10:37:53Z",
-   "end": null,
+   "end": "2026-12-09T11:37:43Z",
    "detail": "WildFire EU Cloud Service Scheduled Maintenance",
    "components": [
     "WildFire UE"
@@ -4470,5 +4469,5 @@
    "components": []
   }
  ],
- "fingerprint": "52652a3ac8a6272c94761897fbfeea0eea5f8982d47a18336916c6552c6e7bf4"
+ "fingerprint": "b7970d0b80c02803c419163ad9535848e0ec9634d593181de15b3215a46c5491"
 }
