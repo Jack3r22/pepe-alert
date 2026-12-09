@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T20:07:39Z",
+ "generated_at": "2026-12-09T20:37:47Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 83,
-  "alerts_critical_24h": 13,
-  "alerts_critical_7d": 16,
-  "kev_7d": 9,
+  "alerts_total": 85,
+  "alerts_critical_24h": 14,
+  "alerts_critical_7d": 17,
+  "kev_7d": 11,
   "services_down": 2,
-  "services_degraded": 8,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -280,6 +280,45 @@
    ],
    "pyme": true,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-23871",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Meta Platforms WhatsApp: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+   "published": "2026-12-09T00:00:00Z",
+   "severity": "high",
+   "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance…",
+   "cves": [
+    "CVE-2026-23871"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-52910",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Linux Kernel: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+   "published": "2026-12-09T00:00:00Z",
+   "severity": "critical",
+   "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. Acción requerida: Apply mi…",
+   "cves": [
+    "CVE-2026-52910"
+   ],
+   "tags": [
+    "Explotada",
+    "Linux"
+   ],
+   "pyme": true,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -2001,29 +2040,6 @@
    ]
   },
   {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "maintenance",
-   "description": "2 incidencia(s) abierta(s)",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Hetzner Accounts routine maintenance work",
-     "status": "act. 09/12 21:00",
-     "impact": "maintenance",
-     "url": "https://status.hetzner.com/incident/5741c508-37e5-4a7f-9f06-290607bf0e54"
-    },
-    {
-     "title": "Robot routine maintenance work",
-     "status": "act. 09/12 21:00",
-     "impact": "maintenance",
-     "url": "https://status.hetzner.com/incident/fe7fd1d9-6c90-453b-ada1-9c1c15adba32"
-    }
-   ]
-  },
-  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2109,6 +2125,16 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
    "incidents": []
   },
   {
@@ -2717,7 +2743,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 571,
+   "latency_ms": 553,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2755,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 776,
+   "latency_ms": 931,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2767,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 992,
+   "latency_ms": 896,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2779,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 659,
+   "latency_ms": 923,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2791,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 507,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2803,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 590,
+   "latency_ms": 661,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2815,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 296,
+   "latency_ms": 282,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2827,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 451,
+   "latency_ms": 461,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2839,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1159,
+   "latency_ms": 1141,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2851,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 686,
+   "latency_ms": 669,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2863,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 949,
+   "latency_ms": 944,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2875,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 408,
+   "latency_ms": 559,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2887,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 429,
+   "latency_ms": 202,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2899,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 109,
+   "latency_ms": 78,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2911,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 143,
+   "latency_ms": 56,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2897,7 +2923,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 104,
+   "latency_ms": 123,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2909,7 +2935,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 142,
+   "latency_ms": 180,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2921,7 +2947,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 608,
+   "latency_ms": 562,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2933,7 +2959,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 777,
+   "latency_ms": 767,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2945,7 +2971,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 518,
+   "latency_ms": 631,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2969,7 +2995,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1324,
+   "latency_ms": 1217,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3400,7 +3426,7 @@
    "group": "VPS, hosting y servidores",
    "status": "maintenance",
    "start": "2026-12-09T20:07:39Z",
-   "end": null,
+   "end": "2026-12-09T20:37:47Z",
    "detail": "Hetzner Accounts routine maintenance work",
    "components": []
   },
@@ -4508,5 +4534,5 @@
    "components": []
   }
  ],
- "fingerprint": "7a5409e11d2317d5659405df8104c769fd928b4725f12c0a21740e631f73fa55"
+ "fingerprint": "ab0400851970672e2110f03f369c31956a338412a706740f6de326e8e2103adf"
 }
