@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T13:07:37Z",
+ "generated_at": "2026-12-09T13:38:06Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 80,
-  "alerts_critical_24h": 11,
-  "alerts_critical_7d": 14,
+  "alerts_critical_24h": 12,
+  "alerts_critical_7d": 15,
   "kev_7d": 5,
   "services_down": 2,
   "services_degraded": 7,
@@ -97,6 +97,21 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:e572b77a1e23de29",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de Siemens",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
+   "published": "2026-12-09T12:21:12Z",
+   "severity": "critical",
+   "summary": "Afecta a: debsbom, versiones anteriores a V0.11.0. SIMATIC Drive Controller CPU 1504D TF y 1507D TF, todas las versiones. SIMATIC ET 200SP Open Controller CPU 1515SP PC, PC2 y PC3, incluidas las variantes SIPLUS, todas las versiones afectadas indicadas por el fabricante. SIMATIC S7-1200 G2 CPU 1212C, 1212FC, 1214C y 1214FC, versiones anteriores a V4.2. SIMATIC S7-1500 CPU, incluidas las CPU ET 20…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:62f24594293f800f",
    "source_id": "incibe-cert",
@@ -264,23 +279,6 @@
     "Office/M365"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:efc022e1fe4f699e",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Inyección SQL ciega basada en tiempo en Koha",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-sql-ciega-basada-en-tiempo-en-koha",
-   "published": "2026-12-09T08:52:57Z",
-   "severity": "high",
-   "summary": "Afecta a: Koha 26.05. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a Koha, un sistema integrado de gestión de bibliotecas de código abierto. La vulnerabilidad ha sido descubierta por Hans Eliseo Carriel Sánchez. A esta vulnerabilidad se le ha asignado la siguiente puntuación base CVSS v4.0, vector CVSS y tipo de vulnerabilidad CWE: CVE-2026-16031: CVSS…",
-   "cves": [
-    "CVE-2026-16031"
-   ],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -2500,7 +2498,7 @@
    "incidents": [
     {
      "title": "EU - Issues with data availability and automations",
-     "status": "investigating",
+     "status": "monitoring",
      "impact": "degraded",
      "url": "https://stspg.io/9jd39922h5yz"
     }
@@ -2653,7 +2651,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 409,
+   "latency_ms": 543,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2665,7 +2663,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 657,
+   "latency_ms": 890,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2677,7 +2675,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 643,
+   "latency_ms": 733,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2689,7 +2687,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 909,
+   "latency_ms": 1043,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2701,7 +2699,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 30,
+   "latency_ms": 204,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2713,7 +2711,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 437,
+   "latency_ms": 614,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2725,7 +2723,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 208,
+   "latency_ms": 300,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2737,7 +2735,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 389,
+   "latency_ms": 441,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2749,7 +2747,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 860,
+   "latency_ms": 1223,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2761,7 +2759,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 651,
+   "latency_ms": 701,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2773,7 +2771,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 661,
+   "latency_ms": 1016,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2785,7 +2783,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 206,
+   "latency_ms": 260,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2797,7 +2795,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 195,
+   "latency_ms": 141,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2809,7 +2807,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 143,
+   "latency_ms": 125,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2821,7 +2819,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 72,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2833,7 +2831,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 24,
+   "latency_ms": 88,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2845,7 +2843,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 114,
+   "latency_ms": 171,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2857,7 +2855,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 468,
+   "latency_ms": 580,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2869,7 +2867,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 768,
+   "latency_ms": 794,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2881,7 +2879,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 190,
+   "latency_ms": 486,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2893,7 +2891,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 409,
+   "latency_ms": 606,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -2905,7 +2903,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1110,
+   "latency_ms": 1372,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -4340,30 +4338,6 @@
    "components": []
   },
   {
-   "id": "sepe@2026-12-02T13:08:17Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-02T13:08:17Z",
-   "end": "2026-12-02T13:37:38Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "arsys-web@2026-12-02T13:08:17Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-02T13:08:17Z",
-   "end": "2026-12-02T13:37:38Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "eset@2026-12-01T07:07:44Z",
    "svc": "eset",
    "name": "ESET",
@@ -4466,5 +4440,5 @@
    "components": []
   }
  ],
- "fingerprint": "7a9d6b1ad73d7f35365e609ca58622183f4c175b5f41d31e1a5dd91b3161c48b"
+ "fingerprint": "df32720a8fb39a7a6edfee37885bdda7f002995bdd1b886fe9659b34fb22b434"
 }
