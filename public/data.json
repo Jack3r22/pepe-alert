@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T22:37:51Z",
+ "generated_at": "2026-12-09T23:07:43Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 89,
+  "alerts_total": 88,
   "alerts_critical_24h": 18,
   "alerts_critical_7d": 21,
   "kev_7d": 11,
   "services_down": 2,
-  "services_degraded": 7,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1450,23 +1450,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:52beed68275b7da3",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0014 Chromium: Monthly Vulnerability Update (November 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0014",
-   "published": "2026-11-11T17:00:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "incibe-empresas:00da923a12545537",
    "source_id": "incibe-empresas",
    "source": "INCIBE · Avisos para empresas",
@@ -2081,49 +2064,6 @@
    ]
   },
   {
-   "id": "upcloud",
-   "name": "UpCloud",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.upcloud.com",
-   "status": "maintenance",
-   "description": "Afectado: Frankfurt",
-   "components": [
-    {
-     "name": "Madrid · servidores",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · red",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · almacenamiento",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · BBDD y Kubernetes",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Frankfurt",
-     "status": "maintenance",
-     "detail": "1 de 10 componente(s) con incidencias"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "[DE-FRA1]: Emergency Network Maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/6g61svgbv0xx"
-    }
-   ]
-  },
-  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2355,6 +2295,42 @@
      "name": "Área de clientes",
      "status": "operational",
      "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "upcloud",
+   "name": "UpCloud",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.upcloud.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Madrid · servidores",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · red",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · almacenamiento",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · BBDD y Kubernetes",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "operational",
+     "detail": "10 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2807,7 +2783,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 880,
+   "latency_ms": 455,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +2795,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1458,
+   "latency_ms": 757,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2831,7 +2807,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 664,
+   "latency_ms": 1039,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2843,7 +2819,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 786,
+   "latency_ms": 417,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2855,7 +2831,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 27,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2867,7 +2843,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 867,
+   "latency_ms": 484,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2879,7 +2855,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 441,
+   "latency_ms": 244,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2891,7 +2867,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 610,
+   "latency_ms": 399,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2903,7 +2879,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1577,
+   "latency_ms": 1469,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2915,7 +2891,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 810,
+   "latency_ms": 436,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2927,7 +2903,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1327,
+   "latency_ms": 723,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2939,7 +2915,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 786,
+   "latency_ms": 628,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2951,7 +2927,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 461,
+   "latency_ms": 175,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2963,7 +2939,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 235,
+   "latency_ms": 132,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2975,7 +2951,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 328,
+   "latency_ms": 91,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2987,7 +2963,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 154,
+   "latency_ms": 53,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2999,7 +2975,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 112,
+   "latency_ms": 95,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3011,7 +2987,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 768,
+   "latency_ms": 745,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3023,7 +2999,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 945,
+   "latency_ms": 691,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -3035,7 +3011,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 373,
+   "latency_ms": 196,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3047,7 +3023,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 852,
+   "latency_ms": 818,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -3059,7 +3035,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1077,
+   "latency_ms": 1089,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3502,7 +3478,7 @@
    "group": "VPS, hosting y servidores",
    "status": "maintenance",
    "start": "2026-12-09T21:08:30Z",
-   "end": null,
+   "end": "2026-12-09T23:07:43Z",
    "detail": "[DE-FRA1]: Emergency Network Maintenance",
    "components": [
     "Frankfurt"
@@ -4639,5 +4615,5 @@
    "components": []
   }
  ],
- "fingerprint": "2f99f3cf0d996cfdb0619a131f0e78356545d6019b47dc0bd8b9f1b754fe8eef"
+ "fingerprint": "e6e6cfe16e45fa4fc1965dfba2abe571c4439de99ae7078d8472a27052ba97af"
 }
