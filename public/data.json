@@ -81,12 +81,12 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-08T23:38:00Z",
+ "generated_at": "2026-12-09T00:09:42Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 83,
+  "alerts_total": 79,
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 9,
   "kev_7d": 5,
@@ -1545,83 +1545,6 @@
    "pyme": true,
    "kev": false,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-102895",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "GPUStack GPUStack: GPUStack Improper Authentication Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895",
-   "published": "2026-11-09T00:00:00Z",
-   "severity": "high",
-   "summary": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compli…",
-   "cves": [
-    "CVE-2026-102895"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-123158",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "OpenBSD OpenSSH: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158",
-   "published": "2026-11-09T00:00:00Z",
-   "severity": "critical",
-   "summary": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow appli…",
-   "cves": [
-    "CVE-2026-123158"
-   ],
-   "tags": [
-    "Explotada",
-    "OpenSSH/SSL"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-116779",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "SignalWire FreeSwitch: SignalWire FreeSwitch Code Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779",
-   "published": "2026-11-09T00:00:00Z",
-   "severity": "high",
-   "summary": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (se…",
-   "cves": [
-    "CVE-2026-116779"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-123218",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "IBM Aspera Faspex: IBM Aspera Faspex Incorrect Authorization Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218",
-   "published": "2026-11-09T00:00:00Z",
-   "severity": "high",
-   "summary": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forens…",
-   "cves": [
-    "CVE-2026-123218"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -2689,7 +2612,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 616,
+   "latency_ms": 633,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2701,7 +2624,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1057,
+   "latency_ms": 1027,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2713,7 +2636,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 972,
+   "latency_ms": 589,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2725,7 +2648,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1083,
+   "latency_ms": 1084,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2737,7 +2660,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 80,
+   "latency_ms": 494,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2749,7 +2672,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 871,
+   "latency_ms": 612,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2761,7 +2684,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 335,
+   "latency_ms": 323,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2773,7 +2696,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 550,
+   "latency_ms": 537,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2785,7 +2708,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1306,
+   "latency_ms": 1270,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2797,7 +2720,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 829,
+   "latency_ms": 626,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2809,7 +2732,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 995,
+   "latency_ms": 1045,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2821,7 +2744,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 676,
+   "latency_ms": 579,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2833,7 +2756,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 413,
+   "latency_ms": 396,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2845,7 +2768,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 128,
+   "latency_ms": 99,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2857,7 +2780,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 113,
+   "latency_ms": 108,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2869,7 +2792,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 48,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2881,7 +2804,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 196,
+   "latency_ms": 342,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2893,7 +2816,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 687,
+   "latency_ms": 785,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2905,7 +2828,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1040,
+   "latency_ms": 852,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2917,7 +2840,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 541,
+   "latency_ms": 600,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2929,7 +2852,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 873,
+   "latency_ms": 769,
    "since": "2026-12-08T11:07:38Z",
    "detail": "",
    "fails": 0
@@ -2941,7 +2864,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1459,
+   "latency_ms": 1661,
    "since": "2026-12-07T23:07:38Z",
    "detail": "",
    "fails": 0
@@ -2951,11 +2874,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 1,
+   "failing_since": "2026-12-09T00:09:42Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
@@ -4494,5 +4417,5 @@
    "components": []
   }
  ],
- "fingerprint": "957738a3c3f1c0394ccf49f197d063e0aede4a413c771cf11dde8fe8739f3be3"
+ "fingerprint": "8ecc183539d1a4ada98d602d86a6fdf4d6639be61d24c8efcf644c8eee028d3f"
 }
