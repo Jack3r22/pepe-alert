@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-10T15:07:44Z",
+ "generated_at": "2026-12-10T15:38:31Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,8 +90,8 @@
   "alerts_critical_24h": 6,
   "alerts_critical_7d": 22,
   "kev_7d": 13,
-  "services_down": 1,
-  "services_degraded": 6,
+  "services_down": 2,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1779,68 +1779,12 @@
    ]
   },
   {
-   "id": "ionos-cloud",
-   "name": "IONOS Cloud (IaaS)",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.ionos.cloud",
-   "status": "degraded",
-   "description": "Afectado: Logroño (ES/VIT), Frankfurt (DE/FRA)",
-   "components": [
-    {
-     "name": "Logroño (ES/VIT)",
-     "status": "degraded",
-     "detail": "1 de 10 componente(s) con incidencias"
-    },
-    {
-     "name": "Frankfurt (DE/FRA)",
-     "status": "degraded",
-     "detail": "2 de 20 componente(s) con incidencias"
-    },
-    {
-     "name": "API y panel",
-     "status": "operational",
-     "detail": "5 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "MK8s: Control Plane Service Degradation",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/pdgpfcn0z848"
-    }
-   ]
-  },
-  {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": "https://www.arsys-status.es",
-   "status": "maintenance",
-   "description": "All Systems Operational",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
-     "status": "identified",
-     "impact": "maintenance",
-     "url": "https://stspg.io/n6m3z0kmj7kl"
-    },
-    {
-     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
-     "status": "identified",
-     "impact": "maintenance",
-     "url": "https://stspg.io/g7y3flj1qp2q"
-    }
-   ]
-  },
-  {
    "id": "scaleway",
    "name": "Scaleway",
    "group": "VPS, hosting y servidores",
    "url": "https://status.scaleway.com",
-   "status": "maintenance",
-   "description": "Afectado: París (fr-par), Ámsterdam (nl-ams)",
+   "status": "partial_outage",
+   "description": "Afectado: París (fr-par), Ámsterdam (nl-ams), Dedibox",
    "components": [
     {
      "name": "Instancias",
@@ -1859,8 +1803,8 @@
     },
     {
      "name": "Dedibox",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
+     "status": "partial_outage",
+     "detail": "1 de 3 componente(s) con incidencias"
     },
     {
      "name": "Web Hosting",
@@ -1869,6 +1813,12 @@
     }
    ],
    "incidents": [
+    {
+     "title": "[Dedibox VPS] - La Paz - Location down due to hardware issues",
+     "status": "investigating",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/4l770f7c43d8"
+    },
     {
      "title": "FR-PAR-2 — Traffic Disruptions on AZ internal communications (VPC & Public)",
      "status": "monitoring",
@@ -1898,6 +1848,29 @@
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/2tzpnpwh3394"
+    }
+   ]
+  },
+  {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.arsys-status.es",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
+     "status": "identified",
+     "impact": "maintenance",
+     "url": "https://stspg.io/n6m3z0kmj7kl"
+    },
+    {
+     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
+     "status": "identified",
+     "impact": "maintenance",
+     "url": "https://stspg.io/g7y3flj1qp2q"
     }
    ]
   },
@@ -2090,6 +2063,39 @@
     }
    ],
    "incidents": []
+  },
+  {
+   "id": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.ionos.cloud",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Logroño (ES/VIT)",
+     "status": "operational",
+     "detail": "10 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt (DE/FRA)",
+     "status": "operational",
+     "detail": "20 componente(s) operativo(s)"
+    },
+    {
+     "name": "API y panel",
+     "status": "operational",
+     "detail": "5 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "MK8s: Control Plane Service Degradation",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/pdgpfcn0z848"
+    }
+   ]
   },
   {
    "id": "nominalia",
@@ -2531,16 +2537,10 @@
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
    "url": "https://status.zoom.us",
-   "status": "degraded",
-   "description": "Partially Degraded Service",
+   "status": "maintenance",
+   "description": "All Systems Operational",
    "components": [],
    "incidents": [
-    {
-     "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/qt9645svhttv"
-    },
     {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
      "status": "mantenimiento",
@@ -2615,7 +2615,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 386,
+   "latency_ms": 393,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2627,7 +2627,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 740,
+   "latency_ms": 761,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2639,7 +2639,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 582,
+   "latency_ms": 1495,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2651,7 +2651,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 768,
+   "latency_ms": 757,
    "since": "2026-12-10T01:07:40Z",
    "detail": "",
    "fails": 0
@@ -2663,7 +2663,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 157,
+   "latency_ms": 64,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2675,7 +2675,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 382,
+   "latency_ms": 447,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2687,7 +2687,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 214,
+   "latency_ms": 474,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2699,7 +2699,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 549,
+   "latency_ms": 428,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2711,7 +2711,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 868,
+   "latency_ms": 869,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2723,7 +2723,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 606,
+   "latency_ms": 400,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2735,7 +2735,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 678,
+   "latency_ms": 680,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2747,7 +2747,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 707,
+   "latency_ms": 516,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2759,7 +2759,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 374,
+   "latency_ms": 180,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2771,7 +2771,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 161,
+   "latency_ms": 142,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2783,7 +2783,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 371,
+   "latency_ms": 68,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2795,7 +2795,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 64,
+   "latency_ms": 52,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2807,7 +2807,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 123,
+   "latency_ms": 132,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +2819,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 553,
+   "latency_ms": 465,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2831,7 +2831,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1000,
+   "latency_ms": 730,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2843,7 +2843,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 224,
+   "latency_ms": 198,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2855,7 +2855,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 460,
+   "latency_ms": 500,
    "since": "2026-12-10T07:07:45Z",
    "detail": "",
    "fails": 0
@@ -2867,7 +2867,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 863,
+   "latency_ms": 1000,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3499,6 +3499,7 @@
    "end": null,
    "detail": "[DC2] Public switch down in room S101, rack K31",
    "components": [
+    "Dedibox",
     "París (fr-par)",
     "Ámsterdam (nl-ams)"
    ]
@@ -4409,7 +4410,7 @@
    "group": "VPS, hosting y servidores",
    "status": "degraded",
    "start": "2026-11-30T07:07:41Z",
-   "end": null,
+   "end": "2026-12-10T15:38:31Z",
    "detail": "MK8s: Control Plane Service Degradation",
    "components": [
     "API y panel",
@@ -4448,5 +4449,5 @@
    "components": []
   }
  ],
- "fingerprint": "07d1be1c5fd04f862ed3936efa97db310a5f786aad8bd58bd7d1deb205e9dc31"
+ "fingerprint": "93043bb700977bb6faa8b79d63a5808ca09de3c8a65234cf15560276a973e0e6"
 }
