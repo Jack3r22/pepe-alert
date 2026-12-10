@@ -81,16 +81,16 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-10T22:39:18Z",
+ "generated_at": "2026-12-10T23:08:39Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 78,
+  "alerts_total": 79,
   "alerts_critical_24h": 7,
   "alerts_critical_7d": 23,
   "kev_7d": 14,
-  "services_down": 2,
+  "services_down": 3,
   "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
@@ -1528,6 +1528,23 @@
    "ransomware": false
   },
   {
+   "id": "psirt-paloalto:52beed68275b7da3",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0014 Chromium: Monthly Vulnerability Update (November 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0014",
+   "published": "2026-11-11T17:00:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "incibe-empresas:00da923a12545537",
    "source_id": "incibe-empresas",
    "source": "INCIBE · Avisos para empresas",
@@ -2514,6 +2531,23 @@
    ]
   },
   {
+   "id": "docker",
+   "name": "Docker Hub",
+   "group": "Colaboración y desarrollo",
+   "url": "https://www.dockerstatus.com",
+   "status": "partial_outage",
+   "description": "Partial System Outage",
+   "components": [],
+   "incidents": [
+    {
+     "title": "hub.docker.com is having trouble loading",
+     "status": "investigating",
+     "impact": "partial_outage",
+     "url": "https://www.dockerstatus.com"
+    }
+   ]
+  },
+  {
    "id": "slack",
    "name": "Slack",
    "group": "Colaboración y desarrollo",
@@ -2568,16 +2602,6 @@
    "incidents": []
   },
   {
-   "id": "docker",
-   "name": "Docker Hub",
-   "group": "Colaboración y desarrollo",
-   "url": "https://www.dockerstatus.com",
-   "status": "operational",
-   "description": "All Systems Operational",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "dropbox",
    "name": "Dropbox",
    "group": "Colaboración y desarrollo",
@@ -2606,7 +2630,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 437,
+   "latency_ms": 391,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2618,7 +2642,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 768,
+   "latency_ms": 793,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2630,7 +2654,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 882,
+   "latency_ms": 1696,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2642,7 +2666,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 889,
+   "latency_ms": 487,
    "since": "2026-12-10T01:07:40Z",
    "detail": "",
    "fails": 0
@@ -2654,7 +2678,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 47,
+   "latency_ms": 80,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2666,7 +2690,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 225,
+   "latency_ms": 723,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2678,7 +2702,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 275,
+   "latency_ms": 238,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2690,7 +2714,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 405,
+   "latency_ms": 369,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2702,7 +2726,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1032,
+   "latency_ms": 879,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2714,7 +2738,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 587,
+   "latency_ms": 527,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2726,7 +2750,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 735,
+   "latency_ms": 699,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2738,7 +2762,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 954,
+   "latency_ms": 224,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2750,7 +2774,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 429,
+   "latency_ms": 508,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2762,7 +2786,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 276,
+   "latency_ms": 115,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2774,7 +2798,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 195,
+   "latency_ms": 66,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2786,7 +2810,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 200,
+   "latency_ms": 216,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2798,7 +2822,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 80,
+   "latency_ms": 122,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2810,7 +2834,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 651,
+   "latency_ms": 482,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2822,7 +2846,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 763,
+   "latency_ms": 1036,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2834,7 +2858,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 366,
+   "latency_ms": 325,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2846,7 +2870,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 483,
+   "latency_ms": 435,
    "since": "2026-12-10T07:07:45Z",
    "detail": "",
    "fails": 0
@@ -2858,7 +2882,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1103,
+   "latency_ms": 1087,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -2869,8 +2893,8 @@
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
    "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
+   "fails": 2,
    "failing_since": "2026-12-10T22:39:18Z",
    "transient": true
   },
@@ -3281,6 +3305,18 @@
   }
  ],
  "history": [
+  {
+   "id": "docker@2026-12-10T23:08:39Z",
+   "svc": "docker",
+   "name": "Docker Hub",
+   "kind": "cloud",
+   "group": "Colaboración y desarrollo",
+   "status": "partial_outage",
+   "start": "2026-12-10T23:08:39Z",
+   "end": null,
+   "detail": "hub.docker.com is having trouble loading",
+   "components": []
+  },
   {
    "id": "github@2026-12-10T18:07:41Z",
    "svc": "github",
@@ -4388,5 +4424,5 @@
    "components": []
   }
  ],
- "fingerprint": "37f6556366bf35fab92704e8f9f75036d4cbda3b07f5d2195d2233efc8644fcf"
+ "fingerprint": "db217cf3b8878a441dced62042e9b354fa4f51df32faf1211f160ff61c2e593a"
 }
