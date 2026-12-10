@@ -81,13 +81,13 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-10T06:37:47Z",
+ "generated_at": "2026-12-10T07:07:52Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 83,
-  "alerts_critical_24h": 15,
+  "alerts_total": 75,
+  "alerts_critical_24h": 11,
   "alerts_critical_7d": 21,
   "kev_7d": 10,
   "services_down": 2,
@@ -1480,140 +1480,6 @@
    "pyme": false,
    "kev": false,
    "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:1950601a212e9d7a",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiOS: Unauthenticated adjacent command execution via HA",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-273",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.0 A missing authentication for critical function vulnerability [CWE-306] in FortiOS may allow an unauthenticated attacker with HA FGSP + standalone-config-sync, or autoscale to execute command as super admin via crafted HA packets. Revised on 2026-11-16 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:71b0c32dec7a1b6e",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiOS, FortiSASE: Numeric truncation error",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-268",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.6 A Numeric Truncation Error vulnerability [cwe-197] in FortiOS and FortiSASE bgp daemon may allow a configured ibgp neighbor to send malicious/malformed attributes to all connected routers via a specially crafted request Revised on 2026-11-13 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:6cae00c8cdf85ac2",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiAuthenticator: Authentication bypass",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-271",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.0 A Use of Hard-coded Password [CWE-259] vulnerability in FortiAuthenticator may allow an unauthenticated attacker to bypass credential validation in certain circumstances outside of the attacker's control and gain unauthorized access. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:e46783521108e90b",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiOS, FortiSASE: Authentication bypass by primary weakness",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-267",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.3 An Authentication Bypass by Primary Weakness vulnerability [cwe-305] in FortiOS and FortiSASE ospf daemon may allow an unauthenticated attacker to broadcast LSA via specially crafted request Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:8b340288ec21e55e",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiMail: Authorization bypass through user-controlled key",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-208",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.1 An Authorization Bypass Through User-Controlled Key vulnerability [CWE-639] in FortiMail may allow an unauthenticated remote attacker to take over an arbitrary IBE recipient account via crafted HTTP requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:6e512442d6adaa00",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiManager, FortiAnalyzer: Authorization bypass through user-controlled key in dmserver",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-244",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.1 An Authorization Bypass Through User-Controlled Key [CWE-639] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud could allow an authenticated administrator to access to other VDOMs via specially crafted HTTP requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:5afe2fbf8ce5dfba",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiManager: FGFM elevation before registration password is verified",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-275",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.0 An improper authorization vulnerability in FortiManager FGFM may allow an unauthenticated attacker that can reach the FGFM port to execute code or commands via crafted FGFM packets. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-fortinet:82c8b572835df661",
-   "source_id": "psirt-fortinet",
-   "source": "Fortinet PSIRT",
-   "title": "FortiMail: Improper limitation of a pathname to a restricted directory",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-199",
-   "published": "2026-11-10T07:00:00Z",
-   "severity": "critical",
-   "summary": "CVSSv3 Score: 9.8 An Improper limitation of a pathname to a restricted directory ('path traversal') vulnerability [CWE-22] in FortiMail may allow an unauthenticated attacker to execute unauthorized code or commands via crafted requests. Revised on 2026-11-10 00:00:00",
-   "cves": [],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -1834,6 +1700,12 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/fmsh4rs9rdpj"
+    },
+    {
+     "title": "[RBX5][Cooling System] - Rack 45D01 maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/sv6tg4hxgp95"
     }
    ]
   },
@@ -2289,18 +2161,18 @@
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
    "url": "https://status.gravityzone.bitdefender.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
+   "status": "maintenance",
+   "description": "Afectado: Consola, Comunicación con endpoints",
    "components": [
     {
      "name": "Consola",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
+     "status": "maintenance",
+     "detail": "1 de 3 componente(s) con incidencias"
     },
     {
      "name": "Comunicación con endpoints",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
+     "status": "maintenance",
+     "detail": "1 de 2 componente(s) con incidencias"
     },
     {
      "name": "Agentes (BEST)",
@@ -2308,7 +2180,14 @@
      "detail": "3 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "GravityZone Cloud Instance 2",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/684rj1x2t739"
+    }
+   ]
   },
   {
    "id": "meraki",
@@ -2673,7 +2552,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 435,
+   "latency_ms": 814,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2685,7 +2564,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 742,
+   "latency_ms": 1444,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2697,7 +2576,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 271,
+   "latency_ms": 750,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2709,7 +2588,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 599,
+   "latency_ms": 1185,
    "since": "2026-12-10T01:07:40Z",
    "detail": "",
    "fails": 0
@@ -2721,7 +2600,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 23,
+   "latency_ms": 506,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2733,7 +2612,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 226,
+   "latency_ms": 945,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2745,7 +2624,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 222,
+   "latency_ms": 436,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2757,7 +2636,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 394,
+   "latency_ms": 623,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2769,7 +2648,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 945,
+   "latency_ms": 1606,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2781,7 +2660,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 534,
+   "latency_ms": 650,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2793,7 +2672,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 728,
+   "latency_ms": 1314,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2805,7 +2684,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 157,
+   "latency_ms": 1284,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2817,7 +2696,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 175,
+   "latency_ms": 562,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2829,7 +2708,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 94,
+   "latency_ms": 180,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2841,7 +2720,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 91,
+   "latency_ms": 228,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2853,7 +2732,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 58,
+   "latency_ms": 303,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2865,7 +2744,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 94,
+   "latency_ms": 118,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2877,7 +2756,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 732,
+   "latency_ms": 763,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2889,7 +2768,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 358,
+   "latency_ms": 971,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2901,7 +2780,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 110,
+   "latency_ms": 449,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2911,12 +2790,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "degraded",
-   "http_code": 503,
-   "latency_ms": 603,
-   "since": "2026-12-10T06:37:47Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 800,
+   "since": "2026-12-10T07:07:45Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -2925,7 +2804,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 854,
+   "latency_ms": 1113,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3349,6 +3228,21 @@
  ],
  "history": [
   {
+   "id": "bitdefender@2026-12-10T07:07:52Z",
+   "svc": "bitdefender",
+   "name": "Bitdefender GravityZone",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "maintenance",
+   "start": "2026-12-10T07:07:52Z",
+   "end": null,
+   "detail": "GravityZone Cloud Instance 2",
+   "components": [
+    "Comunicación con endpoints",
+    "Consola"
+   ]
+  },
+  {
    "id": "arsys-web@2026-12-10T06:37:47Z",
    "svc": "arsys-web",
    "name": "Arsys · Web",
@@ -3356,7 +3250,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-10T06:37:47Z",
-   "end": null,
+   "end": "2026-12-10T07:07:52Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -4515,5 +4409,5 @@
    "components": []
   }
  ],
- "fingerprint": "9df23c0dc718ae90f2a9fd7ad316e1b8e3eddfb1fd8fb1034554cc5a5b2aa2ff"
+ "fingerprint": "0610956c265c5095e703c7a478511f9c4bc594ef4cc88af784d2f425a376544f"
 }
