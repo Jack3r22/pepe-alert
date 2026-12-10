@@ -81,12 +81,12 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-10T13:38:54Z",
+ "generated_at": "2026-12-10T14:07:48Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 75,
+  "alerts_total": 74,
   "alerts_critical_24h": 4,
   "alerts_critical_7d": 20,
   "kev_7d": 10,
@@ -181,23 +181,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:c0c9c279869ba28f",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "published": "2026-12-09T22:20:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-paloalto:770ff4cd3f6860d6",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -211,6 +194,23 @@
    ],
    "tags": [
     "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:c0c9c279869ba28f",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "published": "2026-12-09T22:20:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
    ],
    "pyme": true,
    "kev": false,
@@ -1448,23 +1448,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:52beed68275b7da3",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0014 Chromium: Monthly Vulnerability Update (November 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0014",
-   "published": "2026-11-11T17:00:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "incibe-empresas:00da923a12545537",
    "source_id": "incibe-empresas",
    "source": "INCIBE · Avisos para empresas",
@@ -2495,7 +2478,7 @@
    "incidents": [
     {
      "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
-     "status": "investigating",
+     "status": "identified",
      "impact": "degraded",
      "url": "https://stspg.io/qt9645svhttv"
     },
@@ -2556,7 +2539,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 824,
+   "latency_ms": 408,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2568,7 +2551,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1233,
+   "latency_ms": 750,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2580,7 +2563,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 909,
+   "latency_ms": 2177,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2592,7 +2575,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1175,
+   "latency_ms": 494,
    "since": "2026-12-10T01:07:40Z",
    "detail": "",
    "fails": 0
@@ -2604,7 +2587,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 59,
+   "latency_ms": 56,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2616,7 +2599,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 271,
+   "latency_ms": 460,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2628,7 +2611,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 399,
+   "latency_ms": 218,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2640,7 +2623,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 595,
+   "latency_ms": 344,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2652,7 +2635,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1583,
+   "latency_ms": 850,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2664,7 +2647,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 816,
+   "latency_ms": 548,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2676,7 +2659,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1348,
+   "latency_ms": 675,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2671,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1096,
+   "latency_ms": 621,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2683,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 723,
+   "latency_ms": 543,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2695,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 376,
+   "latency_ms": 123,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2707,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 208,
+   "latency_ms": 82,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2719,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 144,
+   "latency_ms": 87,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2731,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 114,
+   "latency_ms": 104,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2743,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 761,
+   "latency_ms": 467,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2755,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 954,
+   "latency_ms": 779,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2767,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 353,
+   "latency_ms": 303,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2779,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 763,
+   "latency_ms": 521,
    "since": "2026-12-10T07:07:45Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2791,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1266,
+   "latency_ms": 1167,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -4315,18 +4298,6 @@
    ]
   },
   {
-   "id": "hetzner@2026-12-01T05:38:11Z",
-   "svc": "hetzner",
-   "name": "Hetzner",
-   "kind": "cloud",
-   "group": "VPS, hosting y servidores",
-   "status": "partial_outage",
-   "start": "2026-12-01T05:38:11Z",
-   "end": "2026-12-03T14:07:46Z",
-   "detail": "Maintenance work on abuse system",
-   "components": []
-  },
-  {
    "id": "ionos@2026-11-30T15:37:44Z",
    "svc": "ionos",
    "name": "IONOS (hosting, VPS y correo)",
@@ -4401,5 +4372,5 @@
    "components": []
   }
  ],
- "fingerprint": "00077dd6fc248e6242ce78a503ffaf8053e2f22cbe27fbee1ecb930f3bb181eb"
+ "fingerprint": "b5fd66b9f9fe6daa2f717d6c3486ca930c99de75017ea59c246c95892f9932e8"
 }
