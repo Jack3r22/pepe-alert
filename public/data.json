@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-10T10:09:12Z",
+ "generated_at": "2026-12-10T10:37:53Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 75,
   "alerts_critical_24h": 8,
-  "alerts_critical_7d": 21,
+  "alerts_critical_7d": 20,
   "kev_7d": 10,
   "services_down": 1,
   "services_degraded": 7,
@@ -97,6 +97,38 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:e19330244ad78be8",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Inyección de código en BIG-IP APM de F5",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-big-ip-apm-de-f5",
+   "published": "2026-12-10T09:04:56Z",
+   "severity": "critical",
+   "summary": "Afecta a: La vulnerabilidad afecta a las siguientes versiones de BIG-IP cuando APM está habilitado y se ha configurado un perfil VDI. 21.1.0. Desde 17.5.0 hasta 17.5.1, ambas incluidas. Desde 17.1.0 hasta 17.1.3, ambas incluidas. — Magnus Stubman, de Mandiant, ha informado a F5 sobre 1 vulnerabilidad de severidad crítica en BIG-IP Access Policy Manager (APM). Un atacante remoto sin autenticar pod…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:4e77b2a59f206522",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Inyección de código en Secure Email Gateway de Cisco",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-secure-email-gateway-de-cisco",
+   "published": "2026-12-10T09:04:55Z",
+   "severity": "medium",
+   "summary": "Afecta a: Cisco Secure Email Gateway, tanto en equipos físicos como en máquinas virtuales, con una versión del motor Anti-Spam anterior a 3.13.3-118, independientemente de la configuración. — Cisco ha publicado 1 vulnerabilidad de severidad media en el motor Anti-Spam de AsyncOS para Secure Email Gateway. Un atacante remoto sin autenticar podría enviar un correo manipulado y encadenar varias debi…",
+   "cves": [],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:7c3900a98fa63458",
    "source_id": "incibe-cert",
@@ -109,23 +141,6 @@
    "cves": [],
    "tags": [],
    "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-paloalto:c0c9c279869ba28f",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "published": "2026-12-09T22:20:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
-   ],
-   "pyme": true,
    "kev": false,
    "ransomware": false
   },
@@ -143,6 +158,23 @@
    ],
    "tags": [
     "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:c0c9c279869ba28f",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "published": "2026-12-09T22:20:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
    ],
    "pyme": true,
    "kev": false,
@@ -272,40 +304,6 @@
    "published": "2026-12-09T10:04:46Z",
    "severity": "critical",
    "summary": "Afecta a: WhatsUp Gold anterior a 26.1.0. El fallo de caducidad de sesiones afecta a las versiones desde 24.0.3 hasta las anteriores a 26.1.0. — Shinya Murakami y Dany Bach han informado sobre 2 de las 15 vulnerabilidades publicadas por Progress en WhatsUp Gold, 1 de severidad crítica, 12 altas y 2 medias. Un atacante podría ejecutar código sin autenticarse, consultar o modificar datos sin autori…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:4d4abcb7618e8e57",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de WatchGuard",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-watchguard",
-   "published": "2026-12-09T10:01:15Z",
-   "severity": "critical",
-   "summary": "Afecta a: Fireware OS desde 2025.1 hasta versiones anteriores a 2026.5 y desde 12.0 hasta versiones anteriores a 12.12.5 en los equipos de las ramas generales. Firebox T15 y T35 con Fireware OS desde 12.0 y anterior a 12.5.23. Para CVE-2026-129183, el fabricante incluye todas las versiones desde 12.0 en estos modelos cuando se usa administración centralizada. WatchGuard System Manager desde 12.0…",
-   "cves": [
-    "CVE-2026-129183"
-   ],
-   "tags": [
-    "WatchGuard"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:84e6c7873398b787",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de SAP",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-sap",
-   "published": "2026-12-09T09:54:36Z",
-   "severity": "critical",
-   "summary": "Afecta a: Productos y versiones indicados en las notas de diciembre, agrupados por componente. SAP Commerce Cloud (yForms) (COM_CLOUD 2211-JDK21). SAP BTP Kyma Runtime (API Gateway) (<= 3.12.1). S4CRM (S4CRM 204, 205, 206, S4CEXT 107, 108, 109, BBPCRM 713, 714). SEEBURGER BIS (bundled with SAP Global Trade Services) (SEEBISGTS 6.7). SAP Cloud SDK for JavaScript (>=1.41.0 <4.9.2). SAP HANA (networ…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -2457,7 +2455,7 @@
    "incidents": [
     {
      "title": "AMS3 Network Connectivity",
-     "status": "investigating",
+     "status": "identified",
      "impact": "degraded",
      "url": "https://stspg.io/yzqznjf8kv5b"
     }
@@ -2546,7 +2544,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 656,
+   "latency_ms": 680,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2558,7 +2556,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1162,
+   "latency_ms": 1099,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2570,7 +2568,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 669,
+   "latency_ms": 381,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2582,7 +2580,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 732,
+   "latency_ms": 1104,
    "since": "2026-12-10T01:07:40Z",
    "detail": "",
    "fails": 0
@@ -2594,7 +2592,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 98,
+   "latency_ms": 50,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2606,7 +2604,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 537,
+   "latency_ms": 355,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2618,7 +2616,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 408,
+   "latency_ms": 375,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2630,7 +2628,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 580,
+   "latency_ms": 533,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2642,7 +2640,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1373,
+   "latency_ms": 1403,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2654,7 +2652,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1004,
+   "latency_ms": 872,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2666,7 +2664,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1087,
+   "latency_ms": 1080,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2678,7 +2676,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 717,
+   "latency_ms": 397,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2690,7 +2688,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 437,
+   "latency_ms": 277,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2702,7 +2700,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 88,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2714,7 +2712,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 125,
+   "latency_ms": 66,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2726,7 +2724,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 25,
+   "latency_ms": 93,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2738,7 +2736,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 151,
+   "latency_ms": 264,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2750,7 +2748,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 712,
+   "latency_ms": 715,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2762,7 +2760,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1627,
+   "latency_ms": 1015,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2774,7 +2772,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 416,
+   "latency_ms": 423,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2786,7 +2784,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 803,
+   "latency_ms": 676,
    "since": "2026-12-10T07:07:45Z",
    "detail": "",
    "fails": 0
@@ -2798,7 +2796,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1208,
+   "latency_ms": 1207,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -4415,5 +4413,5 @@
    "components": []
   }
  ],
- "fingerprint": "90109e04634ea8c24530b99c5d11cd31027e81011c6e4a04e88add32c0fe8eeb"
+ "fingerprint": "29a9c533ed7d8ffcb6b8aaf1b496b9dbb6dec19f125b3c0c8a47e42a35e47ef1"
 }
