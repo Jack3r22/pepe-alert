@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-10T10:37:53Z",
+ "generated_at": "2026-12-10T11:09:27Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 75,
-  "alerts_critical_24h": 8,
+  "alerts_critical_24h": 4,
   "alerts_critical_7d": 20,
   "kev_7d": 10,
   "services_down": 1,
-  "services_degraded": 7,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -145,6 +145,23 @@
    "ransomware": false
   },
   {
+   "id": "psirt-paloalto:c0c9c279869ba28f",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "published": "2026-12-09T22:20:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "psirt-paloalto:770ff4cd3f6860d6",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -158,23 +175,6 @@
    ],
    "tags": [
     "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-paloalto:c0c9c279869ba28f",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "published": "2026-12-09T22:20:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
    ],
    "pyme": true,
    "kev": false,
@@ -2445,23 +2445,6 @@
    ]
   },
   {
-   "id": "digitalocean",
-   "name": "DigitalOcean",
-   "group": "Colaboración y desarrollo",
-   "url": "https://status.digitalocean.com",
-   "status": "degraded",
-   "description": "Partially Degraded Service",
-   "components": [],
-   "incidents": [
-    {
-     "title": "AMS3 Network Connectivity",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/yzqznjf8kv5b"
-    }
-   ]
-  },
-  {
    "id": "slack",
    "name": "Slack",
    "group": "Colaboración y desarrollo",
@@ -2483,10 +2466,16 @@
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
    "url": "https://status.zoom.us",
-   "status": "maintenance",
-   "description": "All Systems Operational",
+   "status": "degraded",
+   "description": "Partially Degraded Service",
    "components": [],
    "incidents": [
+    {
+     "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/qt9645svhttv"
+    },
     {
      "title": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
      "status": "mantenimiento",
@@ -2504,6 +2493,23 @@
    "description": "All Systems Operational",
    "components": [],
    "incidents": []
+  },
+  {
+   "id": "digitalocean",
+   "name": "DigitalOcean",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.digitalocean.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "AMS3 Network Connectivity",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/yzqznjf8kv5b"
+    }
+   ]
   },
   {
    "id": "docker",
@@ -2544,7 +2550,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 680,
+   "latency_ms": 423,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2556,7 +2562,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1099,
+   "latency_ms": 631,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2568,7 +2574,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 381,
+   "latency_ms": 266,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2580,7 +2586,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1104,
+   "latency_ms": 764,
    "since": "2026-12-10T01:07:40Z",
    "detail": "",
    "fails": 0
@@ -2592,7 +2598,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 50,
+   "latency_ms": 30,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2604,7 +2610,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 355,
+   "latency_ms": 219,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2616,7 +2622,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 375,
+   "latency_ms": 204,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2628,7 +2634,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 533,
+   "latency_ms": 389,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2640,7 +2646,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1403,
+   "latency_ms": 934,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2652,7 +2658,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 872,
+   "latency_ms": 625,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2664,7 +2670,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1080,
+   "latency_ms": 747,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2676,7 +2682,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 397,
+   "latency_ms": 369,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2694,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 277,
+   "latency_ms": 591,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2706,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 88,
+   "latency_ms": 112,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2718,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 66,
+   "latency_ms": 78,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2724,7 +2730,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 93,
+   "latency_ms": 51,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2736,7 +2742,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 264,
+   "latency_ms": 91,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2754,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 715,
+   "latency_ms": 471,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2766,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1015,
+   "latency_ms": 1048,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2778,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 423,
+   "latency_ms": 134,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2790,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 676,
+   "latency_ms": 439,
    "since": "2026-12-10T07:07:45Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2802,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1207,
+   "latency_ms": 970,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -2806,11 +2812,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 1,
+   "failing_since": "2026-12-10T11:09:27Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
@@ -3227,7 +3233,7 @@
    "group": "Colaboración y desarrollo",
    "status": "degraded",
    "start": "2026-12-10T09:37:46Z",
-   "end": null,
+   "end": "2026-12-10T11:09:27Z",
    "detail": "AMS3 Network Connectivity",
    "components": []
   },
@@ -4413,5 +4419,5 @@
    "components": []
   }
  ],
- "fingerprint": "29a9c533ed7d8ffcb6b8aaf1b496b9dbb6dec19f125b3c0c8a47e42a35e47ef1"
+ "fingerprint": "11bd49c92546d2f054baf366650becd75698ac29d281da9f87ca776e56fc65aa"
 }
