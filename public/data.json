@@ -81,13 +81,13 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-10T11:09:27Z",
+ "generated_at": "2026-12-10T11:37:53Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 75,
-  "alerts_critical_24h": 4,
+  "alerts_critical_24h": 5,
   "alerts_critical_7d": 20,
   "kev_7d": 10,
   "services_down": 1,
@@ -97,6 +97,42 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:18f059ee6d1686f1",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de Fortinet",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-fortinet-5",
+   "published": "2026-12-10T09:04:58Z",
+   "severity": "critical",
+   "summary": "Afecta a: Los intervalos indicados incluyen las versiones inicial y final. FortiAuthenticator (CVE-2026-149138). Versiones 8.0.0 a 8.0.4 y 6.6.0 a 6.6.11. FortiWeb (CVE-2026-142383). Versiones 8.0.2 a 8.0.5, 7.6.5 a 7.6.9, 7.4.10 a 7.4.12 y 7.2.12. FortiManager y FortiAnalyzer (CVE-2026-149137). Versiones 8.0.0 a 8.0.1, 7.6.0 a 7.6.7, 7.4.0 a 7.4.11 y 7.2.0 a 7.2.12. FortiManager Cloud y FortiAna…",
+   "cves": [
+    "CVE-2026-142383",
+    "CVE-2026-149137",
+    "CVE-2026-149138"
+   ],
+   "tags": [
+    "Fortinet"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:886e106a8fdf8a15",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Boletín de seguridad de Atlassian: diciembre de 2026",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-atlassian-diciembre-de-2026",
+   "published": "2026-12-10T09:04:57Z",
+   "severity": "critical",
+   "summary": "Afecta a: Los intervalos incluyen las versiones inicial y final de cada rama. Bamboo Data Center y Server, versiones 13.0.1–13.0.2, 12.1.0–12.1.14 (LTS), 12.0.0–12.0.5, 11.0.0–11.0.8, 10.2.0–10.2.27 (LTS). Bitbucket Data Center y Server, versiones 10.5.0–10.5.2, 10.4.1–10.4.3, 10.3.0–10.3.2, 10.2.0–10.2.9 (LTS), 10.1.1–10.1.5, 10.0.0–10.0.2, 9.6.0–9.6.5, 9.5.0–9.5.2, 9.4.0–9.4.29 (LTS). Confluenc…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:e19330244ad78be8",
    "source_id": "incibe-cert",
@@ -145,23 +181,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:c0c9c279869ba28f",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "published": "2026-12-09T22:20:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-paloalto:770ff4cd3f6860d6",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -175,6 +194,23 @@
    ],
    "tags": [
     "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:c0c9c279869ba28f",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "published": "2026-12-09T22:20:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
    ],
    "pyme": true,
    "kev": false,
@@ -262,21 +298,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-cert:9bcf5abe5e6d835f",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Omisión de autenticación en TeamCity On-Premises de JetBrains",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-teamcity-premises-de-jetbrains",
-   "published": "2026-12-09T10:47:20Z",
-   "severity": "critical",
-   "summary": "Afecta a: TeamCity On-Premises en las ramas anteriores a 2026.1, en 2026.1 antes de 2026.1.7 y en 2026.2 antes de 2026.2.3. JetBrains ya ha protegido TeamCity Cloud. Sus clientes no tienen que intervenir. — Jiawei Guo ha informado sobre 1 vulnerabilidad de severidad crítica en el registro de agentes de TeamCity On-Premises. Un atacante sin autenticar con acceso al servidor por HTTP o HTTPS podría…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "incibe-empresas:6149474b75774811",
    "source_id": "incibe-empresas",
    "source": "INCIBE · Avisos para empresas",
@@ -292,21 +313,6 @@
     "TeamViewer"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:bcfc9ae9c4c1cafc",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en WhatsUp Gold de Progress",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-whatsup-gold-de-progress",
-   "published": "2026-12-09T10:04:46Z",
-   "severity": "critical",
-   "summary": "Afecta a: WhatsUp Gold anterior a 26.1.0. El fallo de caducidad de sesiones afecta a las versiones desde 24.0.3 hasta las anteriores a 26.1.0. — Shinya Murakami y Dany Bach han informado sobre 2 de las 15 vulnerabilidades publicadas por Progress en WhatsUp Gold, 1 de severidad crítica, 12 altas y 2 medias. Un atacante podría ejecutar código sin autenticarse, consultar o modificar datos sin autori…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -2550,7 +2556,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 423,
+   "latency_ms": 660,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2562,7 +2568,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 631,
+   "latency_ms": 1140,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2574,7 +2580,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 266,
+   "latency_ms": 475,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2586,7 +2592,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 764,
+   "latency_ms": 1122,
    "since": "2026-12-10T01:07:40Z",
    "detail": "",
    "fails": 0
@@ -2598,7 +2604,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 30,
+   "latency_ms": 87,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2610,7 +2616,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 219,
+   "latency_ms": 327,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2622,7 +2628,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 204,
+   "latency_ms": 415,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2634,7 +2640,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 389,
+   "latency_ms": 554,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2646,7 +2652,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 934,
+   "latency_ms": 1436,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2658,7 +2664,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 625,
+   "latency_ms": 690,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2670,7 +2676,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 747,
+   "latency_ms": 1102,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2682,7 +2688,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 369,
+   "latency_ms": 988,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2694,7 +2700,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 591,
+   "latency_ms": 619,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2706,7 +2712,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 112,
+   "latency_ms": 129,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2718,7 +2724,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 122,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2730,7 +2736,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 51,
+   "latency_ms": 163,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2742,7 +2748,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 91,
+   "latency_ms": 103,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2754,7 +2760,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 471,
+   "latency_ms": 723,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2766,7 +2772,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1048,
+   "latency_ms": 1205,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -2778,7 +2784,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 134,
+   "latency_ms": 624,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2790,7 +2796,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 439,
+   "latency_ms": 838,
    "since": "2026-12-10T07:07:45Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2808,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 970,
+   "latency_ms": 1261,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -2812,11 +2818,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-10T11:09:27Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "incibe-empresas",
@@ -4419,5 +4425,5 @@
    "components": []
   }
  ],
- "fingerprint": "11bd49c92546d2f054baf366650becd75698ac29d281da9f87ca776e56fc65aa"
+ "fingerprint": "dd2fc7a3c5620a8ed6ef7bd1f8f02b8b96719ecc57ac01d338a8be64e41c6e39"
 }
