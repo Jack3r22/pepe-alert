@@ -81,39 +81,22 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-09T23:38:05Z",
+ "generated_at": "2026-12-10T00:07:56Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 89,
-  "alerts_critical_24h": 18,
+  "alerts_total": 82,
+  "alerts_critical_24h": 15,
   "alerts_critical_7d": 21,
-  "kev_7d": 11,
+  "kev_7d": 10,
   "services_down": 2,
-  "services_degraded": 7,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
-  {
-   "id": "psirt-paloalto:c0c9c279869ba28f",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "published": "2026-12-09T22:20:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
   {
    "id": "psirt-paloalto:770ff4cd3f6860d6",
    "source_id": "psirt-paloalto",
@@ -128,6 +111,23 @@
    ],
    "tags": [
     "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:c0c9c279869ba28f",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "published": "2026-12-09T22:20:00Z",
+   "severity": "high",
+   "summary": "",
+   "cves": [],
+   "tags": [
+    "Chrome"
    ],
    "pyme": true,
    "kev": false,
@@ -1450,23 +1450,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:52beed68275b7da3",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "PAN-SA-2026-0014 Chromium: Monthly Vulnerability Update (November 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0014",
-   "published": "2026-11-11T17:00:00Z",
-   "severity": "high",
-   "summary": "",
-   "cves": [],
-   "tags": [
-    "Chrome"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "incibe-empresas:00da923a12545537",
    "source_id": "incibe-empresas",
    "source": "INCIBE · Avisos para empresas",
@@ -1613,126 +1596,6 @@
    ],
    "pyme": true,
    "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-124194",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Microsoft Office: Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
-   "published": "2026-11-10T00:00:00Z",
-   "severity": "critical",
-   "summary": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Re…",
-   "cves": [
-    "CVE-2026-124194"
-   ],
-   "tags": [
-    "Explotada",
-    "Microsoft",
-    "Office/M365"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-111793",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Openwave Messaging Limited Webtop Media Transcoder: Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793",
-   "published": "2026-11-10T00:00:00Z",
-   "severity": "high",
-   "summary": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based o…",
-   "cves": [
-    "CVE-2026-111793"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-20320",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Cisco BroadWorks: Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320",
-   "published": "2026-11-10T00:00:00Z",
-   "severity": "critical",
-   "summary": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) g…",
-   "cves": [
-    "CVE-2026-20320"
-   ],
-   "tags": [
-    "Cisco",
-    "Explotada"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-111560",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Barracuda Networks Multiple Products: Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
-   "published": "2026-11-10T00:00:00Z",
-   "severity": "high",
-   "summary": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted t…",
-   "cves": [
-    "CVE-2026-111560"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-116606",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Barracuda Networks Barracuda Email Security Gateway (ESG): Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
-   "published": "2026-11-10T00:00:00Z",
-   "severity": "high",
-   "summary": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560. Ac…",
-   "cves": [
-    "CVE-2026-116606"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-125350",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Google Chromium: Google Chromium Use-After-Free Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
-   "published": "2026-11-10T00:00:00Z",
-   "severity": "critical",
-   "summary": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Acción requerida: Apply mitigations in accordance with vend…",
-   "cves": [
-    "CVE-2026-125350"
-   ],
-   "tags": [
-    "Chrome",
-    "Edge",
-    "Explotada",
-    "Microsoft"
-   ],
-   "pyme": true,
-   "kev": true,
    "ransomware": false
   }
  ],
@@ -2642,45 +2505,6 @@
    ]
   },
   {
-   "id": "teamviewer",
-   "name": "TeamViewer",
-   "group": "Acceso remoto y RMM",
-   "url": "https://status.teamviewer.com",
-   "status": "maintenance",
-   "description": "Afectado: Conexiones, Management Console",
-   "components": [
-    {
-     "name": "Conexiones",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
-    },
-    {
-     "name": "Management Console",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
-    },
-    {
-     "name": "Remote Management",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "Blocked connections - Security Bulletin",
-     "status": "monitoring",
-     "impact": "maintenance",
-     "url": "https://stspg.io/cgn81m4fw32k"
-    },
-    {
-     "title": "Remote & Tensor : Scheduled Maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/w86kswlkxhqc"
-    }
-   ]
-  },
-  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2700,6 +2524,39 @@
     }
    ],
    "incidents": []
+  },
+  {
+   "id": "teamviewer",
+   "name": "TeamViewer",
+   "group": "Acceso remoto y RMM",
+   "url": "https://status.teamviewer.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Conexiones",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Management Console",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Remote Management",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Blocked connections - Security Bulletin",
+     "status": "monitoring",
+     "impact": "maintenance",
+     "url": "https://stspg.io/cgn81m4fw32k"
+    }
+   ]
   },
   {
    "id": "slack",
@@ -2800,7 +2657,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 554,
+   "latency_ms": 473,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2812,7 +2669,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 913,
+   "latency_ms": 781,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2824,7 +2681,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 740,
+   "latency_ms": 931,
    "since": "2026-12-08T10:07:46Z",
    "detail": "",
    "fails": 0
@@ -2836,7 +2693,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 976,
+   "latency_ms": 851,
    "since": "2026-12-08T00:37:51Z",
    "detail": "",
    "fails": 0
@@ -2848,7 +2705,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 149,
+   "latency_ms": 46,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2860,7 +2717,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 602,
+   "latency_ms": 706,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2872,7 +2729,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 306,
+   "latency_ms": 319,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2884,7 +2741,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 653,
+   "latency_ms": 403,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2896,7 +2753,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1173,
+   "latency_ms": 977,
    "since": "2026-12-07T18:37:47Z",
    "detail": "",
    "fails": 0
@@ -2908,7 +2765,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 823,
+   "latency_ms": 648,
    "since": "2026-11-30T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2920,7 +2777,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 983,
+   "latency_ms": 748,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2932,7 +2789,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 465,
+   "latency_ms": 1010,
    "since": "2026-12-07T02:37:38Z",
    "detail": "",
    "fails": 0
@@ -2944,7 +2801,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 303,
+   "latency_ms": 304,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2956,7 +2813,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 83,
+   "latency_ms": 62,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2968,7 +2825,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 160,
+   "latency_ms": 94,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2980,7 +2837,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 85,
+   "latency_ms": 38,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2992,7 +2849,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 143,
+   "latency_ms": 111,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3004,7 +2861,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 605,
+   "latency_ms": 487,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3016,7 +2873,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 907,
+   "latency_ms": 875,
    "since": "2026-12-07T22:07:38Z",
    "detail": "",
    "fails": 0
@@ -3028,7 +2885,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 585,
+   "latency_ms": 377,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3040,7 +2897,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 522,
+   "latency_ms": 544,
    "since": "2026-12-09T07:37:46Z",
    "detail": "",
    "fails": 0
@@ -3052,7 +2909,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1228,
+   "latency_ms": 1071,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3523,7 +3380,7 @@
    "group": "Acceso remoto y RMM",
    "status": "maintenance",
    "start": "2026-12-09T21:08:30Z",
-   "end": null,
+   "end": "2026-12-10T00:07:56Z",
    "detail": "Blocked connections - Security Bulletin",
    "components": [
     "Conexiones",
@@ -4514,20 +4371,6 @@
    ]
   },
   {
-   "id": "ninjaone@2026-12-02T20:07:42Z",
-   "svc": "ninjaone",
-   "name": "NinjaOne",
-   "kind": "cloud",
-   "group": "Acceso remoto y RMM",
-   "status": "maintenance",
-   "start": "2026-12-02T20:07:42Z",
-   "end": "2026-12-03T00:07:50Z",
-   "detail": "Infrastructure Maintenance - EU",
-   "components": [
-    "Instancia UE"
-   ]
-  },
-  {
    "id": "cloudflare@2026-12-02T19:07:43Z",
    "svc": "cloudflare",
    "name": "Cloudflare",
@@ -4646,5 +4489,5 @@
    "components": []
   }
  ],
- "fingerprint": "8b14e20c995aa1ea49e263bd7341b21a98689cfcf0318e064efbb9b21ee3de09"
+ "fingerprint": "0aeedf48771b04046b5b44deeb486abab8383fee47f4fe3bb0c2213ed088c9a5"
 }
