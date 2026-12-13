@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-13T18:07:45Z",
+ "generated_at": "2026-12-13T19:08:33Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,7 +90,7 @@
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 21,
   "kev_7d": 12,
-  "services_down": 2,
+  "services_down": 3,
   "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
@@ -1568,6 +1568,55 @@
    "note": "Solo incidencias generalizadas. Para ver Exchange Online, Teams, SharePoint, OneDrive y Entra ID de tu tenant por separado, configura Graph (ver README)."
   },
   {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "group": "Nube pública (regiones UE)",
+   "url": "https://azure.status.microsoft/es-es/status",
+   "status": "partial_outage",
+   "description": "Incidencias en regiones vigiladas",
+   "components": [
+    {
+     "name": "España Central",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Oeste",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Norte (Irlanda)",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Alemania",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Global",
+     "status": "partial_outage",
+     "detail": "2 incidencia(s) abierta(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Azure Storage experiencing issues across multiple regions",
+     "status": "Global",
+     "impact": "partial_outage",
+     "url": "https://azure.status.microsoft/en-us/status/"
+    },
+    {
+     "title": "Azure Storage experiencing issues across multiple regions",
+     "status": "Global",
+     "impact": "partial_outage",
+     "url": "https://azure.status.microsoft/en-us/status/"
+    }
+   ]
+  },
+  {
    "id": "aws",
    "name": "AWS",
    "group": "Nube pública (regiones UE)",
@@ -1623,42 +1672,6 @@
     },
     {
      "name": "Global / multirregión UE",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "azure",
-   "name": "Microsoft Azure",
-   "group": "Nube pública (regiones UE)",
-   "url": "https://azure.status.microsoft/es-es/status",
-   "status": "operational",
-   "description": "Sin incidencias publicadas en regiones vigiladas",
-   "components": [
-    {
-     "name": "España Central",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Europa Oeste",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Europa Norte (Irlanda)",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Alemania",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Global",
      "status": "operational",
      "detail": "Sin incidencias"
     }
@@ -2541,7 +2554,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 663,
+   "latency_ms": 592,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2553,7 +2566,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1128,
+   "latency_ms": 1024,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2565,7 +2578,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1273,
+   "latency_ms": 562,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2577,7 +2590,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1135,
+   "latency_ms": 696,
    "since": "2026-12-13T17:07:45Z",
    "detail": "",
    "fails": 0
@@ -2589,7 +2602,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 49,
+   "latency_ms": 563,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2601,7 +2614,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 161,
+   "latency_ms": 597,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2613,7 +2626,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 372,
+   "latency_ms": 339,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2625,7 +2638,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 524,
+   "latency_ms": 495,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2637,7 +2650,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1317,
+   "latency_ms": 1229,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2649,7 +2662,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 888,
+   "latency_ms": 601,
    "since": "2026-12-13T14:18:07Z",
    "detail": "",
    "fails": 0
@@ -2661,7 +2674,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1071,
+   "latency_ms": 995,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2673,7 +2686,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 260,
+   "latency_ms": 800,
    "since": "2026-12-13T15:07:38Z",
    "detail": "",
    "fails": 0
@@ -2685,7 +2698,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 710,
+   "latency_ms": 579,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2697,7 +2710,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 115,
    "since": "2026-12-11T17:07:41Z",
    "detail": "",
    "fails": 0
@@ -2709,7 +2722,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 120,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2721,7 +2734,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 68,
+   "latency_ms": 114,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2733,7 +2746,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 260,
+   "latency_ms": 227,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2745,7 +2758,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 750,
+   "latency_ms": 669,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2757,7 +2770,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 984,
+   "latency_ms": 940,
    "since": "2026-12-13T14:18:08Z",
    "detail": "",
    "fails": 0
@@ -2769,7 +2782,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 445,
+   "latency_ms": 543,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2781,7 +2794,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 700,
+   "latency_ms": 750,
    "since": "2026-12-13T14:18:07Z",
    "detail": "",
    "fails": 0
@@ -2793,7 +2806,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1352,
+   "latency_ms": 1527,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -2803,11 +2816,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fails": 1,
+   "failing_since": "2026-12-13T19:08:33Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
@@ -3216,6 +3229,20 @@
   }
  ],
  "history": [
+  {
+   "id": "azure@2026-12-13T19:08:33Z",
+   "svc": "azure",
+   "name": "Microsoft Azure",
+   "kind": "cloud",
+   "group": "Nube pública (regiones UE)",
+   "status": "partial_outage",
+   "start": "2026-12-13T19:08:33Z",
+   "end": null,
+   "detail": "Azure Storage experiencing issues across multiple regions",
+   "components": [
+    "Global"
+   ]
+  },
   {
    "id": "sepe@2026-12-13T16:38:12Z",
    "svc": "sepe",
@@ -4376,18 +4403,6 @@
    ]
   },
   {
-   "id": "google-login@2026-12-06T18:08:04Z",
-   "svc": "google-login",
-   "name": "Google (login)",
-   "kind": "check",
-   "group": "Accesos cloud",
-   "status": "degraded",
-   "start": "2026-12-06T18:08:04Z",
-   "end": "2026-12-06T18:39:31Z",
-   "detail": "Respuesta lenta (4899 ms)",
-   "components": []
-  },
-  {
    "id": "scaleway@2026-12-03T12:08:10Z",
    "svc": "scaleway",
    "name": "Scaleway",
@@ -4477,5 +4492,5 @@
    "components": []
   }
  ],
- "fingerprint": "5416003a92bc20ba1402698c05d75c2bce84fa621adc07e76ae9b88f5b635374"
+ "fingerprint": "4702d196e0e738fd8c94fd6262b7767e50bdf914519f3434d3f5a886c10ce515"
 }
