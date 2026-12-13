@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-13T15:07:44Z",
+ "generated_at": "2026-12-13T16:07:58Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 21,
   "kev_7d": 12,
   "services_down": 2,
-  "services_degraded": 5,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2171,34 +2171,6 @@
    "incidents": []
   },
   {
-   "id": "sentinelone",
-   "name": "SentinelOne",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.sentinelone.com",
-   "status": "maintenance",
-   "description": "Afectado: Consola",
-   "components": [
-    {
-     "name": "Endpoint Security",
-     "status": "operational",
-     "detail": "9 componente(s) operativo(s)"
-    },
-    {
-     "name": "Consola",
-     "status": "maintenance",
-     "detail": "9 de 9 componente(s) con incidencias"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "Sunday maintenance window for version S-26.4.2",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/7t3k5b2hzmsz"
-    }
-   ]
-  },
-  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2323,6 +2295,27 @@
      "name": "URL Filtering / DNS Security",
      "status": "operational",
      "detail": "29 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "sentinelone",
+   "name": "SentinelOne",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.sentinelone.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "9 componente(s) operativo(s)"
+    },
+    {
+     "name": "Consola",
+     "status": "operational",
+     "detail": "9 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2554,7 +2547,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 674,
+   "latency_ms": 716,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2566,7 +2559,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1009,
+   "latency_ms": 979,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2578,7 +2571,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 514,
+   "latency_ms": 2171,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2590,7 +2583,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1124,
+   "latency_ms": 1088,
    "since": "2026-12-13T14:18:06Z",
    "detail": "",
    "fails": 0
@@ -2602,7 +2595,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 73,
+   "latency_ms": 166,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2614,7 +2607,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 892,
+   "latency_ms": 335,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2626,7 +2619,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 434,
+   "latency_ms": 322,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2638,7 +2631,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 563,
+   "latency_ms": 848,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2650,7 +2643,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1374,
+   "latency_ms": 1224,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2662,7 +2655,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1060,
+   "latency_ms": 940,
    "since": "2026-12-13T14:18:07Z",
    "detail": "",
    "fails": 0
@@ -2674,7 +2667,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1072,
+   "latency_ms": 1025,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2686,7 +2679,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 516,
+   "latency_ms": 498,
    "since": "2026-12-13T15:07:38Z",
    "detail": "",
    "fails": 0
@@ -2698,7 +2691,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 593,
+   "latency_ms": 367,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2710,7 +2703,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 121,
+   "latency_ms": 100,
    "since": "2026-12-11T17:07:41Z",
    "detail": "",
    "fails": 0
@@ -2722,7 +2715,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 150,
+   "latency_ms": 127,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2734,7 +2727,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 53,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2746,7 +2739,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 106,
+   "latency_ms": 251,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2758,7 +2751,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 685,
+   "latency_ms": 625,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2770,7 +2763,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1504,
+   "latency_ms": 899,
    "since": "2026-12-13T14:18:08Z",
    "detail": "",
    "fails": 0
@@ -2782,7 +2775,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 429,
+   "latency_ms": 575,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2794,7 +2787,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 906,
+   "latency_ms": 809,
    "since": "2026-12-13T14:18:07Z",
    "detail": "",
    "fails": 0
@@ -2806,7 +2799,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1286,
+   "latency_ms": 1367,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3369,7 +3362,7 @@
    "group": "Perímetro, red y seguridad",
    "status": "maintenance",
    "start": "2026-12-13T07:09:15Z",
-   "end": null,
+   "end": "2026-12-13T16:07:58Z",
    "detail": "Sunday maintenance window for version S-26.4.2",
    "components": [
     "Consola"
@@ -4401,20 +4394,6 @@
    "components": []
   },
   {
-   "id": "sentinelone@2026-12-06T07:08:44Z",
-   "svc": "sentinelone",
-   "name": "SentinelOne",
-   "kind": "cloud",
-   "group": "Perímetro, red y seguridad",
-   "status": "maintenance",
-   "start": "2026-12-06T07:08:44Z",
-   "end": "2026-12-06T16:07:50Z",
-   "detail": "Sunday maintenance window for version S-26.3.6 and S-26.4.2",
-   "components": [
-    "Consola"
-   ]
-  },
-  {
    "id": "scaleway@2026-12-03T12:08:10Z",
    "svc": "scaleway",
    "name": "Scaleway",
@@ -4504,5 +4483,5 @@
    "components": []
   }
  ],
- "fingerprint": "4ae02674ff12ad29fde698d19c036185510eca4a016abab6f236d3ee1b497e7b"
+ "fingerprint": "10bbb27db9ff23fe13e3f122b2d1406dd8d78fa22a60d360e390742323a6b033"
 }
