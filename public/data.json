@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-13T13:37:47Z",
+ "generated_at": "2026-12-13T14:08:19Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 21,
   "kev_7d": 12,
   "services_down": 2,
-  "services_degraded": 6,
+  "services_degraded": 9,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2548,7 +2548,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 594,
+   "latency_ms": 442,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2560,7 +2560,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1039,
+   "latency_ms": 695,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2572,7 +2572,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 676,
+   "latency_ms": 345,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2582,12 +2582,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 727,
-   "since": "2026-12-13T09:37:36Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-13T14:08:18Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "clave",
@@ -2596,7 +2596,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 574,
+   "latency_ms": 25,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2608,7 +2608,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 622,
+   "latency_ms": 446,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2620,7 +2620,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 355,
+   "latency_ms": 221,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2632,7 +2632,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 496,
+   "latency_ms": 373,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2642,11 +2642,11 @@
    "name": "FACe · Facturas",
    "group": "Administración",
    "url": "https://face.gob.es/",
-   "status": "degraded",
+   "status": "operational",
    "http_code": 200,
-   "latency_ms": 3905,
-   "since": "2026-12-13T13:37:47Z",
-   "detail": "Respuesta lenta (3905 ms)",
+   "latency_ms": 949,
+   "since": "2026-12-13T14:07:46Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -2654,12 +2654,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 801,
-   "since": "2026-12-11T14:07:39Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-13T14:08:18Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "dgt",
@@ -2668,7 +2668,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1050,
+   "latency_ms": 734,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2680,7 +2680,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 231,
+   "latency_ms": 133,
    "since": "2026-12-13T09:37:35Z",
    "detail": "",
    "fails": 0
@@ -2692,7 +2692,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 590,
+   "latency_ms": 570,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2704,7 +2704,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 160,
    "since": "2026-12-11T17:07:41Z",
    "detail": "",
    "fails": 0
@@ -2716,7 +2716,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 115,
+   "latency_ms": 83,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2728,7 +2728,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 168,
+   "latency_ms": 76,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2740,7 +2740,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 197,
+   "latency_ms": 160,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2752,7 +2752,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 661,
+   "latency_ms": 705,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2762,12 +2762,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 914,
-   "since": "2026-12-12T18:37:37Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-13T14:08:19Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "ovh-manager",
@@ -2776,7 +2776,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 169,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2786,12 +2786,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 665,
-   "since": "2026-12-13T12:07:37Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": 503,
+   "latency_ms": 567,
+   "since": "2026-12-13T14:07:50Z",
+   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "acens-web",
@@ -2800,7 +2800,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1430,
+   "latency_ms": 854,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3224,6 +3224,54 @@
  ],
  "history": [
   {
+   "id": "sepe@2026-12-13T14:08:19Z",
+   "svc": "sepe",
+   "name": "SEPE · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-13T14:08:19Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
+   "id": "boe@2026-12-13T14:08:19Z",
+   "svc": "boe",
+   "name": "BOE",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-13T14:08:19Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
+   "id": "dinahosting-panel@2026-12-13T14:08:19Z",
+   "svc": "dinahosting-panel",
+   "name": "Dinahosting · Panel",
+   "kind": "check",
+   "group": "Hosting",
+   "status": "degraded",
+   "start": "2026-12-13T14:08:19Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
+   "id": "arsys-web@2026-12-13T14:08:19Z",
+   "svc": "arsys-web",
+   "name": "Arsys · Web",
+   "kind": "check",
+   "group": "Hosting",
+   "status": "degraded",
+   "start": "2026-12-13T14:08:19Z",
+   "end": null,
+   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
    "id": "face@2026-12-13T13:37:47Z",
    "svc": "face",
    "name": "FACe · Facturas",
@@ -3231,7 +3279,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-13T13:37:47Z",
-   "end": null,
+   "end": "2026-12-13T14:08:19Z",
    "detail": "Respuesta lenta (3905 ms)",
    "components": []
   },
@@ -4438,5 +4486,5 @@
    "components": []
   }
  ],
- "fingerprint": "efbb40570b8ef234c024bf16eb9a3872b27e9307af8af2e960867262eda31c85"
+ "fingerprint": "5ed6bd77174f06ea2f65f59d840a5137246838e8bfd6381998f6324dffe8f20b"
 }
