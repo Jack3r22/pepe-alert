@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-14T13:38:36Z",
+ "generated_at": "2026-12-14T14:07:53Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 20,
   "kev_7d": 11,
   "services_down": 3,
-  "services_degraded": 5,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -105,7 +105,7 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-modulo-de-nacex-para-prestashop",
    "published": "2026-12-14T08:33:17Z",
    "severity": "critical",
-   "summary": "Afecta a: Módulo de NACEX para PrestaShop. — INCIBE ha coordinado la publicación de 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad media, que afectan al módulo de NACEX para PrestaShop, que permite gestionar los envíos de una tienda en línea. Las vulnerabilidades han sido descubiertas por Hugo Leal Vara. A estas vulnerabilidades se les han asignado los siguientes códigos, puntuacione…",
+   "summary": "Afecta a: Módulo de NACEX para PrestaShop. — INCIBE ha coordinado la publicación de 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad media, que afectan al módulo de NACEX para PrestaShop, que permite gestionar los envíos de una tienda en línea. Las vulnerabilidades han sido descubiertas por Hugo Leal Vara investigador de Greenlock Cybersecurity. A estas vulnerabilidades se les han asig…",
    "cves": [],
    "tags": [
     "PrestaShop"
@@ -1745,12 +1745,6 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/xn8gdsby87zk"
-    },
-    {
-     "title": "[RBX4][Dedicated Servers] - Rack 00E01 maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/81y95ylz1lz8"
     }
    ]
   },
@@ -2192,6 +2186,44 @@
    "incidents": []
   },
   {
+   "id": "eset",
+   "name": "ESET",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.eset.com",
+   "status": "degraded",
+   "description": "Afectado: ESET PROTECT (UE)",
+   "components": [
+    {
+     "name": "ESET PROTECT (UE)",
+     "status": "degraded",
+     "detail": "2 de 2 componente(s) con incidencias"
+    },
+    {
+     "name": "ESET Inspect (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "LiveGrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Business Account / Hub",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "ESET PROTECT: Degraded performance and intermittent errors",
+     "status": "investigating",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/w1rk31w97k9r"
+    }
+   ]
+  },
+  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2239,37 +2271,6 @@
      "name": "Equipos (AP, switch, MX)",
      "status": "operational",
      "detail": "4 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "eset",
-   "name": "ESET",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.eset.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "ESET PROTECT (UE)",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "ESET Inspect (UE)",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "LiveGrid",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Business Account / Hub",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2567,7 +2568,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 408,
+   "latency_ms": 402,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2579,7 +2580,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 674,
+   "latency_ms": 586,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2591,7 +2592,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1141,
+   "latency_ms": 396,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2603,7 +2604,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 469,
+   "latency_ms": 433,
    "since": "2026-12-14T13:07:40Z",
    "detail": "",
    "fails": 0
@@ -2615,7 +2616,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 194,
+   "latency_ms": 78,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2627,7 +2628,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 468,
+   "latency_ms": 277,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2639,7 +2640,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 224,
+   "latency_ms": 216,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2651,7 +2652,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 375,
+   "latency_ms": 372,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2663,7 +2664,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 976,
+   "latency_ms": 884,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2675,7 +2676,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 744,
+   "latency_ms": 526,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2687,7 +2688,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 655,
+   "latency_ms": 688,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2699,7 +2700,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 358,
+   "latency_ms": 193,
    "since": "2026-12-13T15:07:38Z",
    "detail": "",
    "fails": 0
@@ -2711,7 +2712,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 532,
+   "latency_ms": 457,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2721,11 +2722,11 @@
    "name": "Outlook Web",
    "group": "Accesos cloud",
    "url": "https://outlook.office.com/",
-   "status": "operational",
+   "status": "degraded",
    "http_code": 200,
-   "latency_ms": 130,
-   "since": "2026-12-11T17:07:41Z",
-   "detail": "",
+   "latency_ms": 15796,
+   "since": "2026-12-14T14:07:52Z",
+   "detail": "Respuesta lenta (15796 ms)",
    "fails": 0
   },
   {
@@ -2735,7 +2736,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 80,
+   "latency_ms": 60,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2747,7 +2748,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 114,
+   "latency_ms": 57,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2759,7 +2760,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 122,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2771,7 +2772,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 668,
+   "latency_ms": 457,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2783,7 +2784,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 760,
+   "latency_ms": 1033,
    "since": "2026-12-14T03:37:42Z",
    "detail": "",
    "fails": 0
@@ -2795,7 +2796,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 410,
+   "latency_ms": 463,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2807,7 +2808,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 671,
+   "latency_ms": 434,
    "since": "2026-12-14T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +2820,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1018,
+   "latency_ms": 1022,
    "since": "2026-12-14T08:07:38Z",
    "detail": "",
    "fails": 0
@@ -3242,6 +3243,32 @@
   }
  ],
  "history": [
+  {
+   "id": "eset@2026-12-14T14:07:53Z",
+   "svc": "eset",
+   "name": "ESET",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "degraded",
+   "start": "2026-12-14T14:07:53Z",
+   "end": null,
+   "detail": "ESET PROTECT: Degraded performance and intermittent errors",
+   "components": [
+    "ESET PROTECT (UE)"
+   ]
+  },
+  {
+   "id": "outlook@2026-12-14T14:07:53Z",
+   "svc": "outlook",
+   "name": "Outlook Web",
+   "kind": "check",
+   "group": "Accesos cloud",
+   "status": "degraded",
+   "start": "2026-12-14T14:07:53Z",
+   "end": null,
+   "detail": "Respuesta lenta (15796 ms)",
+   "components": []
+  },
   {
    "id": "ionos-cloud@2026-12-14T13:38:36Z",
    "svc": "ionos-cloud",
@@ -4391,18 +4418,6 @@
    "components": []
   },
   {
-   "id": "arsys-web@2026-12-07T13:08:17Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-07T13:08:17Z",
-   "end": "2026-12-07T13:39:02Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "hetzner@2026-12-07T08:10:07Z",
    "svc": "hetzner",
    "name": "Hetzner",
@@ -4503,5 +4518,5 @@
    "components": []
   }
  ],
- "fingerprint": "38657e73a6e9faa34ff6d0f8951145f596e0121851d67623912577ac95529147"
+ "fingerprint": "75ff8b49be4c263d4e674cb2d85fe16242deeca43a6a8862b01530496a72a308"
 }
