@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-14T13:07:47Z",
+ "generated_at": "2026-12-14T13:38:36Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 20,
   "kev_7d": 11,
   "services_down": 3,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1828,6 +1828,39 @@
    ]
   },
   {
+   "id": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.ionos.cloud",
+   "status": "degraded",
+   "description": "Afectado: Logroño (ES/VIT), Frankfurt (DE/FRA)",
+   "components": [
+    {
+     "name": "Logroño (ES/VIT)",
+     "status": "degraded",
+     "detail": "1 de 10 componente(s) con incidencias"
+    },
+    {
+     "name": "Frankfurt (DE/FRA)",
+     "status": "degraded",
+     "detail": "2 de 20 componente(s) con incidencias"
+    },
+    {
+     "name": "API y panel",
+     "status": "operational",
+     "detail": "5 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Partial Connectivity Degradation to Control Planes Affecting Kubernetes Operations",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/7hvzd6889ccw"
+    }
+   ]
+  },
+  {
    "id": "arsys",
    "name": "Arsys",
    "group": "VPS, hosting y servidores",
@@ -2026,32 +2059,6 @@
      "name": "Microsoft 365 (IONOS)",
      "status": "operational",
      "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "ionos-cloud",
-   "name": "IONOS Cloud (IaaS)",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.ionos.cloud",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Logroño (ES/VIT)",
-     "status": "operational",
-     "detail": "10 componente(s) operativo(s)"
-    },
-    {
-     "name": "Frankfurt (DE/FRA)",
-     "status": "operational",
-     "detail": "20 componente(s) operativo(s)"
-    },
-    {
-     "name": "API y panel",
-     "status": "operational",
-     "detail": "5 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2560,7 +2567,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 654,
+   "latency_ms": 408,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2572,7 +2579,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1100,
+   "latency_ms": 674,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2584,7 +2591,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 606,
+   "latency_ms": 1141,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2596,7 +2603,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 672,
+   "latency_ms": 469,
    "since": "2026-12-14T13:07:40Z",
    "detail": "",
    "fails": 0
@@ -2608,7 +2615,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 194,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2620,7 +2627,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 316,
+   "latency_ms": 468,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2632,7 +2639,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 384,
+   "latency_ms": 224,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2644,7 +2651,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 518,
+   "latency_ms": 375,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2656,7 +2663,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1331,
+   "latency_ms": 976,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2668,7 +2675,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 899,
+   "latency_ms": 744,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2680,7 +2687,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1067,
+   "latency_ms": 655,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2692,7 +2699,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1179,
+   "latency_ms": 358,
    "since": "2026-12-13T15:07:38Z",
    "detail": "",
    "fails": 0
@@ -2704,7 +2711,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 174,
+   "latency_ms": 532,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2716,7 +2723,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 171,
+   "latency_ms": 130,
    "since": "2026-12-11T17:07:41Z",
    "detail": "",
    "fails": 0
@@ -2728,7 +2735,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 54,
+   "latency_ms": 80,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2740,7 +2747,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 38,
+   "latency_ms": 114,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2752,7 +2759,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 397,
+   "latency_ms": 126,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2764,7 +2771,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 728,
+   "latency_ms": 668,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2776,7 +2783,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1459,
+   "latency_ms": 760,
    "since": "2026-12-14T03:37:42Z",
    "detail": "",
    "fails": 0
@@ -2788,7 +2795,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 427,
+   "latency_ms": 410,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2800,7 +2807,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 700,
+   "latency_ms": 671,
    "since": "2026-12-14T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2812,7 +2819,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1309,
+   "latency_ms": 1018,
    "since": "2026-12-14T08:07:38Z",
    "detail": "",
    "fails": 0
@@ -3235,6 +3242,21 @@
   }
  ],
  "history": [
+  {
+   "id": "ionos-cloud@2026-12-14T13:38:36Z",
+   "svc": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "degraded",
+   "start": "2026-12-14T13:38:36Z",
+   "end": null,
+   "detail": "Partial Connectivity Degradation to Control Planes Affecting Kubernetes Operations",
+   "components": [
+    "Frankfurt (DE/FRA)",
+    "Logroño (ES/VIT)"
+   ]
+  },
   {
    "id": "sepe@2026-12-14T12:39:37Z",
    "svc": "sepe",
@@ -4481,5 +4503,5 @@
    "components": []
   }
  ],
- "fingerprint": "f4f132a88b8c109a2bbc9bc56f26548d5d74b4d18fb53c361a1f2ebe87193117"
+ "fingerprint": "38657e73a6e9faa34ff6d0f8951145f596e0121851d67623912577ac95529147"
 }
