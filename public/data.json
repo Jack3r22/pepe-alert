@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-14T14:07:53Z",
+ "generated_at": "2026-12-14T14:38:10Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 20,
   "kev_7d": 11,
   "services_down": 3,
-  "services_degraded": 7,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1575,6 +1575,49 @@
    "note": "Solo incidencias generalizadas. Para ver Exchange Online, Teams, SharePoint, OneDrive y Entra ID de tu tenant por separado, configura Graph (ver README)."
   },
   {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "group": "Nube pública (regiones UE)",
+   "url": "https://azure.status.microsoft/es-es/status",
+   "status": "partial_outage",
+   "description": "Incidencias en regiones vigiladas",
+   "components": [
+    {
+     "name": "España Central",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Oeste",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Norte (Irlanda)",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Alemania",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Global",
+     "status": "partial_outage",
+     "detail": "1 incidencia(s) abierta(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Active- Azure DNS",
+     "status": "Global",
+     "impact": "partial_outage",
+     "url": "https://azure.status.microsoft/en-us/status/"
+    }
+   ]
+  },
+  {
    "id": "aws",
    "name": "AWS",
    "group": "Nube pública (regiones UE)",
@@ -1635,59 +1678,6 @@
     }
    ],
    "incidents": []
-  },
-  {
-   "id": "azure",
-   "name": "Microsoft Azure",
-   "group": "Nube pública (regiones UE)",
-   "url": "https://azure.status.microsoft/es-es/status",
-   "status": "operational",
-   "description": "Sin incidencias publicadas en regiones vigiladas",
-   "components": [
-    {
-     "name": "España Central",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Europa Oeste",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Europa Norte (Irlanda)",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Alemania",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Global",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "partial_outage",
-   "description": "1 incidencia(s) abierta(s)",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Partial API failure (Private Network)",
-     "status": "act. 14/12 12:46",
-     "impact": "partial_outage",
-     "url": "https://status.hetzner.com/incident/7ce5d06a-ec75-476d-b44e-2354dbee46d6"
-    }
-   ]
   },
   {
    "id": "ovhcloud",
@@ -1976,6 +1966,16 @@
    "incidents": []
   },
   {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "hostinger",
    "name": "Hostinger",
    "group": "VPS, hosting y servidores",
@@ -2144,8 +2144,8 @@
    "name": "Cloudflare",
    "group": "CDN y DNS",
    "url": "https://www.cloudflarestatus.com",
-   "status": "maintenance",
-   "description": "Afectado: Nodo Madrid (MAD)",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
    "components": [
     {
      "name": "DNS",
@@ -2174,8 +2174,8 @@
     },
     {
      "name": "Nodo Madrid (MAD)",
-     "status": "maintenance",
-     "detail": "1 de 1 componente(s) con incidencias"
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
     },
     {
      "name": "Nodo Barcelona (BCN)",
@@ -2568,7 +2568,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 402,
+   "latency_ms": 561,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2580,7 +2580,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 586,
+   "latency_ms": 962,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2592,7 +2592,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 396,
+   "latency_ms": 387,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2604,7 +2604,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 433,
+   "latency_ms": 565,
    "since": "2026-12-14T13:07:40Z",
    "detail": "",
    "fails": 0
@@ -2616,7 +2616,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 107,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2628,7 +2628,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 277,
+   "latency_ms": 610,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2640,7 +2640,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 216,
+   "latency_ms": 312,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2652,7 +2652,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 372,
+   "latency_ms": 457,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2664,7 +2664,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 884,
+   "latency_ms": 1252,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2676,7 +2676,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 526,
+   "latency_ms": 533,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2688,7 +2688,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 688,
+   "latency_ms": 911,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2700,7 +2700,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 193,
+   "latency_ms": 530,
    "since": "2026-12-13T15:07:38Z",
    "detail": "",
    "fails": 0
@@ -2712,7 +2712,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 457,
+   "latency_ms": 165,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2722,11 +2722,11 @@
    "name": "Outlook Web",
    "group": "Accesos cloud",
    "url": "https://outlook.office.com/",
-   "status": "degraded",
+   "status": "operational",
    "http_code": 200,
-   "latency_ms": 15796,
-   "since": "2026-12-14T14:07:52Z",
-   "detail": "Respuesta lenta (15796 ms)",
+   "latency_ms": 205,
+   "since": "2026-12-14T14:37:36Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -2736,7 +2736,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 140,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2748,7 +2748,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 55,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2760,7 +2760,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 122,
+   "latency_ms": 182,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2772,7 +2772,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 457,
+   "latency_ms": 610,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2784,7 +2784,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1033,
+   "latency_ms": 855,
    "since": "2026-12-14T03:37:42Z",
    "detail": "",
    "fails": 0
@@ -2796,7 +2796,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 463,
+   "latency_ms": 507,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2808,7 +2808,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 434,
+   "latency_ms": 586,
    "since": "2026-12-14T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2820,7 +2820,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1022,
+   "latency_ms": 1521,
    "since": "2026-12-14T08:07:38Z",
    "detail": "",
    "fails": 0
@@ -2830,11 +2830,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
+   "fails": 1,
+   "failing_since": "2026-12-14T14:38:10Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
@@ -3244,6 +3244,20 @@
  ],
  "history": [
   {
+   "id": "azure@2026-12-14T14:38:10Z",
+   "svc": "azure",
+   "name": "Microsoft Azure",
+   "kind": "cloud",
+   "group": "Nube pública (regiones UE)",
+   "status": "partial_outage",
+   "start": "2026-12-14T14:38:10Z",
+   "end": null,
+   "detail": "Active- Azure DNS",
+   "components": [
+    "Global"
+   ]
+  },
+  {
    "id": "eset@2026-12-14T14:07:53Z",
    "svc": "eset",
    "name": "ESET",
@@ -3265,7 +3279,7 @@
    "group": "Accesos cloud",
    "status": "degraded",
    "start": "2026-12-14T14:07:53Z",
-   "end": null,
+   "end": "2026-12-14T14:38:10Z",
    "detail": "Respuesta lenta (15796 ms)",
    "components": []
   },
@@ -3304,7 +3318,7 @@
    "group": "VPS, hosting y servidores",
    "status": "partial_outage",
    "start": "2026-12-14T12:07:47Z",
-   "end": null,
+   "end": "2026-12-14T14:38:10Z",
    "detail": "Partial API failure (Private Network)",
    "components": []
   },
@@ -4254,7 +4268,7 @@
    "group": "CDN y DNS",
    "status": "degraded",
    "start": "2026-12-08T05:07:50Z",
-   "end": null,
+   "end": "2026-12-14T14:38:10Z",
    "detail": "Afectado: Nodo Madrid (MAD)",
    "components": [
     "Nodo Madrid (MAD)",
@@ -4518,5 +4532,5 @@
    "components": []
   }
  ],
- "fingerprint": "75ff8b49be4c263d4e674cb2d85fe16242deeca43a6a8862b01530496a72a308"
+ "fingerprint": "e5b509211eb0b364445be8ee7093313d2724af83366dadbdb1c22389c7c55eee"
 }
