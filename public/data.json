@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-14T03:37:45Z",
+ "generated_at": "2026-12-14T04:37:47Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,7 +90,7 @@
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 20,
   "kev_7d": 11,
-  "services_down": 3,
+  "services_down": 2,
   "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
@@ -1568,49 +1568,6 @@
    "note": "Solo incidencias generalizadas. Para ver Exchange Online, Teams, SharePoint, OneDrive y Entra ID de tu tenant por separado, configura Graph (ver README)."
   },
   {
-   "id": "azure",
-   "name": "Microsoft Azure",
-   "group": "Nube pública (regiones UE)",
-   "url": "https://azure.status.microsoft/es-es/status",
-   "status": "partial_outage",
-   "description": "Incidencias en regiones vigiladas",
-   "components": [
-    {
-     "name": "España Central",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Europa Oeste",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Europa Norte (Irlanda)",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Alemania",
-     "status": "operational",
-     "detail": "Sin incidencias"
-    },
-    {
-     "name": "Global",
-     "status": "partial_outage",
-     "detail": "1 incidencia(s) abierta(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "Azure Storage experiencing issues across multiple regions",
-     "status": "Global",
-     "impact": "partial_outage",
-     "url": "https://azure.status.microsoft/en-us/status/"
-    }
-   ]
-  },
-  {
    "id": "aws",
    "name": "AWS",
    "group": "Nube pública (regiones UE)",
@@ -1666,6 +1623,42 @@
     },
     {
      "name": "Global / multirregión UE",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "group": "Nube pública (regiones UE)",
+   "url": "https://azure.status.microsoft/es-es/status",
+   "status": "operational",
+   "description": "Sin incidencias publicadas en regiones vigiladas",
+   "components": [
+    {
+     "name": "España Central",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Oeste",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Europa Norte (Irlanda)",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Alemania",
+     "status": "operational",
+     "detail": "Sin incidencias"
+    },
+    {
+     "name": "Global",
      "status": "operational",
      "detail": "Sin incidencias"
     }
@@ -2560,7 +2553,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 685,
+   "latency_ms": 650,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2572,7 +2565,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1112,
+   "latency_ms": 1102,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2584,7 +2577,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 465,
+   "latency_ms": 552,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2596,7 +2589,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1163,
+   "latency_ms": 1171,
    "since": "2026-12-13T17:07:45Z",
    "detail": "",
    "fails": 0
@@ -2608,7 +2601,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 81,
+   "latency_ms": 66,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2620,7 +2613,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 314,
+   "latency_ms": 432,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2632,7 +2625,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 384,
+   "latency_ms": 354,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2644,7 +2637,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 554,
+   "latency_ms": 529,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2656,7 +2649,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1339,
+   "latency_ms": 1328,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2668,7 +2661,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 930,
+   "latency_ms": 881,
    "since": "2026-12-13T14:18:07Z",
    "detail": "",
    "fails": 0
@@ -2680,7 +2673,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1087,
+   "latency_ms": 1077,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2692,7 +2685,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1262,
+   "latency_ms": 494,
    "since": "2026-12-13T15:07:38Z",
    "detail": "",
    "fails": 0
@@ -2704,7 +2697,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 653,
+   "latency_ms": 187,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2716,7 +2709,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 154,
+   "latency_ms": 135,
    "since": "2026-12-11T17:07:41Z",
    "detail": "",
    "fails": 0
@@ -2728,7 +2721,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 133,
+   "latency_ms": 65,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2740,7 +2733,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 95,
+   "latency_ms": 45,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2752,7 +2745,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 257,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2764,7 +2757,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 749,
+   "latency_ms": 762,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2776,7 +2769,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1488,
+   "latency_ms": 1021,
    "since": "2026-12-14T03:37:42Z",
    "detail": "",
    "fails": 0
@@ -2788,7 +2781,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 416,
+   "latency_ms": 511,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2800,7 +2793,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 878,
+   "latency_ms": 686,
    "since": "2026-12-14T03:37:41Z",
    "detail": "",
    "fails": 0
@@ -2812,7 +2805,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1089,
+   "latency_ms": 1134,
    "since": "2026-12-09T02:07:40Z",
    "detail": "",
    "fails": 0
@@ -3267,7 +3260,7 @@
    "group": "Nube pública (regiones UE)",
    "status": "partial_outage",
    "start": "2026-12-13T19:08:33Z",
-   "end": null,
+   "end": "2026-12-14T04:37:47Z",
    "detail": "Azure Storage experiencing issues across multiple regions",
    "components": [
     "Global"
@@ -4357,18 +4350,6 @@
    "components": []
   },
   {
-   "id": "arsys-web@2026-12-07T04:07:51Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-07T04:07:51Z",
-   "end": "2026-12-07T04:37:40Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "cloudflare@2026-12-07T01:07:42Z",
    "svc": "cloudflare",
    "name": "Cloudflare",
@@ -4472,5 +4453,5 @@
    "components": []
   }
  ],
- "fingerprint": "299e662745fe07499c3773197c1d6aacf934c69bc5fc5b5ec910354b83d72fa1"
+ "fingerprint": "bc6ebe0f1f278650b0d146019a82d62d2312dbaa621082460c93e9bd69345f49"
 }
