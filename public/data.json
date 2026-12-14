@@ -81,22 +81,41 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-14T08:07:48Z",
+ "generated_at": "2026-12-14T08:37:55Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 76,
   "alerts_critical_24h": 0,
-  "alerts_critical_7d": 20,
+  "alerts_critical_7d": 19,
   "kev_7d": 11,
   "services_down": 2,
-  "services_degraded": 5,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:01efbc11a97a70cc",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Blackboard Learn (Ultra) de Anthology Inc.",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-blackboard-learn-ultra-de-anthology-inc",
+   "published": "2026-12-14T08:09:43Z",
+   "severity": "high",
+   "summary": "Afecta a: Blackboard Learn (Ultra), versión 4000.10.0-rel.25+186e89d (CVE-2026-141185 y CVE-2026-141186). Blackboard Learn (Ultra), interfaz de mensajería heredada (CVE-2026-141187). — INCIBE ha coordinado la publicación de 3 vulnerabilidades, 1 de severidad alta y 2 de severidad media, que afectan a Blackboard Learn (Ultra) de Anthology Inc., una plataforma de gestión del aprendizaje (LMS). Las…",
+   "cves": [
+    "CVE-2026-141185",
+    "CVE-2026-141186",
+    "CVE-2026-141187"
+   ],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-paloalto:770ff4cd3f6860d6",
    "source_id": "psirt-paloalto",
@@ -378,21 +397,6 @@
     "Ivanti"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:e3b7404b2a0d311a",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de MediaTek",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mediatek-2",
-   "published": "2026-12-09T11:02:29Z",
-   "severity": "critical",
-   "summary": "Afecta a: Las 3 vulnerabilidades críticas afectan al módem de los siguientes conjuntos de chips de MediaTek. MT2716, MT2718, MT2735, MT2737, MT6739, MT6761, MT6762, MT6763, MT6765, MT6767, MT6768, MT6769, MT6771, MT6779, MT6781, MT6783, MT6785, MT6789, MT6833, MT6835, MT6853, MT6855, MT6858, MT6873, MT6875, MT6877, MT6878, MT6879, MT6880, MT6881, MT6883, MT6885, MT6886, MT6889, MT6890, MT6891, MT…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1671,7 +1675,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Correo",
+   "description": "Afectado: Hosting web, Correo, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -1700,8 +1704,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "operational",
-     "detail": "48 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1721,6 +1725,12 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/xn8gdsby87zk"
+    },
+    {
+     "title": "[RBX6][Dedicated Servers] - Rack 46I22 incident notification",
+     "status": "investigating",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/wgwlf8mftlx6"
     }
    ]
   },
@@ -1821,23 +1831,6 @@
    ]
   },
   {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "maintenance",
-   "description": "1 incidencia(s) abierta(s)",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Maintenance work on mirror (mirror.hetzner.com / download.hetzner.com)",
-     "status": "act. 14/12 08:01",
-     "impact": "maintenance",
-     "url": "https://status.hetzner.com/incident/2213f08e-100d-4a55-88a4-b555419f71af"
-    }
-   ]
-  },
-  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -1933,6 +1926,16 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
    "incidents": []
   },
   {
@@ -2169,7 +2172,14 @@
      "detail": "1 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Network Performance Issues in Luoyang Beijiao, China",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg"
+    }
+   ]
   },
   {
    "id": "bitdefender",
@@ -2541,7 +2551,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 455,
+   "latency_ms": 392,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2553,7 +2563,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 758,
+   "latency_ms": 657,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2565,7 +2575,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 370,
+   "latency_ms": 465,
    "since": "2026-12-12T10:37:35Z",
    "detail": "",
    "fails": 0
@@ -2577,7 +2587,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 925,
+   "latency_ms": 783,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2589,7 +2599,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 59,
+   "latency_ms": 62,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2601,7 +2611,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 564,
+   "latency_ms": 243,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2613,7 +2623,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 312,
+   "latency_ms": 232,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2625,7 +2635,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 435,
+   "latency_ms": 376,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2637,7 +2647,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1125,
+   "latency_ms": 925,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2649,7 +2659,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 507,
+   "latency_ms": 627,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2661,7 +2671,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 760,
+   "latency_ms": 681,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2673,7 +2683,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 613,
+   "latency_ms": 245,
    "since": "2026-12-13T15:07:38Z",
    "detail": "",
    "fails": 0
@@ -2685,7 +2695,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 437,
+   "latency_ms": 172,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2697,7 +2707,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 83,
+   "latency_ms": 128,
    "since": "2026-12-11T17:07:41Z",
    "detail": "",
    "fails": 0
@@ -2709,7 +2719,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 67,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2721,7 +2731,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 33,
+   "latency_ms": 36,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2733,7 +2743,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 142,
+   "latency_ms": 170,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2745,7 +2755,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 483,
+   "latency_ms": 466,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2756,8 +2766,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 200,
-   "latency_ms": 831,
+   "http_code": 202,
+   "latency_ms": 377,
    "since": "2026-12-14T03:37:42Z",
    "detail": "",
    "fails": 0
@@ -2769,7 +2779,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 355,
+   "latency_ms": 240,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2781,7 +2791,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 555,
+   "latency_ms": 468,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2793,7 +2803,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1064,
+   "latency_ms": 1488,
    "since": "2026-12-14T08:07:38Z",
    "detail": "",
    "fails": 0
@@ -3224,7 +3234,7 @@
    "group": "VPS, hosting y servidores",
    "status": "maintenance",
    "start": "2026-12-14T08:07:48Z",
-   "end": null,
+   "end": "2026-12-14T08:37:55Z",
    "detail": "Maintenance work on mirror (mirror.hetzner.com / download.hetzner.com)",
    "components": []
   },
@@ -4453,5 +4463,5 @@
    "components": []
   }
  ],
- "fingerprint": "4b22b0a1f3c6969db509a90a84f59e28c3409033e28b49989871a922f2da107c"
+ "fingerprint": "7c666f9b24ed5a4f3d9cada4fcd7d8fe249e9f937703399a764dee9edc4d17eb"
 }
