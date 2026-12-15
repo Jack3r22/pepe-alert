@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-15T09:08:47Z",
+ "generated_at": "2026-12-15T09:37:57Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 76,
   "alerts_critical_24h": 1,
-  "alerts_critical_7d": 19,
+  "alerts_critical_7d": 18,
   "kev_7d": 11,
   "services_down": 2,
   "services_degraded": 4,
@@ -97,6 +97,21 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:7d8658ffc2f2b345",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Clibo Manager de Quantico Web",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-clibo-manager-de-quantico-web",
+   "published": "2026-12-15T08:46:58Z",
+   "severity": "high",
+   "summary": "Afecta a: Clibo Manager, versión 1.25.8.13. — INCIBE ha coordinado la publicación de 6 vulnerabilidades de severidad alta, que afectan a Clibo Manager de Quántico Web, plataforma de gestión de clubes deportivos, venta de abonos y entradas y gestión de abonados. Las vulnerabilidades han sido descubiertas por Bruno López Trigo (n0d0n). A estas vulnerabilidades se les han asignado los siguientes cód…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:bc9cb3933e06bb7e",
    "source_id": "incibe-cert",
@@ -304,27 +319,6 @@
    ],
    "pyme": false,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:18f059ee6d1686f1",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de Fortinet",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-fortinet-5",
-   "published": "2026-12-10T09:04:58Z",
-   "severity": "critical",
-   "summary": "Afecta a: Los intervalos indicados incluyen las versiones inicial y final. FortiAuthenticator (CVE-2026-149138). Versiones 8.0.0 a 8.0.4 y 6.6.0 a 6.6.11. FortiWeb (CVE-2026-142383). Versiones 8.0.2 a 8.0.5, 7.6.5 a 7.6.9, 7.4.10 a 7.4.12 y 7.2.12. FortiManager y FortiAnalyzer (CVE-2026-149137). Versiones 8.0.0 a 8.0.1, 7.6.0 a 7.6.7, 7.4.0 a 7.4.11 y 7.2.0 a 7.2.12. FortiManager Cloud y FortiAna…",
-   "cves": [
-    "CVE-2026-142383",
-    "CVE-2026-149137",
-    "CVE-2026-149138"
-   ],
-   "tags": [
-    "Fortinet"
-   ],
-   "pyme": true,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -1683,7 +1677,7 @@
     {
      "name": "Hosting web",
      "status": "partial_outage",
-     "detail": "20 de 41 componente(s) con incidencias"
+     "detail": "25 de 41 componente(s) con incidencias"
     },
     {
      "name": "Correo",
@@ -1718,16 +1712,16 @@
    ],
    "incidents": [
     {
-     "title": "[GLOBAL][Collaborative solutions] - Mail incident notification",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/yq0j7p4tlbc4"
-    },
-    {
      "title": "[Global][Web Hosting] - All Clusters incident notification",
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/xn8gdsby87zk"
+    },
+    {
+     "title": "[GLOBAL][Collaborative solutions] - Mail incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/yq0j7p4tlbc4"
     },
     {
      "title": "[GRA1][Dedicated Servers] - Rack G116A05 incident notification",
@@ -2561,7 +2555,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 423,
+   "latency_ms": 589,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2573,7 +2567,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 949,
+   "latency_ms": 1119,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2585,7 +2579,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 330,
+   "latency_ms": 853,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2597,7 +2591,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 814,
+   "latency_ms": 660,
    "since": "2026-12-15T01:07:38Z",
    "detail": "",
    "fails": 0
@@ -2609,7 +2603,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 58,
+   "latency_ms": 188,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2621,7 +2615,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 512,
+   "latency_ms": 763,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2633,7 +2627,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 235,
+   "latency_ms": 330,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2645,7 +2639,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 416,
+   "latency_ms": 511,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2651,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1034,
+   "latency_ms": 1246,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2663,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 720,
+   "latency_ms": 799,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2675,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 801,
+   "latency_ms": 1049,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2687,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 150,
+   "latency_ms": 309,
    "since": "2026-12-15T00:07:37Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2699,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 196,
+   "latency_ms": 425,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2711,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 91,
+   "latency_ms": 128,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2723,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 92,
+   "latency_ms": 117,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2735,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 69,
+   "latency_ms": 42,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2747,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 122,
+   "latency_ms": 232,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2759,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 475,
+   "latency_ms": 634,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2771,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 839,
+   "latency_ms": 907,
    "since": "2026-12-15T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2783,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 284,
+   "latency_ms": 518,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2795,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 562,
+   "latency_ms": 721,
    "since": "2026-12-15T02:37:41Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2807,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1061,
+   "latency_ms": 1384,
    "since": "2026-12-14T08:07:38Z",
    "detail": "",
    "fails": 0
@@ -4508,5 +4502,5 @@
    "components": []
   }
  ],
- "fingerprint": "3ca444fed344563a5f02d0c3f0b46a7783cfb3dbd760419e5baa01c50eb6f49f"
+ "fingerprint": "712a844d2ee8ade4d705fbedbd77f0103ac92d4c41fee11c5b7dd6cdf3c3a855"
 }
