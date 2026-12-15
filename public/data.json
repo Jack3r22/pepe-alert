@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-15T07:07:41Z",
+ "generated_at": "2026-12-15T08:07:41Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 20,
   "kev_7d": 11,
   "services_down": 2,
-  "services_degraded": 5,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1708,7 +1708,7 @@
     {
      "name": "Dedicados",
      "status": "degraded",
-     "detail": "2 de 48 componente(s) con incidencias"
+     "detail": "3 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1734,6 +1734,12 @@
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/n7hygwkfq8cf"
+    },
+    {
+     "title": "[SBG5][Dedicated Servers] - Rack SBG0501A03C incident notification",
+     "status": "investigating",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/yktmzqgnn1kz"
     },
     {
      "title": "[GRA1][Dedicated Servers] - Rack G116A05 incident notification",
@@ -1840,6 +1846,23 @@
    ]
   },
   {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "maintenance",
+   "description": "1 incidencia(s) abierta(s)",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Load Balancers: maintenance work SIN, ASH, HIL, and HEL1",
+     "status": "act. 15/12 09:00",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/534a7b84-0b3f-4c11-aa23-ea86dd148580"
+    }
+   ]
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -1935,16 +1958,6 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
-  },
-  {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "operational",
-   "description": "Sin incidencias abiertas",
-   "components": [],
    "incidents": []
   },
   {
@@ -2191,55 +2204,17 @@
    "incidents": []
   },
   {
-   "id": "eset",
-   "name": "ESET",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.eset.com",
-   "status": "degraded",
-   "description": "Afectado: ESET PROTECT (UE)",
-   "components": [
-    {
-     "name": "ESET PROTECT (UE)",
-     "status": "degraded",
-     "detail": "2 de 2 componente(s) con incidencias"
-    },
-    {
-     "name": "ESET Inspect (UE)",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "LiveGrid",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Business Account / Hub",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "ESET PROTECT: Degraded performance and intermittent errors",
-     "status": "identified",
-     "impact": "degraded",
-     "url": "https://stspg.io/w1rk31w97k9r"
-    }
-   ]
-  },
-  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
    "url": "https://status.gravityzone.bitdefender.com",
-   "status": "maintenance",
-   "description": "Afectado: Consola",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
    "components": [
     {
      "name": "Consola",
-     "status": "maintenance",
-     "detail": "1 de 3 componente(s) con incidencias"
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
     },
     {
      "name": "Comunicación con endpoints",
@@ -2252,14 +2227,7 @@
      "detail": "3 componente(s) operativo(s)"
     }
    ],
-   "incidents": [
-    {
-     "title": "GravityZone Cloud Certificates Change",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/vkw17rhhvv06"
-    }
-   ]
+   "incidents": []
   },
   {
    "id": "meraki",
@@ -2283,6 +2251,37 @@
      "name": "Equipos (AP, switch, MX)",
      "status": "operational",
      "detail": "4 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "eset",
+   "name": "ESET",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.eset.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "ESET PROTECT (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "ESET Inspect (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "LiveGrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Business Account / Hub",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2574,7 +2573,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 632,
+   "latency_ms": 527,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2586,7 +2585,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1082,
+   "latency_ms": 879,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2598,7 +2597,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 630,
+   "latency_ms": 518,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2610,7 +2609,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 742,
+   "latency_ms": 582,
    "since": "2026-12-15T01:07:38Z",
    "detail": "",
    "fails": 0
@@ -2622,7 +2621,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 98,
+   "latency_ms": 226,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2634,7 +2633,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 749,
+   "latency_ms": 574,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2646,7 +2645,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 393,
+   "latency_ms": 328,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2658,7 +2657,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 780,
+   "latency_ms": 485,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2670,7 +2669,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1383,
+   "latency_ms": 1171,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2682,7 +2681,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 917,
+   "latency_ms": 752,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2694,7 +2693,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1035,
+   "latency_ms": 929,
    "since": "2026-12-07T01:07:36Z",
    "detail": "",
    "fails": 0
@@ -2706,7 +2705,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 233,
+   "latency_ms": 280,
    "since": "2026-12-15T00:07:37Z",
    "detail": "",
    "fails": 0
@@ -2718,7 +2717,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 411,
+   "latency_ms": 206,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2730,7 +2729,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 138,
+   "latency_ms": 59,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2742,7 +2741,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 126,
+   "latency_ms": 70,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2754,7 +2753,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 137,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2766,7 +2765,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 114,
+   "latency_ms": 194,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2778,7 +2777,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 748,
+   "latency_ms": 567,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2790,7 +2789,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1001,
+   "latency_ms": 1091,
    "since": "2026-12-15T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2801,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 463,
+   "latency_ms": 730,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2814,7 +2813,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 798,
+   "latency_ms": 589,
    "since": "2026-12-15T02:37:41Z",
    "detail": "",
    "fails": 0
@@ -2826,7 +2825,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1638,
+   "latency_ms": 1209,
    "since": "2026-12-14T08:07:38Z",
    "detail": "",
    "fails": 0
@@ -3250,6 +3249,18 @@
  ],
  "history": [
   {
+   "id": "hetzner@2026-12-15T08:07:41Z",
+   "svc": "hetzner",
+   "name": "Hetzner",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-15T08:07:41Z",
+   "end": null,
+   "detail": "Load Balancers: maintenance work SIN, ASH, HIL, and HEL1",
+   "components": []
+  },
+  {
    "id": "hetzner@2026-12-15T05:37:45Z",
    "svc": "hetzner",
    "name": "Hetzner",
@@ -3269,7 +3280,7 @@
    "group": "Perímetro, red y seguridad",
    "status": "maintenance",
    "start": "2026-12-15T05:08:08Z",
-   "end": null,
+   "end": "2026-12-15T08:07:41Z",
    "detail": "GravityZone Cloud Certificates Change",
    "components": [
     "Consola"
@@ -3429,7 +3440,7 @@
    "group": "Perímetro, red y seguridad",
    "status": "degraded",
    "start": "2026-12-14T14:07:53Z",
-   "end": null,
+   "end": "2026-12-15T08:07:41Z",
    "detail": "ESET PROTECT: Degraded performance and intermittent errors",
    "components": [
     "ESET PROTECT (UE)"
@@ -4524,5 +4535,5 @@
    "components": []
   }
  ],
- "fingerprint": "2327065409ed52710ef81e33c20a3ba89a9a2d2a3b016d65cf791d3c01681009"
+ "fingerprint": "c24d6620d621edebc6f12f1ccd84075c86786d16bef241b755500da7385d32aa"
 }
