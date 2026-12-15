@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-15T17:37:48Z",
+ "generated_at": "2026-12-15T18:08:02Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 76,
-  "alerts_critical_24h": 1,
-  "alerts_critical_7d": 18,
-  "kev_7d": 11,
+  "alerts_total": 78,
+  "alerts_critical_24h": 2,
+  "alerts_critical_7d": 19,
+  "kev_7d": 13,
   "services_down": 2,
-  "services_degraded": 5,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -125,6 +125,45 @@
    "tags": [],
    "pyme": false,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-142119",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+   "published": "2026-12-15T00:00:00Z",
+   "severity": "high",
+   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Acción requerida: Apply mitigations in accordance with…",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-123903",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "published": "2026-12-15T00:00:00Z",
+   "severity": "critical",
+   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. Acción requerida:…",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "tags": [
+    "Explotada",
+    "VMware"
+   ],
+   "pyme": true,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -2520,10 +2559,16 @@
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
    "url": "https://status.zoom.us",
-   "status": "maintenance",
-   "description": "All Systems Operational",
+   "status": "degraded",
+   "description": "Partially Degraded Service",
    "components": [],
    "incidents": [
+    {
+     "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/4tpr1q19vhv8"
+    },
     {
      "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
      "status": "mantenimiento",
@@ -2591,7 +2636,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 542,
+   "latency_ms": 569,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2603,7 +2648,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 923,
+   "latency_ms": 905,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2615,7 +2660,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 326,
+   "latency_ms": 568,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2627,7 +2672,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 871,
+   "latency_ms": 898,
    "since": "2026-12-15T15:37:37Z",
    "detail": "",
    "fails": 0
@@ -2639,7 +2684,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 194,
+   "latency_ms": 143,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2651,7 +2696,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 402,
+   "latency_ms": 632,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2663,7 +2708,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 292,
+   "latency_ms": 312,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2675,7 +2720,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 579,
+   "latency_ms": 472,
    "since": "2026-11-24T21:02:03Z",
    "detail": "",
    "fails": 0
@@ -2687,7 +2732,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1178,
+   "latency_ms": 1138,
    "since": "2026-12-13T14:07:46Z",
    "detail": "",
    "fails": 0
@@ -2699,7 +2744,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 676,
+   "latency_ms": 710,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2711,7 +2756,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 927,
+   "latency_ms": 932,
    "since": "2026-12-15T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2723,7 +2768,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 375,
+   "latency_ms": 260,
    "since": "2026-12-15T00:07:37Z",
    "detail": "",
    "fails": 0
@@ -2735,7 +2780,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 183,
+   "latency_ms": 171,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2747,7 +2792,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 149,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2759,7 +2804,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 63,
+   "latency_ms": 191,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2771,7 +2816,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 36,
+   "latency_ms": 37,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2783,7 +2828,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 170,
+   "latency_ms": 152,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2795,7 +2840,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 558,
+   "latency_ms": 599,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2807,7 +2852,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 904,
+   "latency_ms": 832,
    "since": "2026-12-15T03:37:39Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +2864,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 475,
+   "latency_ms": 622,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2831,7 +2876,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 600,
+   "latency_ms": 571,
    "since": "2026-12-15T02:37:41Z",
    "detail": "",
    "fails": 0
@@ -2841,12 +2886,12 @@
    "name": "Acens · Web",
    "group": "Hosting",
    "url": "https://www.acens.com/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 1333,
-   "since": "2026-12-14T08:07:38Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-15T18:08:02Z",
+   "detail": "Sin conexión: ConnectionError · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   }
  ],
  "sources": [
@@ -3266,6 +3311,18 @@
   }
  ],
  "history": [
+  {
+   "id": "acens-web@2026-12-15T18:08:02Z",
+   "svc": "acens-web",
+   "name": "Acens · Web",
+   "kind": "check",
+   "group": "Hosting",
+   "status": "degraded",
+   "start": "2026-12-15T18:08:02Z",
+   "end": null,
+   "detail": "Sin conexión: ConnectionError · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
   {
    "id": "ionos-cloud@2026-12-15T17:07:43Z",
    "svc": "ionos-cloud",
@@ -4538,5 +4595,5 @@
    "components": []
   }
  ],
- "fingerprint": "ddec0651808775f486c1df2fa7b53e5bf42dae56310b1dc6608a72debc7baa8a"
+ "fingerprint": "5306a4e1d9a4686b54461ff668fc2ff0784d61d7faaedacf291ccac77a9caf62"
 }
