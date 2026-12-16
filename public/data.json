@@ -81,13 +81,13 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-16T09:08:00Z",
+ "generated_at": "2026-12-16T09:37:40Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 78,
-  "alerts_critical_24h": 0,
+  "alerts_critical_24h": 1,
   "alerts_critical_7d": 12,
   "kev_7d": 7,
   "services_down": 2,
@@ -97,6 +97,36 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:d76bd0042fa30ca1",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Desbordamiento de búfer en la pila de los routers Vigor de DrayTek",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-la-pila-de-los-routers-vigor-de-draytek",
+   "published": "2026-12-16T09:21:24Z",
+   "severity": "critical",
+   "summary": "Afecta a: Los siguientes modelos de DrayTek con firmware DrayOS, incluidos los extremos indicados. Vigor2962 y Vigor2962P, versiones desde la 3.9.3 hasta la 4.4.6.3. Vigor3910, versión 4.4.6.3 y anteriores. Vigor3912 y Vigor3912S, versiones desde la 4.3.5.1 hasta la 4.4.6.3. — El investigador eqqie ha informado sobre 1 vulnerabilidad de severidad crítica en el procesamiento de respuestas DNS de l…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:c1771d6d886f0d95",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Cross-Site Scripting (XSS) almacenado en el chatbot de Maven AGI integrado en Clio",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-xss-almacenado-en-el-chatbot-de-maven-agi-integrado-en-clio",
+   "published": "2026-12-16T08:58:43Z",
+   "severity": "medium",
+   "summary": "Afecta a: Chatbot de Maven AGI integrado en el panel de Clio. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta al chatbot de Maven AGI, integrado en Clio para prestar soporte a sus usuarios. La vulnerabilidad ha sido descubierta por Miguel Jimenez Cámara. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVS…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:7d8658ffc2f2b345",
    "source_id": "incibe-cert",
@@ -303,39 +333,6 @@
    ],
    "tags": [
     "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:160c135d44d55b75",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Web Help Desk de SolarWinds",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-web-help-desk-de-solarwinds-0",
-   "published": "2026-12-11T09:08:13Z",
-   "severity": "critical",
-   "summary": "Afecta a: SolarWinds Web Help Desk 2026.2.1 y todas las versiones anteriores. — Piotr Bazydlo, de watchTowr, ha informado sobre 1 de las 3 vulnerabilidades de severidad crítica que afectan a Web Help Desk de SolarWinds. El fabricante ha recibido los 3 informes a través del programa de recompensas de Intigriti. Un usuario autenticado podría obtener privilegios de administrador o ejecutar código de…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:f3e2e1de89f1ac5e",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/resolucion-incorrecta-de-rutas-equivalentes-en-internet-information-services-de",
-   "published": "2026-12-11T08:54:38Z",
-   "severity": "high",
-   "summary": "Afecta a: La explotación requiere que la aplicación alojada en IIS utilice la autenticación mediante formularios de ASP.NET y que la configuración restrinja el acceso a un recurso protegido. Microsoft identifica las siguientes versiones de Windows con IIS. Windows Server 2016, 2019, 2022 y 2025, incluidas las instalaciones Server Core. Windows 10, versiones 1607 y 1809 para sistemas de 32 bits y…",
-   "cves": [],
-   "tags": [
-    "Microsoft",
-    "Windows Server"
    ],
    "pyme": true,
    "kev": false,
@@ -2637,7 +2634,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 676,
+   "latency_ms": 468,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2649,7 +2646,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1007,
+   "latency_ms": 792,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2661,7 +2658,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 521,
+   "latency_ms": 212,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2673,7 +2670,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 693,
+   "latency_ms": 857,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2685,7 +2682,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 598,
+   "latency_ms": 93,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2697,7 +2694,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 239,
+   "latency_ms": 612,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2709,7 +2706,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 391,
+   "latency_ms": 263,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2721,7 +2718,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 723,
+   "latency_ms": 444,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -2733,7 +2730,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1424,
+   "latency_ms": 1040,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2745,7 +2742,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 917,
+   "latency_ms": 658,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2757,7 +2754,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1151,
+   "latency_ms": 819,
    "since": "2026-12-15T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2769,7 +2766,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 408,
+   "latency_ms": 187,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2781,7 +2778,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1024,
+   "latency_ms": 424,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2793,7 +2790,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 123,
+   "latency_ms": 54,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2805,7 +2802,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 205,
+   "latency_ms": 84,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2817,7 +2814,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 50,
+   "latency_ms": 78,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2829,7 +2826,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 124,
+   "latency_ms": 148,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2841,7 +2838,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 687,
+   "latency_ms": 519,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2852,8 +2849,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 202,
-   "latency_ms": 1317,
+   "http_code": 200,
+   "latency_ms": 1253,
    "since": "2026-12-16T06:37:37Z",
    "detail": "",
    "fails": 0
@@ -2865,7 +2862,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 435,
+   "latency_ms": 358,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2877,7 +2874,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 798,
+   "latency_ms": 555,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2889,7 +2886,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1309,
+   "latency_ms": 1072,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -4756,5 +4753,5 @@
    "components": []
   }
  ],
- "fingerprint": "d4cd8bab86e57f296794ad3dde5bd85342fb9fb862b43e0eb29fe00ec69f1f1b"
+ "fingerprint": "25fadcea691b2a9452d7be7eff9238745b859cbc7ea44a4f49089a935d77d2c5"
 }
