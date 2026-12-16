@@ -81,22 +81,39 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-16T10:08:02Z",
+ "generated_at": "2026-12-16T10:38:09Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 78,
-  "alerts_critical_24h": 5,
-  "alerts_critical_7d": 13,
+  "alerts_critical_24h": 6,
+  "alerts_critical_7d": 12,
   "kev_7d": 7,
   "services_down": 2,
-  "services_degraded": 6,
+  "services_degraded": 7,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:3ba854b7a7cf0800",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Advance de HP",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-advance-de-hp",
+   "published": "2026-12-16T09:44:19Z",
+   "severity": "critical",
+   "summary": "Afecta a: HP Advance AC Prints & Scan, versiones anteriores a V1R4.0.28. HP Advance Output Central, versiones anteriores a V1R4.0.31. HP Advance Gateway, versiones anteriores a V1R4.0.28. — Joseph Chiarchiaro, investigador independiente, ha informado sobre 17 vulnerabilidades en HP Advance, 8 de severidad crítica, 8 altas y 1 media. Su explotación podría permitir a un atacante elevar privilegios,…",
+   "cves": [],
+   "tags": [
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:079124189ebbf6b6",
    "source_id": "incibe-cert",
@@ -290,23 +307,6 @@
    "cves": [],
    "tags": [
     "PrestaShop"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:03d5afe7b11a2ca5",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en NetScaler Console de Citrix",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-netscaler-console-de-citrix",
-   "published": "2026-12-14T08:26:59Z",
-   "severity": "critical",
-   "summary": "Afecta a: NetScaler Console 14.1, versiones anteriores a 14.1-74.36. El boletín identifica los fallos en NetScaler Console y NetScaler Console Agent. — El equipo de seguridad de productos de Cloud Software Group ha informado sobre 2 vulnerabilidades de severidad crítica en NetScaler Console y NetScaler Console Agent de Citrix. Su explotación podría permitir denegaciones de servicio, ejecución rem…",
-   "cves": [],
-   "tags": [
-    "Citrix"
    ],
    "pyme": true,
    "kev": false,
@@ -2633,7 +2633,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 434,
+   "latency_ms": 598,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2645,7 +2645,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 733,
+   "latency_ms": 1012,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2657,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 422,
+   "latency_ms": 321,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2667,12 +2667,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 520,
-   "since": "2026-12-16T06:37:36Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-16T10:38:09Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "clave",
@@ -2681,7 +2681,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 405,
+   "latency_ms": 601,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2693,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 572,
+   "latency_ms": 622,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2705,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 288,
+   "latency_ms": 352,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2717,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 418,
+   "latency_ms": 506,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2729,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 971,
+   "latency_ms": 1249,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2741,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 565,
+   "latency_ms": 929,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2753,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 826,
+   "latency_ms": 1025,
    "since": "2026-12-15T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2765,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 627,
+   "latency_ms": 1009,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2777,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 288,
+   "latency_ms": 367,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2789,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 236,
+   "latency_ms": 111,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2801,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 226,
+   "latency_ms": 255,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2813,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 366,
+   "latency_ms": 196,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2825,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 183,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2837,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 557,
+   "latency_ms": 678,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2849,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1190,
+   "latency_ms": 1481,
    "since": "2026-12-16T06:37:37Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2861,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 331,
+   "latency_ms": 826,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2873,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 536,
+   "latency_ms": 657,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2885,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 963,
+   "latency_ms": 1539,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3308,6 +3308,18 @@
   }
  ],
  "history": [
+  {
+   "id": "sepe@2026-12-16T10:38:09Z",
+   "svc": "sepe",
+   "name": "SEPE · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-16T10:38:09Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
   {
    "id": "eset@2026-12-16T08:37:43Z",
    "svc": "eset",
@@ -4710,5 +4722,5 @@
    "components": []
   }
  ],
- "fingerprint": "a8c1c9f292b6608819bccd62bef62cb8cb42bc779895038a3ce3b2915e4fdfd1"
+ "fingerprint": "78969059fa849b23a731edf23484c71819e73552aff0776d09e0141ad15866c1"
 }
