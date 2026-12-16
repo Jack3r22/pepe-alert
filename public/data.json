@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-16T20:39:20Z",
+ "generated_at": "2026-12-16T21:07:45Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 98,
-  "alerts_critical_24h": 18,
-  "alerts_critical_7d": 24,
-  "kev_7d": 28,
+  "alerts_total": 99,
+  "alerts_critical_24h": 19,
+  "alerts_critical_7d": 25,
+  "kev_7d": 29,
   "services_down": 2,
   "services_degraded": 4,
   "services_total": 61,
@@ -632,6 +632,26 @@
    "tags": [
     "Cisco",
     "Explotada"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-145705",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "published": "2026-12-16T00:00:00Z",
+   "severity": "critical",
+   "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Tr…",
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "tags": [
+    "Explotada",
+    "Microsoft"
    ],
    "pyme": true,
    "kev": true,
@@ -2108,7 +2128,7 @@
     {
      "name": "Correo",
      "status": "partial_outage",
-     "detail": "10 de 12 componente(s) con incidencias"
+     "detail": "9 de 12 componente(s) con incidencias"
     },
     {
      "name": "DNS",
@@ -2156,16 +2176,16 @@
      "url": "https://stspg.io/xn8gdsby87zk"
     },
     {
-     "title": "[Global][MX Plan] - Webmail maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/s38wsz4c4yjj"
-    },
-    {
      "title": "[SYD3][Dedicated Servers] - Racks SYD0301A - SYD0301C maintenance notification",
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/ywn2g365n5r5"
+    },
+    {
+     "title": "[FRA/LIM][Network] - Backbone maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/4dp4ff41db0x"
     }
    ]
   },
@@ -3011,7 +3031,14 @@
    "status": "operational",
    "description": "All Systems Operational",
    "components": [],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Disruption with some GitHub services due to Docker outage",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/hg6l0hwynzn8"
+    }
+   ]
   }
  ],
  "checks": [
@@ -3022,7 +3049,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 547,
+   "latency_ms": 665,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -3034,7 +3061,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 872,
+   "latency_ms": 1097,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -3046,7 +3073,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1211,
+   "latency_ms": 610,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3058,7 +3085,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 870,
+   "latency_ms": 731,
    "since": "2026-12-16T14:37:44Z",
    "detail": "",
    "fails": 0
@@ -3070,7 +3097,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 147,
+   "latency_ms": 75,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3082,7 +3109,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 598,
+   "latency_ms": 425,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3094,7 +3121,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 293,
+   "latency_ms": 444,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3106,7 +3133,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 454,
+   "latency_ms": 556,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -3118,7 +3145,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1152,
+   "latency_ms": 1620,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3130,7 +3157,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 700,
+   "latency_ms": 698,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3142,7 +3169,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 903,
+   "latency_ms": 1109,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3154,7 +3181,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 448,
+   "latency_ms": 497,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3166,7 +3193,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 312,
+   "latency_ms": 686,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3178,7 +3205,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 96,
+   "latency_ms": 117,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3190,7 +3217,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 461,
+   "latency_ms": 118,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3202,7 +3229,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 40,
+   "latency_ms": 64,
    "since": "2026-12-16T14:07:37Z",
    "detail": "",
    "fails": 0
@@ -3214,7 +3241,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 141,
+   "latency_ms": 107,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3226,7 +3253,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 593,
+   "latency_ms": 693,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3238,7 +3265,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1293,
+   "latency_ms": 1013,
    "since": "2026-12-16T06:37:37Z",
    "detail": "",
    "fails": 0
@@ -3250,7 +3277,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 518,
+   "latency_ms": 421,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3262,7 +3289,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 566,
+   "latency_ms": 848,
    "since": "2026-12-16T20:08:33Z",
    "detail": "",
    "fails": 0
@@ -3274,7 +3301,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1254,
+   "latency_ms": 1539,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3284,11 +3311,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-16T20:39:20Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "incibe-empresas",
@@ -5169,5 +5196,5 @@
    "components": []
   }
  ],
- "fingerprint": "e8423db1245ecc2318b5974be291253e58317bfb67208588034fbff2bcf1c4ba"
+ "fingerprint": "0633110bed51b04f155b663f074640f9530bbe1c0e7413421886d26f6963df72"
 }
