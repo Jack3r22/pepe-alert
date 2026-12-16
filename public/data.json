@@ -81,14 +81,14 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-16T09:37:40Z",
+ "generated_at": "2026-12-16T10:08:02Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 78,
-  "alerts_critical_24h": 1,
-  "alerts_critical_7d": 12,
+  "alerts_critical_24h": 5,
+  "alerts_critical_7d": 13,
   "kev_7d": 7,
   "services_down": 2,
   "services_degraded": 6,
@@ -98,6 +98,53 @@
  },
  "alerts": [
   {
+   "id": "incibe-cert:079124189ebbf6b6",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Exposición de una clave de autenticación en Recovery Orchestrator de Veeam",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/exposicion-de-una-clave-de-autenticacion-en-recovery-orchestrator-de-veeam",
+   "published": "2026-12-16T09:39:07Z",
+   "severity": "critical",
+   "summary": "Afecta a: Veeam Recovery Orchestrator, compilación 13.1.0.483 y todas las compilaciones anteriores de la versión 13. La rama 7.x y las versiones 13.1.2 y posteriores, incluida la 13.2, quedan fuera del alcance. — Veeam ha publicado 1 vulnerabilidad de severidad crítica que ha identificado durante pruebas internas en Veeam Recovery Orchestrator. Un usuario local con pocos privilegios podría recupe…",
+   "cves": [],
+   "tags": [
+    "Veeam"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:902f42346902812b",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de Oracle",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-oracle-1",
+   "published": "2026-12-16T09:34:44Z",
+   "severity": "critical",
+   "summary": "Afecta a: Oracle Database Server presenta distintos intervalos de afectación según el componente. XML Database (Oracle24Shell), versiones 19.3 a 19.32, 21.3 a 21.24 y 23.4.0 a 23.26.3. Oracle Text, versiones 19.3 a 19.33, 21.3 a 21.24 y 23.4.0 a 23.26.4. El boletín de diciembre también incluye los siguientes productos y versiones. Consultar la matriz de riesgos de cada familia para comprobar qué…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:2b546d66d045e396",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Pandora ITSM de Pandora FMS",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms",
+   "published": "2026-12-16T09:28:35Z",
+   "severity": "critical",
+   "summary": "Afecta a: Pandora ITSM, versión 5.0.109-260603. — El investigador h00die.gr3y ha informado sobre 4 vulnerabilidades de severidad crítica en Pandora ITSM. Un atacante sin autenticar podría acceder a funciones protegidas, leer o alterar conversaciones y suplantar a sus autores. En servidores que permitan ejecutar los archivos cargados, también podría ejecutar código arbitrario. Identificador INCIBE…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "incibe-cert:d76bd0042fa30ca1",
    "source_id": "incibe-cert",
    "source": "INCIBE-CERT · Avisos técnicos",
@@ -106,6 +153,21 @@
    "published": "2026-12-16T09:21:24Z",
    "severity": "critical",
    "summary": "Afecta a: Los siguientes modelos de DrayTek con firmware DrayOS, incluidos los extremos indicados. Vigor2962 y Vigor2962P, versiones desde la 3.9.3 hasta la 4.4.6.3. Vigor3910, versión 4.4.6.3 y anteriores. Vigor3912 y Vigor3912S, versiones desde la 4.3.5.1 hasta la 4.4.6.3. — El investigador eqqie ha informado sobre 1 vulnerabilidad de severidad crítica en el procesamiento de respuestas DNS de l…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:8350cb3b6760c74e",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Inyección de código en GitLab",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-gitlab",
+   "published": "2026-12-16T09:16:13Z",
+   "severity": "critical",
+   "summary": "Afecta a: Instalaciones autogestionadas de GitLab CE y EE en los siguientes intervalos, ambos extremos incluidos. Desde la versión 18.7.0 hasta la 19.4.12. Desde la versión 19.5.0 hasta la 19.5.10. Desde la versión 19.6.0 hasta la 19.6.3. — GitLab ha publicado 1 vulnerabilidad de severidad crítica en las ediciones Community Edition (CE) y Enterprise Edition (EE). En determinadas condiciones, el p…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -247,75 +309,6 @@
     "Citrix"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:d2b30ac5e690e189",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Inyección de código en Vault de Autodesk",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-vault-de-autodesk",
-   "published": "2026-12-14T08:26:58Z",
-   "severity": "critical",
-   "summary": "Afecta a: Vault Basic, todas las versiones. Vault Professional, todas las versiones. El alcance corresponde a las instalaciones de Vault Server que utilizan IIS con ASP.NET sobre una versión vulnerable de .NET Framework. — Autodesk ha publicado un boletín sobre 1 vulnerabilidad de severidad crítica en ASP.NET sobre .NET Framework, utilizado por Vault Server. Su explotación podría permitir a un at…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:f7574e158366eb72",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Desbordamiento de búfer en productos de HPE",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-hpe-0",
-   "published": "2026-12-14T08:26:57Z",
-   "severity": "critical",
-   "summary": "Afecta a: HPE Superdome Flex 280 Server, versiones anteriores a v2.18.01. HPE Superdome Flex Server, versiones anteriores a v4.18.01. HPE Compute Scale-up Server 3200, versiones anteriores a v1.78.24. HPE Compute Scale-up Server 3250, versiones anteriores a v1.04.36. — Alex Matrosov y Dan Holmes-Mitra han informado sobre 1 vulnerabilidad de severidad crítica en el componente TianoCore EDK II PXE…",
-   "cves": [],
-   "tags": [
-    "Hardware"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:22260945a7ba1abd",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Sage CRM",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-sage-crm",
-   "published": "2026-12-14T08:26:55Z",
-   "severity": "critical",
-   "summary": "Afecta a: Instalaciones de Sage CRM con Apache Tomcat 9.0.x o 10.1.x que no incorporen las actualizaciones y los cambios de configuración recomendados. Sage indica que el aviso se aplica a todas las versiones, incluida Sage CRM 2026 R2, y enumera estas versiones con soporte: Sage CRM 2023 R1, 2023 R2, 2024 R1, 2024 R2, 2025 R1 y 2026 R1: Apache Tomcat 9.0.x. Sage CRM 2026 R2: Apache Tomcat 10.1.x…",
-   "cves": [],
-   "tags": [
-    "Apache",
-    "ERP"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:01efbc11a97a70cc",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Blackboard Learn (Ultra) de Anthology Inc.",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-blackboard-learn-ultra-de-anthology-inc",
-   "published": "2026-12-14T08:09:43Z",
-   "severity": "high",
-   "summary": "Afecta a: Blackboard Learn (Ultra), versión 4000.10.0-rel.25+186e89d (CVE-2026-141185 y CVE-2026-141186). Blackboard Learn (Ultra), interfaz de mensajería heredada (CVE-2026-141187). — INCIBE ha coordinado la publicación de 3 vulnerabilidades, 1 de severidad alta y 2 de severidad media, que afectan a Blackboard Learn (Ultra) de Anthology Inc., una plataforma de gestión del aprendizaje (LMS). Las…",
-   "cves": [
-    "CVE-2026-141185",
-    "CVE-2026-141186",
-    "CVE-2026-141187"
-   ],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1809,6 +1802,12 @@
    ],
    "incidents": [
     {
+     "title": "[Serverless Containers] - [fr-par] - some requests made to containers are abnormally slow or failing",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/g8f7fd660g5k"
+    },
+    {
      "title": "[Dedibox VPS] - La Paz - Location down due to hardware issues",
      "status": "investigating",
      "impact": "partial_outage",
@@ -2634,7 +2633,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 468,
+   "latency_ms": 434,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2646,7 +2645,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 792,
+   "latency_ms": 733,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2658,7 +2657,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 212,
+   "latency_ms": 422,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2670,7 +2669,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 857,
+   "latency_ms": 520,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2682,7 +2681,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 93,
+   "latency_ms": 405,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2694,7 +2693,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 612,
+   "latency_ms": 572,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2706,7 +2705,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 263,
+   "latency_ms": 288,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2718,7 +2717,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 444,
+   "latency_ms": 418,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -2730,7 +2729,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1040,
+   "latency_ms": 971,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2742,7 +2741,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 658,
+   "latency_ms": 565,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2754,7 +2753,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 819,
+   "latency_ms": 826,
    "since": "2026-12-15T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2766,7 +2765,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 187,
+   "latency_ms": 627,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2778,7 +2777,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 424,
+   "latency_ms": 288,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2790,7 +2789,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 54,
+   "latency_ms": 236,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2801,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 84,
+   "latency_ms": 226,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2814,7 +2813,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 366,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2826,7 +2825,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 148,
+   "latency_ms": 76,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2838,7 +2837,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 519,
+   "latency_ms": 557,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2850,7 +2849,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1253,
+   "latency_ms": 1190,
    "since": "2026-12-16T06:37:37Z",
    "detail": "",
    "fails": 0
@@ -2862,7 +2861,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 358,
+   "latency_ms": 331,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2874,7 +2873,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 555,
+   "latency_ms": 536,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2886,7 +2885,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1072,
+   "latency_ms": 963,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -4598,32 +4597,6 @@
    ]
   },
   {
-   "id": "hetzner@2026-12-09T09:07:45Z",
-   "svc": "hetzner",
-   "name": "Hetzner",
-   "kind": "cloud",
-   "group": "VPS, hosting y servidores",
-   "status": "maintenance",
-   "start": "2026-12-09T09:07:45Z",
-   "end": "2026-12-09T10:07:38Z",
-   "detail": "Maintenance of Inference",
-   "components": []
-  },
-  {
-   "id": "paloalto@2026-12-09T09:07:45Z",
-   "svc": "paloalto",
-   "name": "Palo Alto Networks (cloud)",
-   "kind": "cloud",
-   "group": "Perímetro, red y seguridad",
-   "status": "maintenance",
-   "start": "2026-12-09T09:07:45Z",
-   "end": "2026-12-09T10:07:38Z",
-   "detail": "WildFire Europe Cloud Service Scheduled Maintenance",
-   "components": [
-    "WildFire UE"
-   ]
-  },
-  {
    "id": "scaleway@2026-12-09T08:07:40Z",
    "svc": "scaleway",
    "name": "Scaleway",
@@ -4677,22 +4650,6 @@
    "end": "2026-12-09T21:08:30Z",
    "detail": "Auto Backup – Delays (global)",
    "components": []
-  },
-  {
-   "id": "eset@2026-12-01T07:07:44Z",
-   "svc": "eset",
-   "name": "ESET",
-   "kind": "cloud",
-   "group": "Perímetro, red y seguridad",
-   "status": "maintenance",
-   "start": "2026-12-01T07:07:44Z",
-   "end": "2026-12-09T10:07:38Z",
-   "detail": "[ESET PROTECT] planned maintenance",
-   "components": [
-    "Business Account / Hub",
-    "ESET Inspect (UE)",
-    "ESET PROTECT (UE)"
-   ]
   },
   {
    "id": "arsys@2026-11-30T10:37:52Z",
@@ -4753,5 +4710,5 @@
    "components": []
   }
  ],
- "fingerprint": "25fadcea691b2a9452d7be7eff9238745b859cbc7ea44a4f49089a935d77d2c5"
+ "fingerprint": "a8c1c9f292b6608819bccd62bef62cb8cb42bc779895038a3ce3b2915e4fdfd1"
 }
