@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-16T08:08:12Z",
+ "generated_at": "2026-12-16T08:37:43Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 12,
   "kev_7d": 7,
   "services_down": 2,
-  "services_degraded": 7,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1769,7 +1769,7 @@
      "url": "https://stspg.io/yq0j7p4tlbc4"
     },
     {
-     "title": "[GRA2][Dedicated Servers] - Rack G105B18 Incident notification",
+     "title": "[GRA1][Dedicated Servers] - Rack G105B18 Incident notification",
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/xdtykbt42v96"
@@ -1896,9 +1896,15 @@
    "group": "VPS, hosting y servidores",
    "url": "https://status.hetzner.com",
    "status": "maintenance",
-   "description": "1 incidencia(s) abierta(s)",
+   "description": "2 incidencia(s) abierta(s)",
    "components": [],
    "incidents": [
+    {
+     "title": "Load Balancers: maintenance work FSN1 & NBG1",
+     "status": "act. 16/12 09:08",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/5f5a0d4a-a36d-4edb-aabe-3d30302a6d7d"
+    },
     {
      "title": "Maintenance emergency power system in FSN1-DC8",
      "status": "act. 16/12 07:30",
@@ -2249,6 +2255,44 @@
    "incidents": []
   },
   {
+   "id": "eset",
+   "name": "ESET",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.eset.com",
+   "status": "maintenance",
+   "description": "Afectado: Business Account / Hub",
+   "components": [
+    {
+     "name": "ESET PROTECT (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "ESET Inspect (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "LiveGrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Business Account / Hub",
+     "status": "maintenance",
+     "detail": "1 de 2 componente(s) con incidencias"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[ESET PROTECT Hub] planned maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/wj02k2vngpqk"
+    }
+   ]
+  },
+  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2296,37 +2340,6 @@
      "name": "Equipos (AP, switch, MX)",
      "status": "operational",
      "detail": "4 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "eset",
-   "name": "ESET",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.eset.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "ESET PROTECT (UE)",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "ESET Inspect (UE)",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "LiveGrid",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Business Account / Hub",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2624,7 +2637,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 371,
+   "latency_ms": 378,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2636,7 +2649,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 623,
+   "latency_ms": 558,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2648,7 +2661,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 346,
+   "latency_ms": 199,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2660,7 +2673,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 740,
+   "latency_ms": 628,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2672,7 +2685,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 360,
+   "latency_ms": 56,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2684,7 +2697,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 434,
+   "latency_ms": 123,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2696,7 +2709,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 208,
+   "latency_ms": 227,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2706,24 +2719,24 @@
    "name": "DEHú · Notificaciones",
    "group": "Administración",
    "url": "https://dehu.redsara.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-16T08:08:12Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 409,
+   "since": "2026-12-16T08:37:37Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "face",
    "name": "FACe · Facturas",
    "group": "Administración",
    "url": "https://face.gob.es/",
-   "status": "degraded",
-   "http_code": 503,
-   "latency_ms": 10434,
-   "since": "2026-12-16T08:08:02Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 990,
+   "since": "2026-12-16T08:37:38Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "boe",
@@ -2732,7 +2745,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 597,
+   "latency_ms": 430,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2757,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 671,
+   "latency_ms": 1770,
    "since": "2026-12-15T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2769,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 231,
+   "latency_ms": 139,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2781,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 321,
+   "latency_ms": 190,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2793,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 201,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2805,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 170,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2817,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 45,
+   "latency_ms": 67,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2816,7 +2829,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 132,
+   "latency_ms": 104,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2828,7 +2841,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 471,
+   "latency_ms": 530,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2839,8 +2852,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 200,
-   "latency_ms": 706,
+   "http_code": 202,
+   "latency_ms": 490,
    "since": "2026-12-16T06:37:37Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2865,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 388,
+   "latency_ms": 334,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2877,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 458,
+   "latency_ms": 417,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2876,7 +2889,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1049,
+   "latency_ms": 903,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3300,6 +3313,20 @@
  ],
  "history": [
   {
+   "id": "eset@2026-12-16T08:37:43Z",
+   "svc": "eset",
+   "name": "ESET",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "maintenance",
+   "start": "2026-12-16T08:37:43Z",
+   "end": null,
+   "detail": "[ESET PROTECT Hub] planned maintenance",
+   "components": [
+    "Business Account / Hub"
+   ]
+  },
+  {
    "id": "dehu@2026-12-16T08:08:12Z",
    "svc": "dehu",
    "name": "DEHú · Notificaciones",
@@ -3307,7 +3334,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-16T08:08:12Z",
-   "end": null,
+   "end": "2026-12-16T08:37:43Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3319,7 +3346,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-16T08:08:12Z",
-   "end": null,
+   "end": "2026-12-16T08:37:43Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -4729,5 +4756,5 @@
    "components": []
   }
  ],
- "fingerprint": "04c8377084bb62cac45bd855adba67f18b23015c4727882d0dc46ef5860c8155"
+ "fingerprint": "bbd94270605b5b90cb1af7aa60dfb04295fd22d4629f8608c4c0bcf6b5561219"
 }
