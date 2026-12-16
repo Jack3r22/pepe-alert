@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-16T11:07:40Z",
+ "generated_at": "2026-12-16T11:37:46Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 12,
   "kev_7d": 7,
   "services_down": 2,
-  "services_degraded": 6,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2251,44 +2251,6 @@
    "incidents": []
   },
   {
-   "id": "eset",
-   "name": "ESET",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.eset.com",
-   "status": "maintenance",
-   "description": "Afectado: Business Account / Hub",
-   "components": [
-    {
-     "name": "ESET PROTECT (UE)",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "ESET Inspect (UE)",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "LiveGrid",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Business Account / Hub",
-     "status": "maintenance",
-     "detail": "1 de 2 componente(s) con incidencias"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "[ESET PROTECT Hub] planned maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/wj02k2vngpqk"
-    }
-   ]
-  },
-  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2336,6 +2298,37 @@
      "name": "Equipos (AP, switch, MX)",
      "status": "operational",
      "detail": "4 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
+   "id": "eset",
+   "name": "ESET",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.eset.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "ESET PROTECT (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "ESET Inspect (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "LiveGrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Business Account / Hub",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2633,7 +2626,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 566,
+   "latency_ms": 572,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2645,7 +2638,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 889,
+   "latency_ms": 874,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -2657,7 +2650,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 553,
+   "latency_ms": 1040,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2669,7 +2662,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 598,
+   "latency_ms": 618,
    "since": "2026-12-16T11:07:37Z",
    "detail": "",
    "fails": 0
@@ -2681,7 +2674,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 480,
+   "latency_ms": 627,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2693,7 +2686,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 634,
+   "latency_ms": 569,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2705,7 +2698,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 300,
+   "latency_ms": 299,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2717,7 +2710,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 519,
+   "latency_ms": 503,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -2729,7 +2722,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1148,
+   "latency_ms": 1178,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2741,7 +2734,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 744,
+   "latency_ms": 635,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2753,7 +2746,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 948,
+   "latency_ms": 944,
    "since": "2026-12-15T11:37:36Z",
    "detail": "",
    "fails": 0
@@ -2765,7 +2758,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 229,
+   "latency_ms": 398,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2777,7 +2770,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 155,
+   "latency_ms": 320,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2789,7 +2782,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 119,
+   "latency_ms": 104,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2801,7 +2794,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 65,
+   "latency_ms": 147,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2813,7 +2806,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 67,
+   "latency_ms": 96,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2825,7 +2818,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 644,
+   "latency_ms": 192,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -2837,7 +2830,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 578,
+   "latency_ms": 608,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2849,7 +2842,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 978,
+   "latency_ms": 1022,
    "since": "2026-12-16T06:37:37Z",
    "detail": "",
    "fails": 0
@@ -2861,7 +2854,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 612,
+   "latency_ms": 718,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2873,7 +2866,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 683,
+   "latency_ms": 570,
    "since": "2026-12-16T06:37:36Z",
    "detail": "",
    "fails": 0
@@ -2885,7 +2878,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1135,
+   "latency_ms": 1132,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3328,7 +3321,7 @@
    "group": "Perímetro, red y seguridad",
    "status": "maintenance",
    "start": "2026-12-16T08:37:43Z",
-   "end": null,
+   "end": "2026-12-16T11:37:46Z",
    "detail": "[ESET PROTECT Hub] planned maintenance",
    "components": [
     "Business Account / Hub"
@@ -4581,20 +4574,6 @@
    ]
   },
   {
-   "id": "paloalto@2026-12-09T10:37:53Z",
-   "svc": "paloalto",
-   "name": "Palo Alto Networks (cloud)",
-   "kind": "cloud",
-   "group": "Perímetro, red y seguridad",
-   "status": "maintenance",
-   "start": "2026-12-09T10:37:53Z",
-   "end": "2026-12-09T11:37:43Z",
-   "detail": "WildFire EU Cloud Service Scheduled Maintenance",
-   "components": [
-    "WildFire UE"
-   ]
-  },
-  {
    "id": "ninjaone@2026-12-09T10:37:53Z",
    "svc": "ninjaone",
    "name": "NinjaOne",
@@ -4722,5 +4701,5 @@
    "components": []
   }
  ],
- "fingerprint": "91891f9d712ef5025bf42c7b09feb11af24d2df46dc3f51b647072ac07ef6123"
+ "fingerprint": "ed9a372f271ea10f9f71fcf9b8cb30a15d68c63ea5d43216e25ee6e28194e3df"
 }
