@@ -81,22 +81,101 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-17T12:38:31Z",
+ "generated_at": "2026-12-17T13:08:02Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 96,
-  "alerts_critical_24h": 1,
-  "alerts_critical_7d": 22,
+  "alerts_critical_24h": 4,
+  "alerts_critical_7d": 23,
   "kev_7d": 25,
   "services_down": 2,
   "services_degraded": 6,
   "services_total": 61,
-  "sources_failed": 2,
+  "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:e5390efac24d56b3",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Divulgación de información en el módulo JSON:API del núcleo de Drupal",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal",
+   "published": "2026-12-17T11:28:10Z",
+   "severity": "critical",
+   "summary": "Afecta a: Están afectados los sitios que tienen instalado el módulo JSON:API del núcleo de Drupal y utilizan alguna de las siguientes versiones. Versiones anteriores a 10.6.24. Drupal 11 desde 11.0.0 hasta 11.4.14, ambas incluidas. Drupal 11.5.0. Drupal 12.0.0. — Alejandro Pacheco, Amandeep Singh, Kris Olafson, Lee Rowlands, Drew Webber, David Sarkisyan, Whippet (VenusTech ADLab) y Dickson Wu han…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:b1ea62af8e475c61",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Validación incorrecta de cabeceras HTTP en lighttpd",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/validacion-incorrecta-de-cabeceras-http-en-lighttpd",
+   "published": "2026-12-17T09:15:46Z",
+   "severity": "medium",
+   "summary": "Afecta a: lighttpd, versiones anteriores a 1.4.83, cuando se utilizan los componentes mod_cgi, mod_fastcgi, mod_scgi o SSI. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta a lighttpd, un servidor web de código abierto. La vulnerabilidad ha sido descubierta por Pablo Ruiz. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:047da769597cbf67",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en 389 Directory Server de Red Hat",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-389-directory-server-de-red-hat",
+   "published": "2026-12-17T09:13:26Z",
+   "severity": "critical",
+   "summary": "Afecta a: Instalaciones de 389 Directory Server con el paquete 389-ds-base sin corregir en los siguientes canales de Red Hat Enterprise Linux (RHEL). RHEL 10, rama 3.3.0 del paquete, compilaciones anteriores a 3.3.0-7.el10_3. RHEL 10.2 con soporte ampliado, rama 3.2.0 del paquete, compilaciones anteriores a 3.2.0-15.el10_2. Los boletines incluyen paquetes para las arquitecturas x86_64, aarch64, p…",
+   "cves": [],
+   "tags": [
+    "Red Hat"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:1e20e69e9d05a340",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Desbordamiento de búfer en productos de Cisco",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-cisco-0",
+   "published": "2026-12-17T09:03:51Z",
+   "severity": "critical",
+   "summary": "Afecta a: Dispositivos que ejecuten una versión vulnerable de los siguientes productos y tengan habilitada la VPN SSL o la VPN de acceso remoto IKEv2 con servicios de cliente. Cisco Secure Firewall Adaptive Security Appliance (ASA) Software. Cisco Secure Firewall Threat Defense (FTD) Software. Cisco Secure Firewall Management Center (FMC) Software no está afectado. — Cisco ha publicado 1 vulnerab…",
+   "cves": [],
+   "tags": [
+    "Cisco"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:2a15affc9b40158e",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en CronosWeb de i2A Proyectos Informáticos",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos",
+   "published": "2026-12-17T09:01:35Z",
+   "severity": "high",
+   "summary": "Afecta a: CronosWeb de i2A Proyectos Informáticos S.A., versión 25.00.00.15. Los componentes afectados son los módulos de carnés, bonos, alquileres, registros de acceso y reserva de espacios, y la API de CronosWeb. — INCIBE ha coordinado la publicación de 6 vulnerabilidades de severidad alta en CronosWeb de i2A Proyectos Informáticos, una aplicación para la gestión de instalaciones deportivas y e…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-cisco:249c596b12296e6d",
    "source_id": "psirt-cisco",
@@ -189,36 +268,6 @@
    "published": "2026-12-16T09:21:24Z",
    "severity": "critical",
    "summary": "Afecta a: Los siguientes modelos de DrayTek con firmware DrayOS, incluidos los extremos indicados. Vigor2962 y Vigor2962P, versiones desde la 3.9.3 hasta la 4.4.6.3. Vigor3910, versión 4.4.6.3 y anteriores. Vigor3912 y Vigor3912S, versiones desde la 4.3.5.1 hasta la 4.4.6.3. — El investigador eqqie ha informado sobre 1 vulnerabilidad de severidad crítica en el procesamiento de respuestas DNS de l…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:8350cb3b6760c74e",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Inyección de código en GitLab",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-gitlab",
-   "published": "2026-12-16T09:16:13Z",
-   "severity": "critical",
-   "summary": "Afecta a: Instalaciones autogestionadas de GitLab CE y EE en los siguientes intervalos, ambos extremos incluidos. Desde la versión 18.7.0 hasta la 19.4.12. Desde la versión 19.5.0 hasta la 19.5.10. Desde la versión 19.6.0 hasta la 19.6.3. — GitLab ha publicado 1 vulnerabilidad de severidad crítica en las ediciones Community Edition (CE) y Enterprise Edition (EE). En determinadas condiciones, el p…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:c1771d6d886f0d95",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Cross-Site Scripting (XSS) almacenado en el chatbot de Maven AGI integrado en Clio",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-xss-almacenado-en-el-chatbot-de-maven-agi-integrado-en-clio",
-   "published": "2026-12-16T08:58:43Z",
-   "severity": "medium",
-   "summary": "Afecta a: Chatbot de Maven AGI integrado en el panel de Clio. — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad media que afecta al chatbot de Maven AGI, integrado en Clio para prestar soporte a sus usuarios. La vulnerabilidad ha sido descubierta por Miguel Jimenez Cámara. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVS…",
    "cves": [],
    "tags": [],
    "pyme": false,
@@ -658,36 +707,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-cert:7d8658ffc2f2b345",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Clibo Manager de Quantico Web",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-clibo-manager-de-quantico-web",
-   "published": "2026-12-15T08:46:58Z",
-   "severity": "high",
-   "summary": "Afecta a: Clibo Manager, versión 1.25.8.13. — INCIBE ha coordinado la publicación de 6 vulnerabilidades de severidad alta, que afectan a Clibo Manager de Quántico Web, plataforma de gestión de clubes deportivos, venta de abonos y entradas y gestión de abonados. Las vulnerabilidades han sido descubiertas por Bruno López Trigo (n0d0n). A estas vulnerabilidades se les han asignado los siguientes cód…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:bc9cb3933e06bb7e",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Divulgación de información confidencial en la API de Kubysoft",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-confidencial-en-la-api-de-kubysoft",
-   "published": "2026-12-15T08:16:00Z",
-   "severity": "high",
-   "summary": "Afecta a: API de Kubysoft (api.kubysoft.com). — INCIBE ha coordinado la publicación de una vulnerabilidad de severidad alta que afecta a la API de Kubysoft, proveedor de software de gestión empresarial. La vulnerabilidad ha sido descubierta por Miguel Jiménez Cámara. A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CW…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "cisa-kev:CVE-2026-142119",
    "source_id": "cisa-kev",
    "source": "CISA KEV · Explotadas activamente",
@@ -741,23 +760,6 @@
    "tags": [
     "Cisco",
     "nginx"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:5d82a586a1d9a2b9",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en el módulo de NACEX para PrestaShop",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-modulo-de-nacex-para-prestashop",
-   "published": "2026-12-14T08:33:17Z",
-   "severity": "critical",
-   "summary": "Afecta a: Módulo de NACEX para PrestaShop. — INCIBE ha coordinado la publicación de 4 vulnerabilidades: 1 de severidad crítica y 3 de severidad media, que afectan al módulo de NACEX para PrestaShop, que permite gestionar los envíos de una tienda en línea. Las vulnerabilidades han sido descubiertas por Hugo Leal Vara investigador de Greenlock Cybersecurity. A estas vulnerabilidades se les han asig…",
-   "cves": [],
-   "tags": [
-    "PrestaShop"
    ],
    "pyme": true,
    "kev": false,
@@ -2071,8 +2073,8 @@
    "components": [
     {
      "name": "Hosting web",
-     "status": "partial_outage",
-     "detail": "25 de 41 componente(s) con incidencias"
+     "status": "maintenance",
+     "detail": "26 de 41 componente(s) con incidencias"
     },
     {
      "name": "Correo",
@@ -2123,6 +2125,12 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/yq0j7p4tlbc4"
+    },
+    {
+     "title": "[GRA/BHS][Web Hosting] - Clusters PHP maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/2lhzy3p1rncx"
     },
     {
      "title": "[Global][Web Hosting] - Filerz maintenance notification",
@@ -2605,7 +2613,7 @@
    "incidents": [
     {
      "title": "Network Performance Issues in Asia Pacific",
-     "status": "investigating",
+     "status": "monitoring",
      "impact": "degraded",
      "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
     }
@@ -2993,7 +3001,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 821,
+   "latency_ms": 666,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3005,7 +3013,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1421,
+   "latency_ms": 1096,
    "since": "2026-12-17T06:37:40Z",
    "detail": "",
    "fails": 0
@@ -3017,7 +3025,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1075,
+   "latency_ms": 453,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3029,7 +3037,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 791,
+   "latency_ms": 723,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3041,7 +3049,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 84,
+   "latency_ms": 95,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3053,7 +3061,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1012,
+   "latency_ms": 273,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3065,7 +3073,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 434,
+   "latency_ms": 400,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3077,7 +3085,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 617,
+   "latency_ms": 539,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -3089,7 +3097,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1568,
+   "latency_ms": 1348,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3101,7 +3109,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 839,
+   "latency_ms": 1061,
    "since": "2026-12-17T04:07:44Z",
    "detail": "",
    "fails": 0
@@ -3113,7 +3121,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1548,
+   "latency_ms": 1090,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3125,7 +3133,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 356,
+   "latency_ms": 330,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3137,7 +3145,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 555,
+   "latency_ms": 466,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3149,7 +3157,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 251,
+   "latency_ms": 148,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3161,7 +3169,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 395,
+   "latency_ms": 128,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3173,7 +3181,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 237,
+   "latency_ms": 37,
    "since": "2026-12-16T14:07:37Z",
    "detail": "",
    "fails": 0
@@ -3185,7 +3193,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 122,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3197,7 +3205,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 800,
+   "latency_ms": 694,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3209,7 +3217,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 997,
+   "latency_ms": 1490,
    "since": "2026-12-17T09:07:38Z",
    "detail": "",
    "fails": 0
@@ -3221,7 +3229,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 583,
+   "latency_ms": 581,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3233,7 +3241,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 800,
+   "latency_ms": 805,
    "since": "2026-12-17T09:07:38Z",
    "detail": "",
    "fails": 0
@@ -3245,7 +3253,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1337,
+   "latency_ms": 1188,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3255,19 +3263,19 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos/feed (Caused by ConnectTimeoutError(<HTT",
-   "fails": 27,
-   "failing_since": "2026-12-16T21:39:15Z",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
    "transient": false
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /empresas/avisos/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-   "fails": 26,
-   "failing_since": "2026-12-16T22:09:08Z",
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
    "transient": false
   },
   {
@@ -5252,5 +5260,5 @@
    "components": []
   }
  ],
- "fingerprint": "1ae3a41363a7151b9a55c2af95d041c329c024480d9cad4c403c16a9c2735855"
+ "fingerprint": "587407913b8d39db27150171fbfbb002ebb69646991134ce13c2c895129f85d6"
 }
