@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-16T23:38:10Z",
+ "generated_at": "2026-12-17T00:08:15Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 99,
-  "alerts_critical_24h": 19,
-  "alerts_critical_7d": 25,
-  "kev_7d": 29,
+  "alerts_total": 98,
+  "alerts_critical_24h": 7,
+  "alerts_critical_7d": 22,
+  "kev_7d": 25,
   "services_down": 2,
   "services_degraded": 5,
   "services_total": 61,
@@ -1935,25 +1935,6 @@
    "pyme": false,
    "kev": false,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-115731",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Perforce Puppet Enterprise: Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
-   "published": "2026-11-17T00:00:00Z",
-   "severity": "high",
-   "summary": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without stron…",
-   "cves": [
-    "CVE-2026-115731"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -3055,7 +3036,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 366,
+   "latency_ms": 381,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -3067,7 +3048,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 661,
+   "latency_ms": 645,
    "since": "2026-12-07T07:37:35Z",
    "detail": "",
    "fails": 0
@@ -3079,7 +3060,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 614,
+   "latency_ms": 363,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3091,7 +3072,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 441,
+   "latency_ms": 429,
    "since": "2026-12-16T23:37:36Z",
    "detail": "",
    "fails": 0
@@ -3103,7 +3084,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 337,
+   "latency_ms": 85,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3115,7 +3096,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 230,
+   "latency_ms": 269,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3127,7 +3108,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 197,
+   "latency_ms": 227,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3139,7 +3120,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 346,
+   "latency_ms": 380,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -3151,7 +3132,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 844,
+   "latency_ms": 887,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3163,7 +3144,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 411,
+   "latency_ms": 485,
    "since": "2026-12-14T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3175,7 +3156,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 668,
+   "latency_ms": 666,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3187,7 +3168,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 580,
+   "latency_ms": 452,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3199,7 +3180,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 580,
+   "latency_ms": 142,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3211,7 +3192,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 111,
+   "latency_ms": 133,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3223,7 +3204,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 77,
+   "latency_ms": 56,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3235,7 +3216,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 63,
+   "latency_ms": 97,
    "since": "2026-12-16T14:07:37Z",
    "detail": "",
    "fails": 0
@@ -3247,7 +3228,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 128,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3259,7 +3240,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 495,
+   "latency_ms": 472,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3271,7 +3252,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 742,
+   "latency_ms": 713,
    "since": "2026-12-16T23:37:37Z",
    "detail": "",
    "fails": 0
@@ -3283,7 +3264,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 331,
+   "latency_ms": 153,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3295,7 +3276,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 555,
+   "latency_ms": 440,
    "since": "2026-12-16T23:37:37Z",
    "detail": "",
    "fails": 0
@@ -3319,7 +3300,7 @@
    "name": "INCIBE-CERT · Avisos técnicos",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos/feed (Caused by ConnectTimeoutError(<HTT",
-   "fails": 5,
+   "fails": 6,
    "failing_since": "2026-12-16T21:39:15Z",
    "transient": false
   },
@@ -3328,7 +3309,7 @@
    "name": "INCIBE · Avisos para empresas",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /empresas/avisos/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-   "fails": 4,
+   "fails": 5,
    "failing_since": "2026-12-16T22:09:08Z",
    "transient": false
   },
@@ -5084,21 +5065,6 @@
    ]
   },
   {
-   "id": "teamviewer@2026-12-09T21:08:30Z",
-   "svc": "teamviewer",
-   "name": "TeamViewer",
-   "kind": "cloud",
-   "group": "Acceso remoto y RMM",
-   "status": "maintenance",
-   "start": "2026-12-09T21:08:30Z",
-   "end": "2026-12-10T00:07:56Z",
-   "detail": "Blocked connections - Security Bulletin",
-   "components": [
-    "Conexiones",
-    "Management Console"
-   ]
-  },
-  {
    "id": "scaleway@2026-12-09T08:07:40Z",
    "svc": "scaleway",
    "name": "Scaleway",
@@ -5200,5 +5166,5 @@
    "components": []
   }
  ],
- "fingerprint": "a36f547569fb1f5c5f6bd1cec6f8ece67959fced99284212d2191b625fb4b38c"
+ "fingerprint": "c1b5942fe1bdf7cba3e2a1eea0b097fb097851663e944c4c8ddc61d3a50a68af"
 }
