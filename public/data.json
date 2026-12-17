@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-17T21:09:38Z",
+ "generated_at": "2026-12-17T21:37:43Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 23,
   "kev_7d": 28,
   "services_down": 2,
-  "services_degraded": 5,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2126,7 +2126,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Correo",
+   "description": "Afectado: Hosting web, Correo, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -2155,8 +2155,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "operational",
-     "detail": "48 componente(s) operativo(s)"
+     "status": "maintenance",
+     "detail": "1 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -2194,6 +2194,12 @@
      "status": "mantenimiento",
      "impact": "maintenance",
      "url": "https://stspg.io/2lhzy3p1rncx"
+    },
+    {
+     "title": "[RBX4][Dedicated Servers] - Servers relocation maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/x1q2ydlcwvdh"
     }
    ]
   },
@@ -2302,23 +2308,6 @@
      "status": "identified",
      "impact": "degraded",
      "url": "https://stspg.io/cblqtl1d7fws"
-    }
-   ]
-  },
-  {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "maintenance",
-   "description": "1 incidencia(s) abierta(s)",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Maintenance work on the webmail system (webmail.your-server.de)",
-     "status": "act. 17/12 10:57",
-     "impact": "maintenance",
-     "url": "https://status.hetzner.com/incident/5e144367-0da0-4863-a081-dad560db9bcb"
     }
    ]
   },
@@ -2451,6 +2440,16 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
    "incidents": []
   },
   {
@@ -3058,7 +3057,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 650,
+   "latency_ms": 484,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3070,7 +3069,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1094,
+   "latency_ms": 787,
    "since": "2026-12-17T06:37:40Z",
    "detail": "",
    "fails": 0
@@ -3082,7 +3081,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 504,
+   "latency_ms": 1004,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3094,7 +3093,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 659,
+   "latency_ms": 539,
    "since": "2026-12-17T20:07:39Z",
    "detail": "",
    "fails": 0
@@ -3106,7 +3105,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 53,
+   "latency_ms": 91,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3118,7 +3117,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 638,
+   "latency_ms": 698,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3130,7 +3129,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 383,
+   "latency_ms": 312,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3142,7 +3141,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 525,
+   "latency_ms": 394,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3154,7 +3153,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1283,
+   "latency_ms": 1100,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3166,7 +3165,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 893,
+   "latency_ms": 497,
    "since": "2026-12-17T04:07:44Z",
    "detail": "",
    "fails": 0
@@ -3178,7 +3177,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1148,
+   "latency_ms": 775,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3190,7 +3189,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 354,
+   "latency_ms": 739,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3202,7 +3201,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 256,
+   "latency_ms": 279,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3214,7 +3213,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 121,
+   "latency_ms": 117,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3226,7 +3225,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 87,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3238,7 +3237,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 44,
+   "latency_ms": 91,
    "since": "2026-12-17T19:07:37Z",
    "detail": "",
    "fails": 0
@@ -3250,7 +3249,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 278,
+   "latency_ms": 166,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3262,7 +3261,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 729,
+   "latency_ms": 534,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3274,7 +3273,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1017,
+   "latency_ms": 1187,
    "since": "2026-12-17T20:07:40Z",
    "detail": "",
    "fails": 0
@@ -3286,7 +3285,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 471,
+   "latency_ms": 486,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3298,7 +3297,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 698,
+   "latency_ms": 636,
    "since": "2026-12-17T20:07:40Z",
    "detail": "",
    "fails": 0
@@ -3310,7 +3309,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1417,
+   "latency_ms": 1041,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3329,11 +3328,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-17T21:09:38Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3741,7 +3740,7 @@
    "group": "VPS, hosting y servidores",
    "status": "maintenance",
    "start": "2026-12-17T21:09:38Z",
-   "end": null,
+   "end": "2026-12-17T21:37:43Z",
    "detail": "Maintenance work on the webmail system (webmail.your-server.de)",
    "components": []
   },
@@ -5373,5 +5372,5 @@
    "components": []
   }
  ],
- "fingerprint": "91394f9acf85b258365996a16b566df4da141c73ea6ff6b36b5e8d44fdde5c87"
+ "fingerprint": "a9f82a6524f86534a5865346f72a33e829b5b16549dbc46e5d9fac9abbeba624"
 }
