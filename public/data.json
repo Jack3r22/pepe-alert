@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-17T08:38:20Z",
+ "generated_at": "2026-12-17T09:08:11Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 98,
+  "alerts_total": 96,
   "alerts_critical_24h": 7,
   "alerts_critical_7d": 22,
   "kev_7d": 25,
   "services_down": 2,
-  "services_degraded": 7,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 2,
   "sources_total": 46
@@ -1903,38 +1903,6 @@
    "pyme": true,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "incibe-empresas:2598daacf06b53d1",
-   "source_id": "incibe-empresas",
-   "source": "INCIBE · Avisos para empresas",
-   "title": "Múltiples vulnerabilidades en equipos de red de Zyxel",
-   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-equipos-de-red-de-zyxel",
-   "published": "2026-11-17T08:44:15Z",
-   "severity": "critical",
-   "summary": "Afecta a: Versiones de firmware de estos modelos, según las tablas de Zyxel por vulnerabilidad . Equipos DSL/Ethernet (CPE): DX3300-T0, DX3300-T1, DX3301-T0, DX4510-B0, DX4510-B1, DX5401-B1, EE3301-00, EE5301-00, EE6510-10, EMG3525-T50B, EMG5523-T50B, EMG6726-B10A, EX2210-T0, EX3300-T0, EX3300-T1, EX3301-T0, EX3500-T0, EX3501-T0, EX3510-B0, EX3510-B1, EX3600-T0, EX5401-B1, EX5510-B0, EX5512-T0, E…",
-   "cves": [],
-   "tags": [
-    "Zyxel"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-empresas:7007289d4684e3b8",
-   "source_id": "incibe-empresas",
-   "source": "INCIBE · Avisos para empresas",
-   "title": "Múltiples vulnerabilidades en productos de Onyx Graphics",
-   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-productos-de-onyx-graphics",
-   "published": "2026-11-17T08:44:14Z",
-   "severity": "critical",
-   "summary": "Afecta a: ONYX Thrive, ONYX PosterShop y ONYX RIPCenter 25.5 para Windows. ONYX Data Access para Windows, en su versión actualmente distribuida. Versiones anteriores de estos productos, según Onyx Graphics. — Onyx Graphics, en coordinación con el equipo de seguridad de Canon EMEA, ha publicado información sobre 2 vulnerabilidades de severidad crítica en Java, componente incluido en sus productos.…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -2099,7 +2067,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Correo",
+   "description": "Afectado: Hosting web, Correo, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -2128,8 +2096,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "operational",
-     "detail": "48 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -2155,6 +2123,12 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/yq0j7p4tlbc4"
+    },
+    {
+     "title": "[RBX3][Dedicated Servers] - Rack 42B08 incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/n648g2687hww"
     }
    ]
   },
@@ -2294,16 +2268,16 @@
      "url": "https://status.hetzner.com/incident/b48a6b89-4fbb-4965-8a1f-fadb673cc0b2"
     },
     {
-     "title": "UPS function tests in FSN1-DC17",
-     "status": "act. 16/12 14:23",
-     "impact": "degraded",
-     "url": "https://status.hetzner.com/incident/c66d3725-e7e6-4d64-946c-63654cbe3f15"
+     "title": "Maintenance of Inference",
+     "status": "act. 16/12 17:18",
+     "impact": "maintenance",
+     "url": "https://status.hetzner.com/incident/845e34a7-9aa4-41d4-89d3-aa6b31afd9ba"
     },
     {
-     "title": "Maintenance UPS systems in HEL1-DC11",
-     "status": "act. 17/12 07:57",
-     "impact": "maintenance",
-     "url": "https://status.hetzner.com/incident/6a7e07de-ddd3-49fe-8852-cb3a6e6a2876"
+     "title": "UPS function tests in HEL1-DC11",
+     "status": "act. 17/12 10:07",
+     "impact": "degraded",
+     "url": "https://status.hetzner.com/incident/f46cfb2a-7e20-4b70-b239-7515c740b409"
     }
    ]
   },
@@ -3036,7 +3010,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 426,
+   "latency_ms": 655,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3048,7 +3022,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 615,
+   "latency_ms": 1110,
    "since": "2026-12-17T06:37:40Z",
    "detail": "",
    "fails": 0
@@ -3060,7 +3034,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 196,
+   "latency_ms": 639,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3072,7 +3046,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 482,
+   "latency_ms": 684,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3084,7 +3058,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 318,
+   "latency_ms": 91,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3096,7 +3070,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 468,
+   "latency_ms": 932,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3108,7 +3082,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 237,
+   "latency_ms": 418,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3120,7 +3094,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 359,
+   "latency_ms": 555,
    "since": "2026-12-16T08:37:37Z",
    "detail": "",
    "fails": 0
@@ -3132,7 +3106,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 930,
+   "latency_ms": 1348,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3144,7 +3118,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 411,
+   "latency_ms": 916,
    "since": "2026-12-17T04:07:44Z",
    "detail": "",
    "fails": 0
@@ -3156,7 +3130,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 712,
+   "latency_ms": 1160,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3168,7 +3142,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 304,
+   "latency_ms": 930,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3180,7 +3154,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 451,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3192,7 +3166,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 79,
+   "latency_ms": 151,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3204,7 +3178,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 83,
+   "latency_ms": 120,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3216,7 +3190,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 106,
    "since": "2026-12-16T14:07:37Z",
    "detail": "",
    "fails": 0
@@ -3228,7 +3202,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 111,
+   "latency_ms": 89,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3240,7 +3214,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 635,
+   "latency_ms": 697,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3250,12 +3224,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-17T08:38:18Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 1029,
+   "since": "2026-12-17T09:07:38Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "ovh-manager",
@@ -3264,7 +3238,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 254,
+   "latency_ms": 454,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3274,12 +3248,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "degraded",
-   "http_code": 503,
-   "latency_ms": 566,
-   "since": "2026-12-17T08:37:50Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 833,
+   "since": "2026-12-17T09:07:38Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -3288,7 +3262,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 988,
+   "latency_ms": 1536,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3300,7 +3274,7 @@
    "name": "INCIBE-CERT · Avisos técnicos",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos/feed (Caused by ConnectTimeoutError(<HTT",
-   "fails": 20,
+   "fails": 21,
    "failing_since": "2026-12-16T21:39:15Z",
    "transient": false
   },
@@ -3309,7 +3283,7 @@
    "name": "INCIBE · Avisos para empresas",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /empresas/avisos/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
-   "fails": 19,
+   "fails": 20,
    "failing_since": "2026-12-16T22:09:08Z",
    "transient": false
   },
@@ -3719,7 +3693,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-17T08:38:20Z",
-   "end": null,
+   "end": "2026-12-17T09:08:11Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3731,7 +3705,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-17T08:38:20Z",
-   "end": null,
+   "end": "2026-12-17T09:08:11Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -5308,5 +5282,5 @@
    "components": []
   }
  ],
- "fingerprint": "0d2c2a8a69f2d3b9f905748a2a578bbead67ca300bd8ed6974538357d982b632"
+ "fingerprint": "343281a6d03896f01f01a214551cbf38b76c60261cd318e517b3b756c738468d"
 }
