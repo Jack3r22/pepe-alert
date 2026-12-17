@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-17T17:39:00Z",
+ "generated_at": "2026-12-17T18:08:26Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 96,
+  "alerts_total": 98,
   "alerts_critical_24h": 3,
   "alerts_critical_7d": 23,
-  "kev_7d": 25,
+  "kev_7d": 27,
   "services_down": 2,
   "services_degraded": 6,
   "services_total": 61,
@@ -174,6 +174,44 @@
    "tags": [],
    "pyme": false,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-151754",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "published": "2026-12-17T00:00:00Z",
+   "severity": "high",
+   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD…",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-154269",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Drupal Core: Drupal Core Missing Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+   "published": "2026-12-17T00:00:00Z",
+   "severity": "high",
+   "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compli…",
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -3002,7 +3040,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 526,
+   "latency_ms": 412,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3014,7 +3052,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 909,
+   "latency_ms": 662,
    "since": "2026-12-17T06:37:40Z",
    "detail": "",
    "fails": 0
@@ -3026,7 +3064,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 430,
+   "latency_ms": 711,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3038,7 +3076,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 852,
+   "latency_ms": 484,
    "since": "2026-12-17T14:07:39Z",
    "detail": "",
    "fails": 0
@@ -3050,7 +3088,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 160,
+   "latency_ms": 53,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3062,7 +3100,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 745,
+   "latency_ms": 349,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3074,7 +3112,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 334,
+   "latency_ms": 208,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3086,7 +3124,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 470,
+   "latency_ms": 361,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3098,7 +3136,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1150,
+   "latency_ms": 883,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3110,7 +3148,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 725,
+   "latency_ms": 399,
    "since": "2026-12-17T04:07:44Z",
    "detail": "",
    "fails": 0
@@ -3122,7 +3160,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 933,
+   "latency_ms": 680,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3134,7 +3172,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 556,
+   "latency_ms": 645,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3146,7 +3184,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 169,
+   "latency_ms": 183,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3158,7 +3196,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 79,
+   "latency_ms": 153,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3170,7 +3208,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 67,
+   "latency_ms": 70,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3182,7 +3220,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 79,
+   "latency_ms": 91,
    "since": "2026-12-16T14:07:37Z",
    "detail": "",
    "fails": 0
@@ -3194,7 +3232,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 179,
+   "latency_ms": 129,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3206,7 +3244,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 571,
+   "latency_ms": 475,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3218,7 +3256,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 916,
+   "latency_ms": 712,
    "since": "2026-12-17T09:07:38Z",
    "detail": "",
    "fails": 0
@@ -3230,7 +3268,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 617,
+   "latency_ms": 277,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3242,7 +3280,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 627,
+   "latency_ms": 442,
    "since": "2026-12-17T09:07:38Z",
    "detail": "",
    "fails": 0
@@ -3254,7 +3292,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1334,
+   "latency_ms": 1258,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3264,11 +3302,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
+   "fails": 1,
+   "failing_since": "2026-12-17T18:08:26Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
@@ -5257,5 +5295,5 @@
    "components": []
   }
  ],
- "fingerprint": "b685bb84b1b6c9250a0cd9d7a45bb822a99d4cad2760faa0c814209d89075dfb"
+ "fingerprint": "99d9543afd07ec141c5ba293869d48cbd53a55d44a63e91035acdb0e0ac6f8eb"
 }
