@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-18T13:07:48Z",
+ "generated_at": "2026-12-18T14:07:53Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 24,
   "kev_7d": 27,
   "services_down": 3,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2207,22 +2207,22 @@
      "url": "https://stspg.io/hv00gvkb086x"
     },
     {
-     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
-     "status": "scheduled",
-     "impact": "maintenance",
-     "url": "https://stspg.io/lc4fdp3fpyks"
-    },
-    {
-     "title": "Herramientas de clientes no disponibles",
-     "status": "monitoring",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/94z8yql1gwc1"
-    },
-    {
      "title": "Nuevas actualizaciones de seguridad de PHP disponibles",
      "status": "identified",
      "impact": "maintenance",
      "url": "https://stspg.io/cblqtl1d7fws"
+    },
+    {
+     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/n6m3z0kmj7kl"
+    },
+    {
+     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
+     "status": "monitoring",
+     "impact": "maintenance",
+     "url": "https://stspg.io/g7y3flj1qp2q"
     }
    ]
   },
@@ -2799,8 +2799,8 @@
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
    "url": "https://status.anydesk.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
+   "status": "maintenance",
+   "description": "Afectado: Cuenta y portal",
    "components": [
     {
      "name": "Red Europa",
@@ -2809,11 +2809,18 @@
     },
     {
      "name": "Cuenta y portal",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
+     "status": "maintenance",
+     "detail": "1 de 2 componente(s) con incidencias"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Scheduled customer portal maintenance · 18th - 19th December",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/s0gjqwm2t6xj"
+    }
+   ]
   },
   {
    "id": "ninjaone",
@@ -2884,6 +2891,12 @@
      "status": "monitoring",
      "impact": "degraded",
      "url": "https://stspg.io/4tpr1q19vhv8"
+    },
+    {
+     "title": "Network Maintenance in Chennai Datacenter : December 18, 2026",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/6g8t54jdj772"
     },
     {
      "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
@@ -2962,7 +2975,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 652,
+   "latency_ms": 375,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2974,7 +2987,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1101,
+   "latency_ms": 684,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2986,7 +2999,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1311,
+   "latency_ms": 339,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2998,7 +3011,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 650,
+   "latency_ms": 455,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3010,7 +3023,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 68,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3022,7 +3035,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 666,
+   "latency_ms": 95,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3034,7 +3047,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 369,
+   "latency_ms": 245,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3046,7 +3059,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 545,
+   "latency_ms": 373,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3058,7 +3071,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1276,
+   "latency_ms": 879,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3070,7 +3083,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 913,
+   "latency_ms": 387,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3082,7 +3095,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1052,
+   "latency_ms": 802,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3094,7 +3107,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 992,
+   "latency_ms": 229,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3106,7 +3119,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 619,
+   "latency_ms": 196,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3118,7 +3131,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 123,
+   "latency_ms": 137,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3130,7 +3143,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 56,
+   "latency_ms": 68,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3142,7 +3155,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 30,
+   "latency_ms": 31,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3154,7 +3167,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 255,
+   "latency_ms": 113,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3166,7 +3179,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 702,
+   "latency_ms": 470,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3178,7 +3191,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1085,
+   "latency_ms": 699,
    "since": "2026-12-18T11:07:42Z",
    "detail": "",
    "fails": 0
@@ -3190,7 +3203,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 405,
+   "latency_ms": 259,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3202,7 +3215,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 716,
+   "latency_ms": 447,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3214,7 +3227,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1148,
+   "latency_ms": 1283,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3637,6 +3650,20 @@
   }
  ],
  "history": [
+  {
+   "id": "anydesk@2026-12-18T14:07:53Z",
+   "svc": "anydesk",
+   "name": "AnyDesk",
+   "kind": "cloud",
+   "group": "Acceso remoto y RMM",
+   "status": "maintenance",
+   "start": "2026-12-18T14:07:53Z",
+   "end": null,
+   "detail": "Scheduled customer portal maintenance · 18th - 19th December",
+   "components": [
+    "Cuenta y portal"
+   ]
+  },
   {
    "id": "hetzner@2026-12-18T13:07:48Z",
    "svc": "hetzner",
@@ -5482,5 +5509,5 @@
    "components": []
   }
  ],
- "fingerprint": "3b12aae256541c51e0923f80e09facad08f135e51a51522761d92e63f9c7075d"
+ "fingerprint": "1c2625464803d3410b8aac8e7ec0c0107fa490499d7c74c35632213c5f0fa040"
 }
