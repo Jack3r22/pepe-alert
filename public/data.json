@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-17T23:07:49Z",
+ "generated_at": "2026-12-18T00:08:58Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 99,
+  "alerts_total": 95,
   "alerts_critical_24h": 4,
   "alerts_critical_7d": 23,
-  "kev_7d": 28,
+  "kev_7d": 27,
   "services_down": 2,
   "services_degraded": 4,
   "services_total": 61,
@@ -1883,85 +1883,6 @@
    "pyme": true,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2024-10441",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Synology DiskStation Manager (DSM): Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
-   "published": "2026-11-18T00:00:00Z",
-   "severity": "critical",
-   "summary": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in…",
-   "cves": [
-    "CVE-2024-10441"
-   ],
-   "tags": [
-    "Explotada",
-    "Ransomware",
-    "Synology"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": true
-  },
-  {
-   "id": "cisa-kev:CVE-2026-40217",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-   "published": "2026-11-18T00:00:00Z",
-   "severity": "high",
-   "summary": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “F…",
-   "cves": [
-    "CVE-2026-40217"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-90817",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Vanderbilt University Research Electronic Data Capture (REDCap): Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
-   "published": "2026-11-18T00:00:00Z",
-   "severity": "high",
-   "summary": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processin…",
-   "cves": [
-    "CVE-2026-90817"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-90436",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Apache Axis: Apache Axis Unsafe Reflection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
-   "published": "2026-11-18T00:00:00Z",
-   "severity": "critical",
-   "summary": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised……",
-   "cves": [
-    "CVE-2026-90436"
-   ],
-   "tags": [
-    "Apache",
-    "Explotada"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -3051,7 +2972,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 502,
+   "latency_ms": 601,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3063,7 +2984,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 714,
+   "latency_ms": 1000,
    "since": "2026-12-17T06:37:40Z",
    "detail": "",
    "fails": 0
@@ -3075,7 +2996,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 309,
+   "latency_ms": 1000,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3087,7 +3008,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 791,
+   "latency_ms": 656,
    "since": "2026-12-17T20:07:39Z",
    "detail": "",
    "fails": 0
@@ -3099,7 +3020,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 579,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3111,7 +3032,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 377,
+   "latency_ms": 298,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3123,7 +3044,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 247,
+   "latency_ms": 359,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3135,7 +3056,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 415,
+   "latency_ms": 671,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3147,7 +3068,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1019,
+   "latency_ms": 1228,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3159,7 +3080,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 625,
+   "latency_ms": 902,
    "since": "2026-12-17T04:07:44Z",
    "detail": "",
    "fails": 0
@@ -3171,7 +3092,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 828,
+   "latency_ms": 984,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3183,7 +3104,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1693,
+   "latency_ms": 601,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -3195,7 +3116,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 403,
+   "latency_ms": 222,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3207,7 +3128,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 134,
+   "latency_ms": 111,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3219,7 +3140,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 124,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3231,7 +3152,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 40,
+   "latency_ms": 190,
    "since": "2026-12-17T19:07:37Z",
    "detail": "",
    "fails": 0
@@ -3243,7 +3164,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 98,
+   "latency_ms": 192,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3255,7 +3176,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 495,
+   "latency_ms": 670,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3267,7 +3188,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1208,
+   "latency_ms": 928,
    "since": "2026-12-17T20:07:40Z",
    "detail": "",
    "fails": 0
@@ -3279,7 +3200,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 489,
+   "latency_ms": 522,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3291,7 +3212,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 587,
+   "latency_ms": 685,
    "since": "2026-12-17T20:07:40Z",
    "detail": "",
    "fails": 0
@@ -3303,7 +3224,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1391,
+   "latency_ms": 1671,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -5269,18 +5190,6 @@
    "components": []
   },
   {
-   "id": "docker@2026-12-10T23:08:39Z",
-   "svc": "docker",
-   "name": "Docker Hub",
-   "kind": "cloud",
-   "group": "Colaboración y desarrollo",
-   "status": "partial_outage",
-   "start": "2026-12-10T23:08:39Z",
-   "end": "2026-12-10T23:40:02Z",
-   "detail": "hub.docker.com is having trouble loading",
-   "components": []
-  },
-  {
    "id": "scaleway@2026-12-09T08:07:40Z",
    "svc": "scaleway",
    "name": "Scaleway",
@@ -5366,5 +5275,5 @@
    "components": []
   }
  ],
- "fingerprint": "8d62f5ec126b75da670dbb7757d9de8c3bb8a74faa4d22cb3836761be6781b12"
+ "fingerprint": "4d8065e21327339abdbf812ec49138451498610137d2c045031e27406533d36d"
 }
