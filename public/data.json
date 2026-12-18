@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-18T15:38:35Z",
+ "generated_at": "2026-12-18T16:07:53Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 24,
   "kev_7d": 27,
   "services_down": 3,
-  "services_degraded": 7,
+  "services_degraded": 6,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2872,6 +2872,23 @@
    ]
   },
   {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.dropbox.com",
+   "status": "degraded",
+   "description": "Partially Degraded Service",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Dropbox Chat is not working as expected for some users",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/cwqhlcdx6zyx"
+    }
+   ]
+  },
+  {
    "id": "zoom",
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
@@ -2937,16 +2954,6 @@
    "incidents": []
   },
   {
-   "id": "dropbox",
-   "name": "Dropbox",
-   "group": "Colaboración y desarrollo",
-   "url": "https://status.dropbox.com",
-   "status": "operational",
-   "description": "All Systems Operational",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "github",
    "name": "GitHub",
    "group": "Colaboración y desarrollo",
@@ -2975,7 +2982,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 785,
+   "latency_ms": 436,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2987,7 +2994,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1338,
+   "latency_ms": 619,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2999,7 +3006,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 805,
+   "latency_ms": 422,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3011,7 +3018,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1155,
+   "latency_ms": 468,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3023,7 +3030,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 56,
+   "latency_ms": 75,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3035,7 +3042,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 307,
+   "latency_ms": 115,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3047,7 +3054,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 394,
+   "latency_ms": 245,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3059,7 +3066,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 610,
+   "latency_ms": 379,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3071,7 +3078,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1563,
+   "latency_ms": 887,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3083,7 +3090,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 973,
+   "latency_ms": 400,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3095,7 +3102,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 611,
+   "latency_ms": 940,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3107,7 +3114,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 359,
+   "latency_ms": 319,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3119,7 +3126,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 769,
+   "latency_ms": 164,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3131,7 +3138,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 234,
+   "latency_ms": 142,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3143,7 +3150,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 407,
+   "latency_ms": 258,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3155,7 +3162,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 255,
+   "latency_ms": 58,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3167,7 +3174,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 114,
+   "latency_ms": 136,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3179,7 +3186,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 734,
+   "latency_ms": 475,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3189,12 +3196,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-18T15:38:35Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 769,
+   "since": "2026-12-18T16:07:41Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "ovh-manager",
@@ -3203,7 +3210,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 640,
+   "latency_ms": 364,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3213,12 +3220,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "degraded",
-   "http_code": 503,
-   "latency_ms": 610,
-   "since": "2026-12-18T15:38:06Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 476,
+   "since": "2026-12-18T16:07:41Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -3227,7 +3234,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1260,
+   "latency_ms": 954,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3651,6 +3658,18 @@
  ],
  "history": [
   {
+   "id": "dropbox@2026-12-18T16:07:53Z",
+   "svc": "dropbox",
+   "name": "Dropbox",
+   "kind": "cloud",
+   "group": "Colaboración y desarrollo",
+   "status": "degraded",
+   "start": "2026-12-18T16:07:53Z",
+   "end": null,
+   "detail": "Dropbox Chat is not working as expected for some users",
+   "components": []
+  },
+  {
    "id": "dinahosting-panel@2026-12-18T15:38:35Z",
    "svc": "dinahosting-panel",
    "name": "Dinahosting · Panel",
@@ -3658,7 +3677,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-18T15:38:35Z",
-   "end": null,
+   "end": "2026-12-18T16:07:53Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3670,7 +3689,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-18T15:38:35Z",
-   "end": null,
+   "end": "2026-12-18T16:07:53Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -5497,5 +5516,5 @@
    "components": []
   }
  ],
- "fingerprint": "a9a1729908e6ae9ca679c8fb36afd3d11dc3b7dc308c9ca8041878f0d3885d45"
+ "fingerprint": "34347a3547307c25129ee772f981fb020516ce849e67eead29c6af6b026afa32"
 }
