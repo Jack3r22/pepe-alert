@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-18T09:45:32Z",
+ "generated_at": "2026-12-18T10:09:37Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
-  "overall": "major_outage",
+  "overall": "partial_outage",
   "alerts_total": 95,
   "alerts_critical_24h": 2,
   "alerts_critical_7d": 23,
   "kev_7d": 27,
-  "services_down": 4,
-  "services_degraded": 7,
+  "services_down": 2,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2042,41 +2042,6 @@
    "incidents": []
   },
   {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": "https://www.arsys-status.es",
-   "status": "partial_outage",
-   "description": "Partial System Outage",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
-     "status": "scheduled",
-     "impact": "maintenance",
-     "url": "https://stspg.io/648l887s4nj8"
-    },
-    {
-     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
-     "status": "scheduled",
-     "impact": "maintenance",
-     "url": "https://stspg.io/lc4fdp3fpyks"
-    },
-    {
-     "title": "Herramientas de clientes no disponibles",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/94z8yql1gwc1"
-    },
-    {
-     "title": "Nuevas actualizaciones de seguridad de PHP disponibles",
-     "status": "identified",
-     "impact": "maintenance",
-     "url": "https://stspg.io/cblqtl1d7fws"
-    }
-   ]
-  },
-  {
    "id": "ovhcloud",
    "name": "OVHcloud",
    "group": "VPS, hosting y servidores",
@@ -2193,6 +2158,41 @@
      "status": "investigating",
      "impact": "degraded",
      "url": "https://stspg.io/m3f9hqjk9yzt"
+    }
+   ]
+  },
+  {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.arsys-status.es",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
+     "status": "scheduled",
+     "impact": "maintenance",
+     "url": "https://stspg.io/648l887s4nj8"
+    },
+    {
+     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
+     "status": "scheduled",
+     "impact": "maintenance",
+     "url": "https://stspg.io/lc4fdp3fpyks"
+    },
+    {
+     "title": "Herramientas de clientes no disponibles",
+     "status": "monitoring",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/94z8yql1gwc1"
+    },
+    {
+     "title": "Nuevas actualizaciones de seguridad de PHP disponibles",
+     "status": "identified",
+     "impact": "maintenance",
+     "url": "https://stspg.io/cblqtl1d7fws"
     }
    ]
   },
@@ -2936,7 +2936,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 866,
+   "latency_ms": 548,
    "since": "2026-12-17T06:37:39Z",
    "detail": "",
    "fails": 0
@@ -2948,7 +2948,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1169,
+   "latency_ms": 884,
    "since": "2026-12-17T06:37:40Z",
    "detail": "",
    "fails": 0
@@ -2960,7 +2960,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 824,
+   "latency_ms": 551,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -2972,7 +2972,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1196,
+   "latency_ms": 873,
    "since": "2026-12-18T09:37:53Z",
    "detail": "",
    "fails": 0
@@ -2984,7 +2984,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 109,
+   "latency_ms": 180,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -2996,7 +2996,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 866,
+   "latency_ms": 547,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3008,7 +3008,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 394,
+   "latency_ms": 323,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3020,7 +3020,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 606,
+   "latency_ms": 466,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3032,7 +3032,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1519,
+   "latency_ms": 1072,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3042,12 +3042,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-18T09:38:25Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 678,
+   "since": "2026-12-18T10:07:42Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "dgt",
@@ -3056,7 +3056,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1323,
+   "latency_ms": 1142,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3066,11 +3066,11 @@
    "name": "Redsys · TPV virtual (SIS)",
    "group": "Pagos",
    "url": "https://sis.redsys.es/sis/realizarPago",
-   "status": "degraded",
-   "http_code": 403,
-   "latency_ms": 300,
-   "since": "2026-12-18T09:37:52Z",
-   "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 257,
+   "since": "2026-12-18T10:07:42Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -3080,7 +3080,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 720,
+   "latency_ms": 141,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3092,7 +3092,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 277,
+   "latency_ms": 70,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3104,7 +3104,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 530,
+   "latency_ms": 83,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3114,11 +3114,11 @@
    "name": "Portal Microsoft 365",
    "group": "Accesos cloud",
    "url": "https://www.office.com/",
-   "status": "degraded",
-   "http_code": 403,
-   "latency_ms": 178,
-   "since": "2026-12-18T09:37:52Z",
-   "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 106,
+   "since": "2026-12-18T10:07:42Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -3128,7 +3128,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 124,
+   "latency_ms": 155,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3140,7 +3140,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 745,
+   "latency_ms": 573,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3150,12 +3150,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-18T09:38:25Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 908,
+   "since": "2026-12-18T10:07:43Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "ovh-manager",
@@ -3164,7 +3164,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 288,
+   "latency_ms": 646,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3174,12 +3174,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "major_outage",
-   "http_code": 503,
-   "latency_ms": 612,
-   "since": "2026-12-18T09:37:57Z",
-   "detail": "HTTP 503",
-   "fails": 2
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 648,
+   "since": "2026-12-18T10:07:42Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -3188,7 +3188,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1207,
+   "latency_ms": 1378,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3199,19 +3199,19 @@
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
-   "fails": 1,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 2,
    "failing_since": "2026-12-18T09:45:32Z",
    "transient": true
   },
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
-   "fails": 1,
-   "failing_since": "2026-12-18T09:45:32Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3619,7 +3619,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-18T09:45:32Z",
-   "end": null,
+   "end": "2026-12-18T10:09:37Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3631,7 +3631,7 @@
    "group": "Pagos",
    "status": "degraded",
    "start": "2026-12-18T09:45:32Z",
-   "end": null,
+   "end": "2026-12-18T10:09:37Z",
    "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
    "components": []
   },
@@ -3643,7 +3643,7 @@
    "group": "Accesos cloud",
    "status": "degraded",
    "start": "2026-12-18T09:45:32Z",
-   "end": null,
+   "end": "2026-12-18T10:09:37Z",
    "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
    "components": []
   },
@@ -3655,7 +3655,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-18T09:45:32Z",
-   "end": null,
+   "end": "2026-12-18T10:09:37Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3679,7 +3679,7 @@
    "group": "Hosting",
    "status": "major_outage",
    "start": "2026-12-18T09:08:34Z",
-   "end": null,
+   "end": "2026-12-18T10:09:37Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -5275,18 +5275,6 @@
    "components": []
   },
   {
-   "id": "seg-social@2026-12-11T09:37:58Z",
-   "svc": "seg-social",
-   "name": "Seguridad Social · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-11T09:37:58Z",
-   "end": "2026-12-11T10:09:17Z",
-   "detail": "Respuesta lenta (3337 ms)",
-   "components": []
-  },
-  {
    "id": "scaleway@2026-12-09T08:07:40Z",
    "svc": "scaleway",
    "name": "Scaleway",
@@ -5372,5 +5360,5 @@
    "components": []
   }
  ],
- "fingerprint": "d108aa2948ef568d237f6c7e49cf78ad69c0c42eb66f28ab632343d23b9a4f6c"
+ "fingerprint": "51f3a1265e8b983d1a60b09ccc0ed6836e11655c59c125d171620b63d57bc474"
 }
