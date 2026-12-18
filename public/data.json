@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-18T16:38:03Z",
+ "generated_at": "2026-12-18T17:08:44Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 24,
   "kev_7d": 27,
   "services_down": 3,
-  "services_degraded": 6,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2872,23 +2872,6 @@
    ]
   },
   {
-   "id": "dropbox",
-   "name": "Dropbox",
-   "group": "Colaboración y desarrollo",
-   "url": "https://status.dropbox.com",
-   "status": "degraded",
-   "description": "Partially Degraded Service",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Dropbox Chat is not working as expected for some users",
-     "status": "investigating",
-     "impact": "degraded",
-     "url": "https://stspg.io/cwqhlcdx6zyx"
-    }
-   ]
-  },
-  {
    "id": "zoom",
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
@@ -2954,6 +2937,16 @@
    "incidents": []
   },
   {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.dropbox.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "github",
    "name": "GitHub",
    "group": "Colaboración y desarrollo",
@@ -2982,7 +2975,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 687,
+   "latency_ms": 382,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -2994,7 +2987,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1152,
+   "latency_ms": 627,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3006,7 +2999,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 691,
+   "latency_ms": 478,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3018,7 +3011,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 704,
+   "latency_ms": 451,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3030,7 +3023,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 86,
+   "latency_ms": 47,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3042,7 +3035,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 518,
+   "latency_ms": 62,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3054,7 +3047,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 393,
+   "latency_ms": 231,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3066,7 +3059,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 548,
+   "latency_ms": 354,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3078,7 +3071,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1367,
+   "latency_ms": 866,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3090,7 +3083,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 732,
+   "latency_ms": 543,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3102,7 +3095,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1055,
+   "latency_ms": 691,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3114,7 +3107,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 358,
+   "latency_ms": 707,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3126,7 +3119,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 681,
+   "latency_ms": 178,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3138,7 +3131,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 121,
+   "latency_ms": 130,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3150,7 +3143,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 293,
+   "latency_ms": 66,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3162,7 +3155,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 112,
+   "latency_ms": 91,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3174,7 +3167,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 123,
    "since": "2026-12-06T18:37:38Z",
    "detail": "",
    "fails": 0
@@ -3186,7 +3179,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 703,
+   "latency_ms": 461,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3198,7 +3191,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1037,
+   "latency_ms": 857,
    "since": "2026-12-18T16:07:41Z",
    "detail": "",
    "fails": 0
@@ -3210,7 +3203,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 370,
+   "latency_ms": 314,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3222,7 +3215,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 813,
+   "latency_ms": 469,
    "since": "2026-12-18T16:07:41Z",
    "detail": "",
    "fails": 0
@@ -3234,7 +3227,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1388,
+   "latency_ms": 906,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3665,7 +3658,7 @@
    "group": "Colaboración y desarrollo",
    "status": "degraded",
    "start": "2026-12-18T16:07:53Z",
-   "end": null,
+   "end": "2026-12-18T17:08:44Z",
    "detail": "Dropbox Chat is not working as expected for some users",
    "components": []
   },
@@ -5516,5 +5509,5 @@
    "components": []
   }
  ],
- "fingerprint": "9b4426a3b43b67685ad7c9da16742788fe5e6aa517637475122ce2e376d98157"
+ "fingerprint": "81d4cf5f41b4e618ee0ea7a0539618f1facb78f8b602724b1816601c24b8080e"
 }
