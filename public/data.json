@@ -81,172 +81,22 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-19T22:08:29Z",
+ "generated_at": "2026-12-19T22:38:33Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
-  "overall": "partial_outage",
-  "alerts_total": 103,
+  "overall": "major_outage",
+  "alerts_total": 89,
   "alerts_critical_24h": 0,
-  "alerts_critical_7d": 24,
+  "alerts_critical_7d": 15,
   "kev_7d": 37,
-  "services_down": 4,
-  "services_degraded": 8,
+  "services_down": 7,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
-  {
-   "id": "incibe-cert:ba5f6ab15ad4e046",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign",
-   "published": "2026-12-18T09:39:31Z",
-   "severity": "critical",
-   "summary": "Afecta a: Instalaciones que utilizan un proveedor de identidad externo como intermediario de autenticación. Keycloak 26.8.2. Las notas del proyecto no delimitan el intervalo completo de versiones afectadas. Red Hat build of Keycloak 26.4 y 26.6, sin la actualización de seguridad correspondiente. Red Hat Single Sign-On 7.6, sin el parche de seguridad. — Eldar Zeynalli, de GMO Flatt Security, y Gok…",
-   "cves": [],
-   "tags": [
-    "Red Hat"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:29f42049ef58f149",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de Broadcom",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
-   "published": "2026-12-18T09:34:07Z",
-   "severity": "critical",
-   "summary": "Afecta a: VMSA-2026-0012: VMware ESX 8.0 y VMware vCenter 8.0. VMware Workstation y VMware Fusion 26H1 y 26H1u1. VMware Remote Console 13.x sin corregir. VMware Cloud Foundation y VMware vSphere Foundation 9.0.x.x y 9.1.x.x, componentes ESX y vCenter. VMware Cloud Foundation 5.x con esos componentes. VMware Telco Cloud Platform 5.0.x y 5.1.x con ESX. Con vCenter, VMware Telco Cloud Platform 3.0,…",
-   "cves": [],
-   "tags": [
-    "VMware"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:0c17c324a5ff459b",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en Samba",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-samba",
-   "published": "2026-12-18T09:24:46Z",
-   "severity": "critical",
-   "summary": "Afecta a: Samba 4.25.x anterior a 4.25.4, 4.24.x anterior a 4.24.11 y 4.23.x anterior a 4.23.15. Las ramas antiguas también pueden estar afectadas. El alcance de los fallos críticos depende del servicio habilitado. Servicio RPC svcctl desde Samba 3.4.0, en versiones sin corregir. Servidor LDAP de los controladores de dominio de Active Directory desde Samba 4.0.0, en versiones sin corregir. — Mila…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:9f9454043b2aae79",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en FUEL CMS de Daylight Studio",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio",
-   "published": "2026-12-18T09:07:36Z",
-   "severity": "high",
-   "summary": "Afecta a: FUEL CMS, versión 1.4. — INCIBE ha coordinado la publicación de 4 vulnerabilidades, 1 de severidad alta y 3 de severidad media, que afectan a FUEL CMS de Daylight Studio, sistema de gestión de contenidos basado en CodeIgniter. Las vulnerabilidades han sido descubiertas por Jorge Alberto Palma Reyes, Pablo Arias Rodríguez, Dimitar Marinov Atanasov y Gwanza Saralidze Zaridze. A estas vuln…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:3048c4df82f131a7",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Omisión de autenticación en SMA 1000 de SonicWall",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
-   "published": "2026-12-18T09:06:53Z",
-   "severity": "critical",
-   "summary": "Afecta a: SonicWall SMA 1000, modelos 6210, 7210 y 8200v, este último en todos los hipervisores, con firmware 12.4.3-03670 o anterior. La versión 12.5.0 no está afectada. — Vlad Stolyarov, de Anthropic, ha informado sobre 1 vulnerabilidad de severidad crítica en la API de administración de SonicWall Secure Mobile Access (SMA) 1000. Un atacante remoto sin autenticar que pudiera acceder a la interf…",
-   "cves": [],
-   "tags": [
-    "SonicWall"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:1c5c488ca2485238",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Corrupción de memoria en Node.js",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs",
-   "published": "2026-12-18T09:06:01Z",
-   "severity": "critical",
-   "summary": "Afecta a: Node.js 26.x, hasta 26.15.0 inclusive. Node.js 27 en fase alfa, hasta 27.0.0-alpha.0.3.0 inclusive. Las ramas 22 y 24 no están afectadas. — Tyler Nighswander, en colaboración con Claude y Anthropic Research, ha informado sobre 1 vulnerabilidad de severidad crítica en la función JSON.parse() del motor V8 integrado en Node.js. Un atacante remoto sin autenticar que pudiera enviar datos JSO…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:f125b85bd0d24e3a",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Desbordamiento de búfer en CI Server de Yokogawa",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-ci-server-de-yokogawa",
-   "published": "2026-12-18T09:00:09Z",
-   "severity": "critical",
-   "summary": "Afecta a: Yokogawa Collaborative Information Server (CI Server) R1.05.00, cuando se utiliza el componente Web Browser . — Yokogawa ha publicado información sobre 1 vulnerabilidad de severidad crítica en el descodificador Brotli que utiliza CI Server. Si el componente Web Browser recibiera datos comprimidos manipulados desde un sitio web, un atacante remoto podría provocar el cierre de la aplicaci…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:53d13763b572518f",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en PHP",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-php-1",
-   "published": "2026-12-18T09:00:08Z",
-   "severity": "critical",
-   "summary": "Afecta a: PHP 8.2 anterior a 8.2.37. PHP 8.3 anterior a 8.3.38. PHP 8.4 anterior a 8.4.29. PHP 8.5 anterior a 8.5.14. PHP 8.6 anterior a 8.6.1. La exposición a los fallos críticos depende de la configuración de Apache, la codificación utilizada en las conexiones a MySQL o en el sistema y la activación del compilador JIT de OPcache. — notr1ch, KentarouTakeda y otros investigadores han informado so…",
-   "cves": [],
-   "tags": [
-    "Apache"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:d1d3716e34ac6e23",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de Mitel",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-1",
-   "published": "2026-12-18T09:00:06Z",
-   "severity": "critical",
-   "summary": "Afecta a: Mitel considera afectados por CVE-2026-145705 y CVE-2026-105519 todos los sistemas Windows y Windows Server que alojan productos de Mitel. Los productos basados en Linux quedan excluidos. Para CVE-2026-142748 (NemesIIS), el fabricante confirma la afectación de los siguientes productos instalados en Windows Server. MiVoice Connect R20.0 SP2 y anteriores. Mitel Collaboration Management (C…",
-   "cves": [
-    "CVE-2026-105519",
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "tags": [
-    "Microsoft",
-    "Windows Server"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
   {
    "id": "cisa-kev:CVE-2026-152070",
    "source_id": "cisa-kev",
@@ -456,21 +306,6 @@
     "nginx"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:e5390efac24d56b3",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Divulgación de información en el módulo JSON:API del núcleo de Drupal",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal",
-   "published": "2026-12-17T11:28:10Z",
-   "severity": "critical",
-   "summary": "Afecta a: Están afectados los sitios que tienen instalado el módulo JSON:API del núcleo de Drupal y utilizan alguna de las siguientes versiones. Versiones anteriores a 10.6.24. Drupal 11 desde 11.0.0 hasta 11.4.14, ambas incluidas. Drupal 11.5.0. Drupal 12.0.0. — Alejandro Pacheco, Amandeep Singh, Kris Olafson, Lee Rowlands, Drew Webber, David Sarkisyan, Whippet (VenusTech ADLab) y Dickson Wu han…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1156,25 +991,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-empresas:6149474b75774811",
-   "source_id": "incibe-empresas",
-   "source": "INCIBE · Avisos para empresas",
-   "title": "Ejecución remota de código en productos de TeamViewer",
-   "url": "https://www.incibe.es/empresas/avisos/ejecucion-remota-de-codigo-en-productos-de-teamviewer",
-   "published": "2026-12-09T10:11:44Z",
-   "severity": "critical",
-   "summary": "Afecta a: Clientes de TeamViewer Remote, Tensor y ONE anteriores a la versión corregida de cada rama. TeamViewer DEX, Frontline y Engage no están afectados. Ordenadores. Full Client, Host y QuickSupport en Windows, macOS y Linux, Portable en Windows y cliente para Windows ARM, anteriores a 15.84.7 en la rama actual. Móviles. QuickSupport anterior a 15.84.325 en Android o 15.84.419 en iOS. Host an…",
-   "cves": [],
-   "tags": [
-    "Android",
-    "Apple",
-    "TeamViewer"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-fortinet:6ab77489b873deda",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
@@ -1437,21 +1253,6 @@
    ],
    "pyme": true,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-empresas:2cd7d16c48b13774",
-   "source_id": "incibe-empresas",
-   "source": "INCIBE · Avisos para empresas",
-   "title": "Inyección de objetos PHP en Joomla",
-   "url": "https://www.incibe.es/empresas/avisos/inyeccion-de-objetos-php-en-joomla",
-   "published": "2026-12-02T08:32:44Z",
-   "severity": "critical",
-   "summary": "Afecta a: Joomla CMS desde 1.5.0 hasta 5.4.11 y 6.0.0 hasta 6.2.1, estas incluidas. — Nicolas Markitanis (R3D) ha informado sobre 1 vulnerabilidad de severidad crítica. Si la web utiliza la caché de archivos, un atacante con privilegios elevados podría conseguir que el servidor ejecutase instrucciones no autorizadas. Esto podría permitirle modificar la web de la empresa o acceder a información. I…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -1896,24 +1697,6 @@
    "ransomware": false
   },
   {
-   "id": "incibe-empresas:628f4dbaf40bf0bb",
-   "source_id": "incibe-empresas",
-   "source": "INCIBE · Avisos para empresas",
-   "title": "Múltiples vulnerabilidades en productos de Veeam",
-   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-productos-de-veeam-0",
-   "published": "2026-11-23T08:46:44Z",
-   "severity": "critical",
-   "summary": "Afecta a: Veeam Software Appliance 13.1 y Veeam Infrastructure Appliance 13.1. Equipos virtuales de Veeam Plug-In for AWS, Veeam Plug-In for Google Cloud y Veeam Plug-In for Microsoft Azure, hasta instalar la actualización de seguridad. Veeam Backup for Salesforce 3.2.1 instalado y administrado por la empresa. Veeam Data Cloud for Salesforce, Veeam Data Cloud for Microsoft Azure y Veeam Data Clou…",
-   "cves": [],
-   "tags": [
-    "Microsoft",
-    "Veeam"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "cisa-kev:CVE-2026-133968",
    "source_id": "cisa-kev",
    "source": "CISA KEV · Explotadas activamente",
@@ -1949,21 +1732,6 @@
    ],
    "pyme": false,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-empresas:02883aec3e723658",
-   "source_id": "incibe-empresas",
-   "source": "INCIBE · Avisos para empresas",
-   "title": "Ejecución de instrucciones no autorizadas en Spring Security",
-   "url": "https://www.incibe.es/empresas/avisos/ejecucion-de-instrucciones-no-autorizadas-en-spring-security",
-   "published": "2026-11-20T08:57:07Z",
-   "severity": "critical",
-   "summary": "Afecta a: Aplicaciones que utilizan alguna de estas versiones de Spring Security: 7.1.0 a 7.1.2 y 7.0.0 a 7.0.8. 6.5.0 a 6.5.12 y 6.4.0 a 6.4.19. 5.8.0 a 5.8.28, así como 5.7.26 y anteriores. Spring Security suele estar integrado en otra aplicación. Si la empresa utiliza una solución de un proveedor, este puede confirmar qué versión incorpora y si emplea la función afectada. — Spring ha publicado…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -3102,24 +2870,24 @@
    "name": "AEAT · Sede electrónica",
    "group": "Administración",
    "url": "https://sede.agenciatributaria.gob.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-19T22:08:28Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 425,
+   "since": "2026-12-19T22:38:00Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "aeat-www1",
    "name": "AEAT · SII / VERI*FACTU (www1)",
    "group": "Administración",
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-19T22:08:28Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 302,
+   "latency_ms": 697,
+   "since": "2026-12-19T22:38:01Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "seg-social",
@@ -3128,7 +2896,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 153,
+   "latency_ms": 613,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3140,7 +2908,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 429,
+   "latency_ms": 476,
    "since": "2026-12-19T21:07:43Z",
    "detail": "",
    "fails": 0
@@ -3152,7 +2920,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 31,
+   "latency_ms": 24,
    "since": "2026-12-19T04:37:43Z",
    "detail": "",
    "fails": 0
@@ -3164,7 +2932,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 430,
+   "latency_ms": 431,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3176,7 +2944,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 256,
+   "latency_ms": 226,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3188,7 +2956,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 351,
+   "latency_ms": 358,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3200,7 +2968,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 880,
+   "latency_ms": 863,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3210,12 +2978,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-19T22:08:28Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-19T22:38:33Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "dgt",
@@ -3224,7 +2992,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 710,
+   "latency_ms": 721,
    "since": "2026-12-19T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -3234,11 +3002,11 @@
    "name": "Redsys · TPV virtual (SIS)",
    "group": "Pagos",
    "url": "https://sis.redsys.es/sis/realizarPago",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 179,
-   "since": "2026-12-19T18:07:40Z",
-   "detail": "",
+   "status": "degraded",
+   "http_code": 403,
+   "latency_ms": 162,
+   "since": "2026-12-19T22:38:00Z",
+   "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
    "fails": 0
   },
   {
@@ -3248,7 +3016,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 150,
+   "latency_ms": 128,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3260,7 +3028,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 131,
+   "latency_ms": 147,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3272,7 +3040,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 84,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3284,7 +3052,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 122,
+   "latency_ms": 30,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3296,7 +3064,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 104,
+   "latency_ms": 90,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3308,7 +3076,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 640,
+   "latency_ms": 680,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3318,12 +3086,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-19T22:08:29Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-19T22:38:33Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "ovh-manager",
@@ -3332,7 +3100,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 168,
+   "latency_ms": 163,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3342,12 +3110,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": 503,
-   "latency_ms": 603,
-   "since": "2026-12-19T22:08:00Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "latency_ms": 562,
+   "since": "2026-12-19T22:38:05Z",
+   "detail": "HTTP 503",
+   "fails": 2
   },
   {
    "id": "acens-web",
@@ -3356,7 +3124,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 972,
+   "latency_ms": 1185,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3780,6 +3548,18 @@
  ],
  "history": [
   {
+   "id": "redsys@2026-12-19T22:38:33Z",
+   "svc": "redsys",
+   "name": "Redsys · TPV virtual (SIS)",
+   "kind": "check",
+   "group": "Pagos",
+   "status": "degraded",
+   "start": "2026-12-19T22:38:33Z",
+   "end": null,
+   "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
+   "components": []
+  },
+  {
    "id": "aeat@2026-12-19T22:08:29Z",
    "svc": "aeat",
    "name": "AEAT · Sede electrónica",
@@ -3787,7 +3567,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-19T22:08:29Z",
-   "end": null,
+   "end": "2026-12-19T22:38:33Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3799,7 +3579,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-19T22:08:29Z",
-   "end": null,
+   "end": "2026-12-19T22:38:33Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3809,7 +3589,7 @@
    "name": "BOE",
    "kind": "check",
    "group": "Administración",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-19T22:08:29Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -3821,7 +3601,7 @@
    "name": "Dinahosting · Panel",
    "kind": "check",
    "group": "Hosting",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-19T22:08:29Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -3833,7 +3613,7 @@
    "name": "Arsys · Web",
    "kind": "check",
    "group": "Hosting",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-19T22:08:29Z",
    "end": null,
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -5974,5 +5754,5 @@
    "components": []
   }
  ],
- "fingerprint": "a4033c279b215dbf37779ccdc9a0074f81140cccc1820677b7112f51544ba665"
+ "fingerprint": "19d0150551d9ed41d6c463fea94c0b0fa66953b54133b4de93c306cab6992c66"
 }
