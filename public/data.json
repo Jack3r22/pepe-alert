@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-19T09:08:34Z",
+ "generated_at": "2026-12-19T09:37:41Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
   "alerts_total": 103,
-  "alerts_critical_24h": 3,
+  "alerts_critical_24h": 1,
   "alerts_critical_7d": 24,
   "kev_7d": 37,
   "services_down": 3,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2739,8 +2739,8 @@
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
    "url": "https://status.gravityzone.bitdefender.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
+   "status": "maintenance",
+   "description": "Afectado: Comunicación con endpoints",
    "components": [
     {
      "name": "Consola",
@@ -2749,8 +2749,8 @@
     },
     {
      "name": "Comunicación con endpoints",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
+     "status": "maintenance",
+     "detail": "1 de 2 componente(s) con incidencias"
     },
     {
      "name": "Agentes (BEST)",
@@ -2758,7 +2758,14 @@
      "detail": "3 componente(s) operativo(s)"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "GravityZone Cloud Instance 1",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/ysxtb92ypcmb"
+    }
+   ]
   },
   {
    "id": "meraki",
@@ -3128,7 +3135,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 387,
+   "latency_ms": 400,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3140,7 +3147,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 637,
+   "latency_ms": 672,
    "since": "2026-12-18T11:07:41Z",
    "detail": "",
    "fails": 0
@@ -3152,7 +3159,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 813,
+   "latency_ms": 373,
    "since": "2026-12-15T03:37:38Z",
    "detail": "",
    "fails": 0
@@ -3164,7 +3171,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 682,
+   "latency_ms": 735,
    "since": "2026-12-19T02:37:44Z",
    "detail": "",
    "fails": 0
@@ -3176,7 +3183,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 66,
+   "latency_ms": 62,
    "since": "2026-12-19T04:37:43Z",
    "detail": "",
    "fails": 0
@@ -3188,7 +3195,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 233,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3200,7 +3207,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 212,
+   "latency_ms": 215,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3212,7 +3219,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 365,
+   "latency_ms": 371,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3224,7 +3231,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 859,
+   "latency_ms": 852,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3236,7 +3243,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 603,
+   "latency_ms": 524,
    "since": "2026-12-19T08:37:42Z",
    "detail": "",
    "fails": 0
@@ -3248,7 +3255,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 711,
+   "latency_ms": 646,
    "since": "2026-12-16T17:37:38Z",
    "detail": "",
    "fails": 0
@@ -3260,7 +3267,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 329,
+   "latency_ms": 330,
    "since": "2026-12-19T08:37:41Z",
    "detail": "",
    "fails": 0
@@ -3272,7 +3279,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 198,
+   "latency_ms": 344,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3284,7 +3291,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 177,
+   "latency_ms": 108,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3296,7 +3303,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 415,
+   "latency_ms": 63,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3308,7 +3315,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 79,
+   "latency_ms": 55,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3320,7 +3327,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 174,
+   "latency_ms": 121,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3332,7 +3339,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 457,
+   "latency_ms": 506,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3344,7 +3351,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 740,
+   "latency_ms": 745,
    "since": "2026-12-19T08:37:42Z",
    "detail": "",
    "fails": 0
@@ -3356,7 +3363,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 255,
+   "latency_ms": 332,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3368,7 +3375,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 450,
+   "latency_ms": 446,
    "since": "2026-12-19T08:37:42Z",
    "detail": "",
    "fails": 0
@@ -3380,7 +3387,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1069,
+   "latency_ms": 1015,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3803,6 +3810,20 @@
   }
  ],
  "history": [
+  {
+   "id": "bitdefender@2026-12-19T09:37:41Z",
+   "svc": "bitdefender",
+   "name": "Bitdefender GravityZone",
+   "kind": "cloud",
+   "group": "Perímetro, red y seguridad",
+   "status": "maintenance",
+   "start": "2026-12-19T09:37:41Z",
+   "end": null,
+   "detail": "GravityZone Cloud Instance 1",
+   "components": [
+    "Comunicación con endpoints"
+   ]
+  },
   {
    "id": "boe@2026-12-19T08:08:25Z",
    "svc": "boe",
@@ -5732,5 +5753,5 @@
    "components": []
   }
  ],
- "fingerprint": "6ecaeb3af787831a1a5f9e004fd6697cd18f04e5dd5c9dbb2690d18c67dbe7f9"
+ "fingerprint": "81dabebe0164031f195de17fd3cccc7532edb2cdc94222b2583aa0dfd7a9366a"
 }
