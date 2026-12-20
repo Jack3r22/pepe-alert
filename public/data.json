@@ -81,12 +81,12 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-19T23:59:07Z",
+ "generated_at": "2026-12-20T00:07:59Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 103,
+  "alerts_total": 99,
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 24,
   "kev_7d": 37,
@@ -1965,85 +1965,6 @@
    "pyme": false,
    "kev": false,
    "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-129448",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Apache Roller: Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
-   "published": "2026-11-20T00:00:00Z",
-   "severity": "critical",
-   "summary": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions. Acción requerida: Apply mitig…",
-   "cves": [
-    "CVE-2026-129448"
-   ],
-   "tags": [
-    "Apache",
-    "Explotada"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-123890",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Broadcom VMware vCenter: VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
-   "published": "2026-11-20T00:00:00Z",
-   "severity": "critical",
-   "summary": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Pr…",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "tags": [
-    "Explotada",
-    "VMware"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2025-42884",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "SAP NetWeaver: SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884",
-   "published": "2026-11-20T00:00:00Z",
-   "severity": "high",
-   "summary": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BO…",
-   "cves": [
-    "CVE-2025-42884"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-76466",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Cisco Expressway Series: Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
-   "published": "2026-11-20T00:00:00Z",
-   "severity": "critical",
-   "summary": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…",
-   "cves": [
-    "CVE-2026-76466"
-   ],
-   "tags": [
-    "Cisco",
-    "Explotada"
-   ],
-   "pyme": true,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -3104,7 +3025,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 401,
+   "latency_ms": 659,
    "since": "2026-12-19T22:38:00Z",
    "detail": "",
    "fails": 0
@@ -3116,7 +3037,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 582,
+   "latency_ms": 1113,
    "since": "2026-12-19T22:38:01Z",
    "detail": "",
    "fails": 0
@@ -3128,7 +3049,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 754,
+   "latency_ms": 536,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3140,7 +3061,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 441,
+   "latency_ms": 708,
    "since": "2026-12-19T23:58:52Z",
    "detail": "",
    "fails": 0
@@ -3152,7 +3073,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 53,
+   "latency_ms": 81,
    "since": "2026-12-19T04:37:43Z",
    "detail": "",
    "fails": 0
@@ -3164,7 +3085,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 461,
+   "latency_ms": 957,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3176,7 +3097,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 248,
+   "latency_ms": 394,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3188,7 +3109,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 390,
+   "latency_ms": 547,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3200,7 +3121,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 870,
+   "latency_ms": 1350,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3212,7 +3133,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 551,
+   "latency_ms": 920,
    "since": "2026-12-19T23:58:52Z",
    "detail": "",
    "fails": 0
@@ -3224,7 +3145,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 702,
+   "latency_ms": 1057,
    "since": "2026-12-19T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -3236,7 +3157,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 365,
+   "latency_ms": 505,
    "since": "2026-12-19T23:07:40Z",
    "detail": "",
    "fails": 0
@@ -3248,7 +3169,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 551,
+   "latency_ms": 657,
    "since": "2026-11-24T21:02:02Z",
    "detail": "",
    "fails": 0
@@ -3260,7 +3181,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 81,
+   "latency_ms": 68,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3272,7 +3193,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 68,
+   "latency_ms": 118,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3284,7 +3205,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 52,
+   "latency_ms": 180,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3296,7 +3217,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 118,
+   "latency_ms": 111,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3308,7 +3229,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 485,
+   "latency_ms": 703,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3320,7 +3241,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 751,
+   "latency_ms": 1053,
    "since": "2026-12-19T23:58:53Z",
    "detail": "",
    "fails": 0
@@ -3332,7 +3253,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 335,
+   "latency_ms": 415,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3344,7 +3265,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 454,
+   "latency_ms": 829,
    "since": "2026-12-19T23:58:53Z",
    "detail": "",
    "fails": 0
@@ -3356,7 +3277,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1022,
+   "latency_ms": 1325,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -6034,5 +5955,5 @@
    "components": []
   }
  ],
- "fingerprint": "59cd666847814bb329a2182ffc8f72dfccfb24ae6b737c53d41da2edbcffa13a"
+ "fingerprint": "cb94ed298f9818449dc86a9f193c07a3604f8de8d106d5a32bf8914f37a49c5d"
 }
