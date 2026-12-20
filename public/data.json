@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-20T08:38:13Z",
+ "generated_at": "2026-12-20T09:08:02Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "partial_outage",
-  "alerts_total": 99,
+  "alerts_total": 98,
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 24,
   "kev_7d": 37,
-  "services_down": 2,
-  "services_degraded": 4,
+  "services_down": 4,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -1950,21 +1950,6 @@
    "pyme": false,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "incibe-empresas:02883aec3e723658",
-   "source_id": "incibe-empresas",
-   "source": "INCIBE · Avisos para empresas",
-   "title": "Ejecución de instrucciones no autorizadas en Spring Security",
-   "url": "https://www.incibe.es/empresas/avisos/ejecucion-de-instrucciones-no-autorizadas-en-spring-security",
-   "published": "2026-11-20T08:57:07Z",
-   "severity": "critical",
-   "summary": "Afecta a: Aplicaciones que utilizan alguna de estas versiones de Spring Security: 7.1.0 a 7.1.2 y 7.0.0 a 7.0.8. 6.5.0 a 6.5.12 y 6.4.0 a 6.4.19. 5.8.0 a 5.8.28, así como 5.7.26 y anteriores. Spring Security suele estar integrado en otra aplicación. Si la empresa utiliza una solución de un proveedor, este puede confirmar qué versión incorpora y si emplea la función afectada. — Spring ha publicado…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
-   "kev": false,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -2141,68 +2126,175 @@
    ]
   },
   {
-   "id": "linode",
-   "name": "Akamai Cloud (Linode)",
+   "id": "ovhcloud",
+   "name": "OVHcloud",
    "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
+   "url": "https://web-cloud.status-ovhcloud.com",
+   "status": "partial_outage",
+   "description": "Afectado: Hosting web, Correo, VPS",
+   "components": [
+    {
+     "name": "Hosting web",
+     "status": "partial_outage",
+     "detail": "26 de 41 componente(s) con incidencias"
+    },
+    {
+     "name": "Correo",
+     "status": "partial_outage",
+     "detail": "9 de 12 componente(s) con incidencias"
+    },
+    {
+     "name": "DNS",
+     "status": "operational",
+     "detail": "34 componente(s) operativo(s)"
+    },
+    {
+     "name": "Dominios",
+     "status": "operational",
+     "detail": "5 componente(s) operativo(s)"
+    },
+    {
+     "name": "VPS",
+     "status": "degraded",
+     "detail": "20 de 105 componente(s) con incidencias"
+    },
+    {
+     "name": "Dedicados",
+     "status": "operational",
+     "detail": "48 componente(s) operativo(s)"
+    },
+    {
+     "name": "Backbone",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[GRA][Web Hosting] - Cluster129/Filerz956 incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/gzkmr9hlf09t"
+    },
+    {
+     "title": "[GLOBAL][Collaborative solutions] - Mail incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/yq0j7p4tlbc4"
+    },
+    {
+     "title": "[Global][Web Hosting] - All Clusters incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/xn8gdsby87zk"
+    },
+    {
+     "title": "[GRA/BHS][Web Hosting] - Clusters PHP maintenance notification",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/2lhzy3p1rncx"
+    },
+    {
+     "title": "[Global][Virtual Private Servers] - VPS incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/6h04853tdcck"
+    }
+   ]
+  },
+  {
+   "id": "scaleway",
+   "name": "Scaleway",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.scaleway.com",
+   "status": "partial_outage",
+   "description": "Afectado: Dedibox",
+   "components": [
+    {
+     "name": "Instancias",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "París (fr-par)",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Ámsterdam (nl-ams)",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Dedibox",
+     "status": "partial_outage",
+     "detail": "1 de 3 componente(s) con incidencias"
+    },
+    {
+     "name": "Web Hosting",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "[Dedibox VPS] - La Paz - Location down due to hardware issues",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/4l770f7c43d8"
+    },
+    {
+     "title": "[MAILS] Email deliverability degradation due to UCEPROTECT Level 2 and Level 3 listings",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/m3f9hqjk9yzt"
+    }
+   ]
   },
   {
    "id": "arsys",
    "name": "Arsys",
    "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
+   "url": "https://www.arsys-status.es",
+   "status": "maintenance",
+   "description": "All Systems Operational",
    "components": [],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
+     "status": "scheduled",
+     "impact": "maintenance",
+     "url": "https://stspg.io/648l887s4nj8"
+    },
+    {
+     "title": "Mantenimiento programado: Actualización de software en Backup de Correo",
+     "status": "scheduled",
+     "impact": "maintenance",
+     "url": "https://stspg.io/hv00gvkb086x"
+    },
+    {
+     "title": "Nuevas actualizaciones de seguridad de PHP disponibles",
+     "status": "identified",
+     "impact": "maintenance",
+     "url": "https://stspg.io/cblqtl1d7fws"
+    },
+    {
+     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/n6m3z0kmj7kl"
+    },
+    {
+     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
+     "status": "monitoring",
+     "impact": "maintenance",
+     "url": "https://stspg.io/g7y3flj1qp2q"
+    }
+   ]
   },
   {
    "id": "cpanel",
    "name": "cPanel (servicios de licencia)",
-   "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "ionos",
-   "name": "IONOS (hosting, VPS y correo)",
-   "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "ionos-cloud",
-   "name": "IONOS Cloud (IaaS)",
-   "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "ovhcloud",
-   "name": "OVHcloud",
-   "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "scaleway",
-   "name": "Scaleway",
    "group": "VPS, hosting y servidores",
    "url": null,
    "status": "unknown",
@@ -2221,13 +2313,34 @@
    "incidents": []
   },
   {
-   "id": "upcloud",
-   "name": "UpCloud",
+   "id": "linode",
+   "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.linode.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Madrid · cómputo",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · almacenamiento",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · LKE y NodeBalancers",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
@@ -2308,6 +2421,85 @@
    "incidents": []
   },
   {
+   "id": "ionos",
+   "name": "IONOS (hosting, VPS y correo)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.ionos-status.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Hosting web",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "VPS y Cloud Server",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Dedicados",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Correo",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "DNS y SSL",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Panel y login",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Microsoft 365 (IONOS)",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "New PHP security updates available",
+     "status": "identified",
+     "impact": "degraded",
+     "url": "https://stspg.io/3n9t11ynbw1c"
+    }
+   ]
+  },
+  {
+   "id": "ionos-cloud",
+   "name": "IONOS Cloud (IaaS)",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.ionos.cloud",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Logroño (ES/VIT)",
+     "status": "operational",
+     "detail": "10 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt (DE/FRA)",
+     "status": "operational",
+     "detail": "20 componente(s) operativo(s)"
+    },
+    {
+     "name": "API y panel",
+     "status": "operational",
+     "detail": "5 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
    "id": "nominalia",
    "name": "Nominalia",
    "group": "VPS, hosting y servidores",
@@ -2325,6 +2517,42 @@
    "status": "operational",
    "description": "Sin incidencias abiertas",
    "components": [],
+   "incidents": []
+  },
+  {
+   "id": "upcloud",
+   "name": "UpCloud",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.upcloud.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Madrid · servidores",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · red",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · almacenamiento",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · BBDD y Kubernetes",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "operational",
+     "detail": "10 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
@@ -2384,39 +2612,92 @@
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.gravityzone.bitdefender.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Consola",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "Comunicación con endpoints",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Agentes (BEST)",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "meraki",
    "name": "Cisco Meraki (Europa)",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.meraki.net",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Dashboard / API",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Conectividad",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Equipos (AP, switch, MX)",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "eset",
    "name": "ESET",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.eset.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "ESET PROTECT (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "ESET Inspect (UE)",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "LiveGrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Business Account / Hub",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "forticloud",
    "name": "FortiCloud",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
+   "url": "https://status.forticloud.com",
+   "status": "operational",
+   "description": "All Systems Operational",
    "components": [],
    "incidents": []
   },
@@ -2424,71 +2705,185 @@
    "id": "paloalto",
    "name": "Palo Alto Networks (cloud)",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.paloaltonetworks.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Prisma Access",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Strata Cloud Manager",
+     "status": "operational",
+     "detail": "20 componente(s) operativo(s)"
+    },
+    {
+     "name": "Content Updates",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "WildFire UE",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "URL Filtering / DNS Security",
+     "status": "operational",
+     "detail": "29 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "sentinelone",
    "name": "SentinelOne",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.sentinelone.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "9 componente(s) operativo(s)"
+    },
+    {
+     "name": "Consola",
+     "status": "operational",
+     "detail": "9 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "ubiquiti",
    "name": "Ubiquiti (UniFi)",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.ui.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "UniFi Remote Access",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Cuenta UI / SSO",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "UniFi Hosting / Teleport",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "watchguard",
    "name": "WatchGuard Cloud (EMEA)",
    "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.watchguard.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "WatchGuard Cloud",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Gestión de Firebox",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "AuthPoint (MFA)",
+     "status": "operational",
+     "detail": "8 componente(s) operativo(s)"
+    },
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.anydesk.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Red Europa",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Cuenta y portal",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "ninjaone",
    "name": "NinjaOne",
    "group": "Acceso remoto y RMM",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
+   "url": "https://status.ninjaone.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Instancia UE",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
    "id": "teamviewer",
    "name": "TeamViewer",
    "group": "Acceso remoto y RMM",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
+   "url": "https://status.teamviewer.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "Conexiones",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Management Console",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Remote Management",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Blocked connections - Security Bulletin",
+     "status": "monitoring",
+     "impact": "maintenance",
+     "url": "https://stspg.io/cgn81m4fw32k"
+    }
+   ]
   },
   {
    "id": "docker",
@@ -2508,32 +2903,35 @@
    ]
   },
   {
-   "id": "atlassian",
-   "name": "Atlassian (Jira/Confluence)",
-   "group": "Colaboración y desarrollo",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "github",
-   "name": "GitHub",
-   "group": "Colaboración y desarrollo",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "zoom",
    "name": "Zoom",
    "group": "Colaboración y desarrollo",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
+   "url": "https://status.zoom.us",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Zoom Phone Update: December 20, 2026 (No Operational Impact)",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/8ksk48p5tg0j"
+    },
+    {
+     "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/1rk89h7m2rq9"
+    }
+   ]
+  },
+  {
+   "id": "atlassian",
+   "name": "Atlassian (Jira/Confluence)",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.atlassian.com",
+   "status": "operational",
+   "description": "All Systems Operational",
    "components": [],
    "incidents": []
   },
@@ -2558,6 +2956,16 @@
    "incidents": []
   },
   {
+   "id": "github",
+   "name": "GitHub",
+   "group": "Colaboración y desarrollo",
+   "url": "https://www.githubstatus.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "slack",
    "name": "Slack",
    "group": "Colaboración y desarrollo",
@@ -2576,7 +2984,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 398,
+   "latency_ms": 549,
    "since": "2026-12-19T22:38:00Z",
    "detail": "",
    "fails": 0
@@ -2588,7 +2996,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 658,
+   "latency_ms": 902,
    "since": "2026-12-19T22:38:01Z",
    "detail": "",
    "fails": 0
@@ -2600,7 +3008,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 444,
+   "latency_ms": 445,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2612,7 +3020,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 466,
+   "latency_ms": 561,
    "since": "2026-12-20T07:37:41Z",
    "detail": "",
    "fails": 0
@@ -2622,11 +3030,11 @@
    "name": "Cl@ve",
    "group": "Administración",
    "url": "https://clave.gob.es/",
-   "status": "degraded",
-   "http_code": 403,
-   "latency_ms": 100,
-   "since": "2026-12-20T08:37:39Z",
-   "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 189,
+   "since": "2026-12-20T09:07:42Z",
+   "detail": "",
    "fails": 0
   },
   {
@@ -2636,7 +3044,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 259,
+   "latency_ms": 590,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2648,7 +3056,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 238,
+   "latency_ms": 346,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2660,7 +3068,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 365,
+   "latency_ms": 455,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2672,7 +3080,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 897,
+   "latency_ms": 1103,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2684,7 +3092,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 520,
+   "latency_ms": 547,
    "since": "2026-12-20T08:07:47Z",
    "detail": "",
    "fails": 0
@@ -2696,7 +3104,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 689,
+   "latency_ms": 891,
    "since": "2026-12-19T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -2708,7 +3116,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 656,
+   "latency_ms": 216,
    "since": "2026-12-20T08:37:40Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +3128,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 511,
+   "latency_ms": 184,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +3140,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 99,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +3152,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 53,
+   "latency_ms": 65,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +3164,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 86,
+   "latency_ms": 118,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +3176,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 125,
+   "latency_ms": 165,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +3188,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 462,
+   "latency_ms": 584,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2790,12 +3198,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-20T08:38:13Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 844,
+   "since": "2026-12-20T09:07:44Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "ovh-manager",
@@ -2804,7 +3212,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 424,
+   "latency_ms": 472,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2814,12 +3222,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "degraded",
-   "http_code": 503,
-   "latency_ms": 317,
-   "since": "2026-12-20T08:37:43Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 642,
+   "since": "2026-12-20T09:07:43Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -2828,7 +3236,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 2465,
+   "latency_ms": 1748,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -2964,56 +3372,56 @@
   {
    "id": "ionos",
    "name": "Estado IONOS (hosting, VPS y correo)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.ionos-status.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "arsys",
    "name": "Estado Arsys",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.arsys-status.es/index.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "ovhcloud",
    "name": "Estado OVHcloud",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://web-cloud.status-ovhcloud.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "ionos-cloud",
    "name": "Estado IONOS Cloud (IaaS)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.ionos.cloud/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "upcloud",
    "name": "Estado UpCloud",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.upcloud.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "linode",
    "name": "Estado Akamai Cloud (Linode)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.linode.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "hostinger",
@@ -3027,18 +3435,18 @@
   {
    "id": "scaleway",
    "name": "Estado Scaleway",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.scaleway.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "sered",
    "name": "Estado Sered",
    "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.sered.net/api/v2/summary.json",
-   "fails": 1,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.sered.net', port=443): Read timed out. (read timeout=15)",
+   "fails": 2,
    "failing_since": "2026-12-20T08:38:13Z",
    "transient": true
   },
@@ -3046,136 +3454,136 @@
    "id": "cpanel",
    "name": "Estado cPanel (servicios de licencia)",
    "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.cpanel.net/api/v2/summary.json",
-   "fails": 1,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.cpanel.net', port=443): Read timed out. (read timeout=15)",
+   "fails": 2,
    "failing_since": "2026-12-20T08:38:13Z",
    "transient": true
   },
   {
    "id": "forticloud",
    "name": "Estado FortiCloud",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.forticloud.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "paloalto",
    "name": "Estado Palo Alto Networks (cloud)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.paloaltonetworks.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "watchguard",
    "name": "Estado WatchGuard Cloud (EMEA)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.watchguard.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "meraki",
    "name": "Estado Cisco Meraki (Europa)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.meraki.net/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "ubiquiti",
    "name": "Estado Ubiquiti (UniFi)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.ui.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "eset",
    "name": "Estado ESET",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.eset.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "bitdefender",
    "name": "Estado Bitdefender GravityZone",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.gravityzone.bitdefender.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "sentinelone",
    "name": "Estado SentinelOne",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.sentinelone.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "teamviewer",
    "name": "Estado TeamViewer",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.teamviewer.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "anydesk",
    "name": "Estado AnyDesk",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.anydesk.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "ninjaone",
    "name": "Estado NinjaOne",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.ninjaone.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "github",
    "name": "Estado GitHub",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.githubstatus.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "atlassian",
    "name": "Estado Atlassian (Jira/Confluence)",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.atlassian.com/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "zoom",
    "name": "Estado Zoom",
-   "ok": false,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://status.zoom.us/api/v2/summary.json",
-   "fails": 1,
-   "failing_since": "2026-12-20T08:38:13Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "dropbox",
@@ -3259,7 +3667,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-20T08:38:13Z",
-   "end": null,
+   "end": "2026-12-20T09:08:02Z",
    "detail": "HTTP 403 (responde, pero rechaza la petición: posible WAF/geobloqueo)",
    "components": []
   },
@@ -3271,7 +3679,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-20T08:38:13Z",
-   "end": null,
+   "end": "2026-12-20T09:08:02Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3283,7 +3691,7 @@
    "group": "Hosting",
    "status": "degraded",
    "start": "2026-12-20T08:38:13Z",
-   "end": null,
+   "end": "2026-12-20T09:08:02Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -5675,5 +6083,5 @@
    "components": []
   }
  ],
- "fingerprint": "44eb8f66b45f5ab476c6fbf9f135eefb32888e8af049718ddc811789bbbcbd82"
+ "fingerprint": "43efd0bba50e5705d358554ba236b38da2db645824665181e2889351593d059c"
 }
