@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-21T14:08:14Z",
+ "generated_at": "2026-12-21T14:38:37Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
-  "overall": "partial_outage",
+  "overall": "major_outage",
   "alerts_total": 98,
   "alerts_critical_24h": 2,
   "alerts_critical_7d": 24,
   "kev_7d": 37,
-  "services_down": 3,
-  "services_degraded": 4,
+  "services_down": 4,
+  "services_degraded": 8,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2115,7 +2115,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Correo, VPS",
+   "description": "Afectado: Hosting web, Correo, VPS, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -2144,8 +2144,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "operational",
-     "detail": "48 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -2185,10 +2185,10 @@
      "url": "https://stspg.io/2lhzy3p1rncx"
     },
     {
-     "title": "[Global][Virtual Private Servers] - VPS incident notification",
-     "status": "identified",
+     "title": "[RBX3][Dedicated Servers] - Rack 46H23, 46H24, 46H25 incident notification",
+     "status": "investigating",
      "impact": "partial_outage",
-     "url": "https://stspg.io/5rcfz5zlq9dm"
+     "url": "https://stspg.io/r00yl2sm97gz"
     }
    ]
   },
@@ -2248,6 +2248,41 @@
    ]
   },
   {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.arsys-status.es",
+   "status": "maintenance",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": [
+    {
+     "title": "Mantenimiento programado: Actualización de software en Backup de Correo",
+     "status": "scheduled",
+     "impact": "maintenance",
+     "url": "https://stspg.io/hv00gvkb086x"
+    },
+    {
+     "title": "Nuevas actualizaciones de seguridad de PHP disponibles",
+     "status": "identified",
+     "impact": "maintenance",
+     "url": "https://stspg.io/cblqtl1d7fws"
+    },
+    {
+     "title": "Actualización de bases de datos de Hosting Compartido: migración de MySQL a MariaDB 12.3",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/n6m3z0kmj7kl"
+    },
+    {
+     "title": "Restricción de acceso externo a bases de datos en hosting compartido",
+     "status": "monitoring",
+     "impact": "maintenance",
+     "url": "https://stspg.io/g7y3flj1qp2q"
+    }
+   ]
+  },
+  {
    "id": "hetzner",
    "name": "Hetzner",
    "group": "VPS, hosting y servidores",
@@ -2263,26 +2298,6 @@
      "url": "https://status.hetzner.com/incident/9cfbc4b9-57eb-43c3-941b-d9bd89993428"
     }
    ]
-  },
-  {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "sered",
-   "name": "Sered",
-   "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
   },
   {
    "id": "linode",
@@ -2515,6 +2530,32 @@
    "status": "operational",
    "description": "Sin incidencias abiertas",
    "components": [],
+   "incidents": []
+  },
+  {
+   "id": "sered",
+   "name": "Sered",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.sered.net",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "CPD Aire Networks Madrid",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "CPD Aire Networks Talavera",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Área de clientes",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    }
+   ],
    "incidents": []
   },
   {
@@ -2976,7 +3017,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 551,
+   "latency_ms": 787,
    "since": "2026-12-21T09:37:40Z",
    "detail": "",
    "fails": 0
@@ -2988,7 +3029,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 892,
+   "latency_ms": 1341,
    "since": "2026-12-21T09:37:40Z",
    "detail": "",
    "fails": 0
@@ -3000,7 +3041,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1281,
+   "latency_ms": 544,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3010,12 +3051,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 651,
-   "since": "2026-12-21T13:37:42Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-21T14:38:36Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "clave",
@@ -3024,7 +3065,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 206,
+   "latency_ms": 86,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3036,7 +3077,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 788,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3048,7 +3089,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 316,
+   "latency_ms": 462,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3060,7 +3101,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 553,
+   "latency_ms": 604,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3072,7 +3113,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1099,
+   "latency_ms": 1724,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3082,24 +3123,24 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 733,
-   "since": "2026-12-21T09:37:40Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-21T14:38:37Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "dgt",
    "name": "DGT · Sede",
    "group": "Administración",
    "url": "https://sede.dgt.gob.es/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-21T14:08:14Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-21T14:38:37Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "redsys",
@@ -3108,7 +3149,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 342,
+   "latency_ms": 585,
    "since": "2026-12-21T13:37:43Z",
    "detail": "",
    "fails": 0
@@ -3120,7 +3161,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 138,
+   "latency_ms": 858,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3132,7 +3173,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 235,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3144,7 +3185,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 67,
+   "latency_ms": 382,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3156,7 +3197,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 96,
+   "latency_ms": 158,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3168,7 +3209,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 184,
+   "latency_ms": 135,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3180,7 +3221,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 524,
+   "latency_ms": 801,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3190,12 +3231,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 888,
-   "since": "2026-12-21T13:37:44Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-21T14:38:37Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "ovh-manager",
@@ -3204,7 +3245,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 562,
+   "latency_ms": 765,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3214,12 +3255,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 590,
-   "since": "2026-12-21T13:37:43Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": 503,
+   "latency_ms": 613,
+   "since": "2026-12-21T14:38:09Z",
+   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "acens-web",
@@ -3228,7 +3269,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1463,
+   "latency_ms": 1519,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3373,11 +3414,11 @@
   {
    "id": "arsys",
    "name": "Estado Arsys",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arsys-status.es', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
-   "failing_since": "2026-12-21T14:08:14Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "ovhcloud",
@@ -3436,11 +3477,11 @@
   {
    "id": "sered",
    "name": "Estado Sered",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='status.sered.net', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
-   "failing_since": "2026-12-21T14:08:14Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "cpanel",
@@ -3652,12 +3693,60 @@
  ],
  "history": [
   {
+   "id": "sepe@2026-12-21T14:38:37Z",
+   "svc": "sepe",
+   "name": "SEPE · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-21T14:38:37Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
+   "id": "boe@2026-12-21T14:38:37Z",
+   "svc": "boe",
+   "name": "BOE",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-21T14:38:37Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
+   "id": "dinahosting-panel@2026-12-21T14:38:37Z",
+   "svc": "dinahosting-panel",
+   "name": "Dinahosting · Panel",
+   "kind": "check",
+   "group": "Hosting",
+   "status": "degraded",
+   "start": "2026-12-21T14:38:37Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
+   "id": "arsys-web@2026-12-21T14:38:37Z",
+   "svc": "arsys-web",
+   "name": "Arsys · Web",
+   "kind": "check",
+   "group": "Hosting",
+   "status": "degraded",
+   "start": "2026-12-21T14:38:37Z",
+   "end": null,
+   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
    "id": "dgt@2026-12-21T14:08:14Z",
    "svc": "dgt",
    "name": "DGT · Sede",
    "kind": "check",
    "group": "Administración",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-21T14:08:14Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -6190,18 +6279,6 @@
    ]
   },
   {
-   "id": "outlook@2026-12-14T14:07:53Z",
-   "svc": "outlook",
-   "name": "Outlook Web",
-   "kind": "check",
-   "group": "Accesos cloud",
-   "status": "degraded",
-   "start": "2026-12-14T14:07:53Z",
-   "end": "2026-12-14T14:38:10Z",
-   "detail": "Respuesta lenta (15796 ms)",
-   "components": []
-  },
-  {
    "id": "ionos-cloud@2026-12-14T13:38:36Z",
    "svc": "ionos-cloud",
    "name": "IONOS Cloud (IaaS)",
@@ -6215,18 +6292,6 @@
     "Frankfurt (DE/FRA)",
     "Logroño (ES/VIT)"
    ]
-  },
-  {
-   "id": "hetzner@2026-12-14T12:07:47Z",
-   "svc": "hetzner",
-   "name": "Hetzner",
-   "kind": "cloud",
-   "group": "VPS, hosting y servidores",
-   "status": "partial_outage",
-   "start": "2026-12-14T12:07:47Z",
-   "end": "2026-12-14T14:38:10Z",
-   "detail": "Partial API failure (Private Network)",
-   "components": []
   },
   {
    "id": "scaleway@2026-12-09T08:07:40Z",
@@ -6255,21 +6320,6 @@
    "end": "2026-12-17T19:38:23Z",
    "detail": "Hybrid Post-Quantum Encryption Updates",
    "components": []
-  },
-  {
-   "id": "cloudflare@2026-12-08T05:07:50Z",
-   "svc": "cloudflare",
-   "name": "Cloudflare",
-   "kind": "cloud",
-   "group": "CDN y DNS",
-   "status": "degraded",
-   "start": "2026-12-08T05:07:50Z",
-   "end": "2026-12-14T14:38:10Z",
-   "detail": "Afectado: Nodo Madrid (MAD)",
-   "components": [
-    "Nodo Madrid (MAD)",
-    "Zero Trust"
-   ]
   },
   {
    "id": "arsys@2026-11-30T10:37:52Z",
@@ -6315,5 +6365,5 @@
    "components": []
   }
  ],
- "fingerprint": "52f50c233422eb9b1010b62bc317018bcef5e42ff38d934ed98371b28a172f69"
+ "fingerprint": "cb166ca46d43b22a27679d26eaa28c5557176a0a5c7f0dfe7c72a2676fb04a2c"
 }
