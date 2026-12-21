@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-21T05:08:14Z",
+ "generated_at": "2026-12-21T05:38:03Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -2937,12 +2937,6 @@
    "components": [],
    "incidents": [
     {
-     "title": "Service Degradation Affecting Zoom Canvas in US Region",
-     "status": "monitoring",
-     "impact": "degraded",
-     "url": "https://stspg.io/szbt470hmzb7"
-    },
-    {
      "title": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
      "status": "mantenimiento",
      "impact": "maintenance",
@@ -3009,7 +3003,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 654,
+   "latency_ms": 596,
    "since": "2026-12-19T22:38:00Z",
    "detail": "",
    "fails": 0
@@ -3021,7 +3015,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1087,
+   "latency_ms": 859,
    "since": "2026-12-19T22:38:01Z",
    "detail": "",
    "fails": 0
@@ -3033,7 +3027,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 644,
+   "latency_ms": 733,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3045,7 +3039,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 677,
+   "latency_ms": 611,
    "since": "2026-12-21T05:07:42Z",
    "detail": "",
    "fails": 0
@@ -3057,7 +3051,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 44,
+   "latency_ms": 501,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3069,7 +3063,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 856,
+   "latency_ms": 1562,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3081,7 +3075,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 396,
+   "latency_ms": 321,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3093,7 +3087,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 555,
+   "latency_ms": 497,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3105,7 +3099,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1294,
+   "latency_ms": 1210,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3117,7 +3111,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 824,
+   "latency_ms": 921,
    "since": "2026-12-21T04:37:38Z",
    "detail": "",
    "fails": 0
@@ -3129,7 +3123,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1047,
+   "latency_ms": 1472,
    "since": "2026-12-19T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -3141,7 +3135,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 468,
+   "latency_ms": 608,
    "since": "2026-12-21T00:37:46Z",
    "detail": "",
    "fails": 0
@@ -3153,7 +3147,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 176,
+   "latency_ms": 346,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3165,7 +3159,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 147,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3177,7 +3171,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 52,
+   "latency_ms": 101,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3189,7 +3183,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 33,
+   "latency_ms": 171,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3201,7 +3195,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 276,
+   "latency_ms": 244,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3213,7 +3207,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 725,
+   "latency_ms": 597,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3225,7 +3219,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1005,
+   "latency_ms": 1043,
    "since": "2026-12-21T04:37:39Z",
    "detail": "",
    "fails": 0
@@ -3237,7 +3231,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 454,
+   "latency_ms": 579,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3249,7 +3243,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 717,
+   "latency_ms": 733,
    "since": "2026-12-21T05:07:43Z",
    "detail": "",
    "fails": 0
@@ -3261,7 +3255,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1457,
+   "latency_ms": 1336,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -6212,5 +6206,5 @@
    "components": []
   }
  ],
- "fingerprint": "3b8754c09b5054647430e0f0f8b61e9161fbb6bb35ea5c0e21fa94a5941e61d6"
+ "fingerprint": "0003412af36b805b8e2ad70dfb053cc34e8cf1747374004d4ee80307d8113bc2"
 }
