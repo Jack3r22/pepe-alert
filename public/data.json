@@ -81,22 +81,41 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-21T09:08:34Z",
+ "generated_at": "2026-12-21T09:30:31Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
-  "overall": "partial_outage",
+  "overall": "major_outage",
   "alerts_total": 98,
-  "alerts_critical_24h": 0,
+  "alerts_critical_24h": 1,
   "alerts_critical_7d": 24,
   "kev_7d": 37,
-  "services_down": 3,
-  "services_degraded": 8,
+  "services_down": 8,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:fb3521b5f5236f53",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de HPE",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-6",
+   "published": "2026-12-21T09:13:46Z",
+   "severity": "critical",
+   "summary": "Afecta a: HPE Integrated Lights-Out: iLO 5 para servidores HPE Gen10: versiones anteriores a la 3.23. iLO 6: versiones anteriores a la 1.80. iLO 7: versiones anteriores a la 1.27. Para CVE-2026-155706 , la ficha publicada por HPE identifica los intervalos 1.35 a 3.22 de iLO 5, 1.10 a 1.79 de iLO 6 y 1.19.00 a 1.25.02 de iLO 7, con ambos extremos incluidos. HPE Cray EX con una versión de HFP anter…",
+   "cves": [
+    "CVE-2026-155706"
+   ],
+   "tags": [
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:ba5f6ab15ad4e046",
    "source_id": "incibe-cert",
@@ -456,21 +475,6 @@
     "nginx"
    ],
    "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:e5390efac24d56b3",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Divulgación de información en el módulo JSON:API del núcleo de Drupal",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal",
-   "published": "2026-12-17T11:28:10Z",
-   "severity": "critical",
-   "summary": "Afecta a: Están afectados los sitios que tienen instalado el módulo JSON:API del núcleo de Drupal y utilizan alguna de las siguientes versiones. Versiones anteriores a 10.6.24. Drupal 11 desde 11.0.0 hasta 11.4.14, ambas incluidas. Drupal 11.5.0. Drupal 12.0.0. — Alejandro Pacheco, Amandeep Singh, Kris Olafson, Lee Rowlands, Drew Webber, David Sarkisyan, Whippet (VenusTech ADLab) y Dickson Wu han…",
-   "cves": [],
-   "tags": [],
-   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1954,6 +1958,16 @@
  ],
  "cloud": [
   {
+   "id": "m365-public",
+   "name": "Microsoft 365 (aviso público)",
+   "group": "Microsoft 365 y Google Workspace",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "google-workspace",
    "name": "Google Workspace",
    "group": "Microsoft 365 y Google Workspace",
@@ -1998,17 +2012,6 @@
     }
    ],
    "incidents": []
-  },
-  {
-   "id": "m365-public",
-   "name": "Microsoft 365 (aviso público)",
-   "group": "Microsoft 365 y Google Workspace",
-   "url": "https://status.cloud.microsoft/",
-   "status": "operational",
-   "description": "Sin incidencias generalizadas publicadas por Microsoft.",
-   "components": [],
-   "incidents": [],
-   "note": "Solo incidencias generalizadas. Para ver Exchange Online, Teams, SharePoint, OneDrive y Entra ID de tu tenant por separado, configura Graph (ver README)."
   },
   {
    "id": "aws",
@@ -2995,24 +2998,24 @@
    "name": "AEAT · Sede electrónica",
    "group": "Administración",
    "url": "https://sede.agenciatributaria.gob.es/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-21T09:08:33Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-21T09:30:30Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "aeat-www1",
    "name": "AEAT · SII / VERI*FACTU (www1)",
    "group": "Administración",
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-21T09:08:33Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-21T09:30:30Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "seg-social",
@@ -3021,7 +3024,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 556,
+   "latency_ms": 629,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3033,7 +3036,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 434,
+   "latency_ms": 787,
    "since": "2026-12-21T05:07:42Z",
    "detail": "",
    "fails": 0
@@ -3045,7 +3048,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 25,
+   "latency_ms": 61,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3057,7 +3060,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 214,
+   "latency_ms": 657,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3069,7 +3072,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 222,
+   "latency_ms": 394,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3081,7 +3084,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 371,
+   "latency_ms": 599,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3093,7 +3096,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 858,
+   "latency_ms": 1526,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3103,12 +3106,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-21T09:08:34Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-21T09:30:30Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "dgt",
@@ -3117,7 +3120,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 789,
+   "latency_ms": 1263,
    "since": "2026-12-19T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -3129,7 +3132,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 249,
+   "latency_ms": 257,
    "since": "2026-12-21T07:37:42Z",
    "detail": "",
    "fails": 0
@@ -3141,7 +3144,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 168,
+   "latency_ms": 737,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3153,7 +3156,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 82,
+   "latency_ms": 214,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3165,7 +3168,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 90,
+   "latency_ms": 487,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3177,7 +3180,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 32,
+   "latency_ms": 179,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3189,7 +3192,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 89,
+   "latency_ms": 116,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3201,7 +3204,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 614,
+   "latency_ms": 836,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3211,12 +3214,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-21T09:08:34Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-21T09:30:31Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "ovh-manager",
@@ -3225,7 +3228,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 102,
+   "latency_ms": 425,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3235,12 +3238,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": 503,
-   "latency_ms": 567,
-   "since": "2026-12-21T09:08:05Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "latency_ms": 619,
+   "since": "2026-12-21T09:30:02Z",
+   "detail": "HTTP 503",
+   "fails": 2
   },
   {
    "id": "acens-web",
@@ -3249,7 +3252,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 990,
+   "latency_ms": 1394,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3322,11 +3325,11 @@
   {
    "id": "m365-public",
    "name": "Estado Microsoft 365 (aviso público)",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://status.cloud.microsoft/api/posts/mac",
+   "fails": 1,
+   "failing_since": "2026-12-21T09:30:31Z",
+   "transient": true
   },
   {
    "id": "google-workspace",
@@ -3692,7 +3695,7 @@
    "name": "AEAT · Sede electrónica",
    "kind": "check",
    "group": "Administración",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -3704,7 +3707,7 @@
    "name": "AEAT · SII / VERI*FACTU (www1)",
    "kind": "check",
    "group": "Administración",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -3716,7 +3719,7 @@
    "name": "BOE",
    "kind": "check",
    "group": "Administración",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -3728,7 +3731,7 @@
    "name": "Dinahosting · Panel",
    "kind": "check",
    "group": "Hosting",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -3740,7 +3743,7 @@
    "name": "Arsys · Web",
    "kind": "check",
    "group": "Hosting",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
    "end": null,
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -6226,5 +6229,5 @@
    "components": []
   }
  ],
- "fingerprint": "5305e72fdb502f1d00e6a5db617d3e8ff5c8c81b7ae5d1f43d9318ba5cf0be26"
+ "fingerprint": "eb4a9985da94a1b8a4f9b330611104a8e53a6fec051343d523faf975ea1c4f37"
 }
