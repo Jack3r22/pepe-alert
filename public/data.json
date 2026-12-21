@@ -81,13 +81,13 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-21T21:08:14Z",
+ "generated_at": "2026-12-21T21:38:50Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
   "alerts_total": 98,
-  "alerts_critical_24h": 2,
+  "alerts_critical_24h": 3,
   "alerts_critical_7d": 24,
   "kev_7d": 37,
   "services_down": 4,
@@ -97,6 +97,26 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "psirt-cisco:0face1e51f033238",
+   "source_id": "psirt-cisco",
+   "source": "Cisco PSIRT",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-12-21T21:31:42Z",
+   "severity": "critical",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerabili…",
+   "cves": [
+    "CVE-2026-113425"
+   ],
+   "tags": [
+    "Cisco",
+    "nginx"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-cert:fb3521b5f5236f53",
    "source_id": "incibe-cert",
@@ -453,26 +473,6 @@
    ],
    "pyme": false,
    "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-cisco:0face1e51f033238",
-   "source_id": "psirt-cisco",
-   "source": "Cisco PSIRT",
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-12-17T20:53:21Z",
-   "severity": "critical",
-   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerabili…",
-   "cves": [
-    "CVE-2026-113425"
-   ],
-   "tags": [
-    "Cisco",
-    "nginx"
-   ],
-   "pyme": true,
-   "kev": false,
    "ransomware": false
   },
   {
@@ -3017,7 +3017,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 523,
+   "latency_ms": 609,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3029,7 +3029,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 897,
+   "latency_ms": 991,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3041,7 +3041,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1176,
+   "latency_ms": 1272,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3053,7 +3053,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 604,
+   "latency_ms": 629,
    "since": "2026-12-21T19:37:40Z",
    "detail": "",
    "fails": 0
@@ -3065,7 +3065,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 179,
+   "latency_ms": 110,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3077,7 +3077,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 597,
+   "latency_ms": 289,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3089,7 +3089,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 297,
+   "latency_ms": 360,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3101,7 +3101,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 451,
+   "latency_ms": 513,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3113,7 +3113,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1157,
+   "latency_ms": 1251,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3125,7 +3125,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 568,
+   "latency_ms": 902,
    "since": "2026-12-21T19:07:42Z",
    "detail": "",
    "fails": 0
@@ -3140,7 +3140,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 16
+   "fails": 17
   },
   {
    "id": "redsys",
@@ -3149,7 +3149,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 328,
+   "latency_ms": 753,
    "since": "2026-12-21T13:37:43Z",
    "detail": "",
    "fails": 0
@@ -3161,7 +3161,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 136,
+   "latency_ms": 354,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3173,7 +3173,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 83,
+   "latency_ms": 112,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3185,7 +3185,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 61,
+   "latency_ms": 121,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3197,7 +3197,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 49,
+   "latency_ms": 170,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3209,7 +3209,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 182,
+   "latency_ms": 209,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3221,7 +3221,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 574,
+   "latency_ms": 673,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3233,7 +3233,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 871,
+   "latency_ms": 1173,
    "since": "2026-12-21T19:07:42Z",
    "detail": "",
    "fails": 0
@@ -3245,7 +3245,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 593,
+   "latency_ms": 580,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3257,7 +3257,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 615,
+   "latency_ms": 643,
    "since": "2026-12-21T19:37:40Z",
    "detail": "",
    "fails": 0
@@ -3269,7 +3269,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1245,
+   "latency_ms": 1474,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -6400,5 +6400,5 @@
    "components": []
   }
  ],
- "fingerprint": "6e7267ff63876a743076897fb881678e8df112a7eac0f4c9d945abec14557ecb"
+ "fingerprint": "b812632a25f69911384e59d70a3a85fe5c9d73b71132a481911be8ce839fbd2f"
 }
