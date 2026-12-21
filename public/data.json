@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-21T09:30:31Z",
+ "generated_at": "2026-12-21T09:38:44Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
-  "overall": "major_outage",
+  "overall": "partial_outage",
   "alerts_total": 98,
-  "alerts_critical_24h": 1,
+  "alerts_critical_24h": 2,
   "alerts_critical_7d": 24,
   "kev_7d": 37,
-  "services_down": 8,
-  "services_degraded": 3,
+  "services_down": 3,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -111,6 +111,25 @@
    ],
    "tags": [
     "Hardware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:4adf5abd6cfdf28f",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Uso de una semilla predecible en productos de ConnectWise",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/uso-de-una-semilla-predecible-en-productos-de-connectwise",
+   "published": "2026-12-21T09:07:17Z",
+   "severity": "critical",
+   "summary": "Afecta a: Agentes de R1Soft Server Backup Manager y Continuity Backup: Linux Server Backup Agent: versiones anteriores a la 6.18.8.275. Windows Server Backup Agent: versiones anteriores a la 6.18.8.274. — ConnectWise ha publicado 1 vulnerabilidad de severidad crítica en la autenticación de los agentes de R1Soft Server Backup y Continuity Backup. Un atacante remoto sin autenticar podría suplantar…",
+   "cves": [],
+   "tags": [
+    "Microsoft",
+    "ScreenConnect",
+    "Windows Server"
    ],
    "pyme": true,
    "kev": false,
@@ -239,28 +258,6 @@
    "cves": [],
    "tags": [
     "Apache"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:d1d3716e34ac6e23",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Múltiples vulnerabilidades en productos de Mitel",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-1",
-   "published": "2026-12-18T09:00:06Z",
-   "severity": "critical",
-   "summary": "Afecta a: Mitel considera afectados por CVE-2026-145705 y CVE-2026-105519 todos los sistemas Windows y Windows Server que alojan productos de Mitel. Los productos basados en Linux quedan excluidos. Para CVE-2026-142748 (NemesIIS), el fabricante confirma la afectación de los siguientes productos instalados en Windows Server. MiVoice Connect R20.0 SP2 y anteriores. Mitel Collaboration Management (C…",
-   "cves": [
-    "CVE-2026-105519",
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "tags": [
-    "Microsoft",
-    "Windows Server"
    ],
    "pyme": true,
    "kev": false,
@@ -1958,16 +1955,6 @@
  ],
  "cloud": [
   {
-   "id": "m365-public",
-   "name": "Microsoft 365 (aviso público)",
-   "group": "Microsoft 365 y Google Workspace",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "google-workspace",
    "name": "Google Workspace",
    "group": "Microsoft 365 y Google Workspace",
@@ -2012,6 +1999,17 @@
     }
    ],
    "incidents": []
+  },
+  {
+   "id": "m365-public",
+   "name": "Microsoft 365 (aviso público)",
+   "group": "Microsoft 365 y Google Workspace",
+   "url": "https://status.cloud.microsoft/",
+   "status": "operational",
+   "description": "Sin incidencias generalizadas publicadas por Microsoft.",
+   "components": [],
+   "incidents": [],
+   "note": "Solo incidencias generalizadas. Para ver Exchange Online, Teams, SharePoint, OneDrive y Entra ID de tu tenant por separado, configura Graph (ver README)."
   },
   {
    "id": "aws",
@@ -2998,24 +2996,24 @@
    "name": "AEAT · Sede electrónica",
    "group": "Administración",
    "url": "https://sede.agenciatributaria.gob.es/",
-   "status": "major_outage",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-21T09:30:30Z",
-   "detail": "Timeout (> 15 s)",
-   "fails": 2
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 401,
+   "since": "2026-12-21T09:37:40Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "aeat-www1",
    "name": "AEAT · SII / VERI*FACTU (www1)",
    "group": "Administración",
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
-   "status": "major_outage",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-21T09:30:30Z",
-   "detail": "Timeout (> 15 s)",
-   "fails": 2
+   "status": "operational",
+   "http_code": 302,
+   "latency_ms": 750,
+   "since": "2026-12-21T09:37:40Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "seg-social",
@@ -3024,7 +3022,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 629,
+   "latency_ms": 905,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3034,12 +3032,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 787,
-   "since": "2026-12-21T05:07:42Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2026-12-21T09:38:13Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "clave",
@@ -3048,7 +3046,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 61,
+   "latency_ms": 76,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3060,7 +3058,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 657,
+   "latency_ms": 443,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3072,7 +3070,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 394,
+   "latency_ms": 234,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3084,7 +3082,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 599,
+   "latency_ms": 392,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3096,7 +3094,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1526,
+   "latency_ms": 836,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3106,12 +3104,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "major_outage",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-21T09:30:30Z",
-   "detail": "Timeout (> 15 s)",
-   "fails": 2
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 401,
+   "since": "2026-12-21T09:37:40Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "dgt",
@@ -3120,7 +3118,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1263,
+   "latency_ms": 666,
    "since": "2026-12-19T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -3132,7 +3130,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 257,
+   "latency_ms": 386,
    "since": "2026-12-21T07:37:42Z",
    "detail": "",
    "fails": 0
@@ -3144,7 +3142,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 737,
+   "latency_ms": 463,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3156,7 +3154,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 214,
+   "latency_ms": 40,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3168,7 +3166,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 487,
+   "latency_ms": 58,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3180,7 +3178,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 179,
+   "latency_ms": 104,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3192,7 +3190,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 116,
+   "latency_ms": 118,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3204,7 +3202,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 836,
+   "latency_ms": 474,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3214,12 +3212,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "major_outage",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-21T09:30:31Z",
-   "detail": "Timeout (> 15 s)",
-   "fails": 2
+   "status": "operational",
+   "http_code": 202,
+   "latency_ms": 443,
+   "since": "2026-12-21T09:37:41Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "ovh-manager",
@@ -3228,7 +3226,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 425,
+   "latency_ms": 298,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3238,12 +3236,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "major_outage",
-   "http_code": 503,
-   "latency_ms": 619,
-   "since": "2026-12-21T09:30:02Z",
-   "detail": "HTTP 503",
-   "fails": 2
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 405,
+   "since": "2026-12-21T09:37:41Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -3252,7 +3250,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1394,
+   "latency_ms": 1072,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3325,11 +3323,11 @@
   {
    "id": "m365-public",
    "name": "Estado Microsoft 365 (aviso público)",
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://status.cloud.microsoft/api/posts/mac",
-   "fails": 1,
-   "failing_since": "2026-12-21T09:30:31Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "google-workspace",
@@ -3676,6 +3674,18 @@
  ],
  "history": [
   {
+   "id": "sepe@2026-12-21T09:38:44Z",
+   "svc": "sepe",
+   "name": "SEPE · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2026-12-21T09:38:44Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
+  {
    "id": "anydesk@2026-12-21T09:08:34Z",
    "svc": "anydesk",
    "name": "AnyDesk",
@@ -3697,7 +3707,7 @@
    "group": "Administración",
    "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
-   "end": null,
+   "end": "2026-12-21T09:38:44Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3709,7 +3719,7 @@
    "group": "Administración",
    "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
-   "end": null,
+   "end": "2026-12-21T09:38:44Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3721,7 +3731,7 @@
    "group": "Administración",
    "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
-   "end": null,
+   "end": "2026-12-21T09:38:44Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3733,7 +3743,7 @@
    "group": "Hosting",
    "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
-   "end": null,
+   "end": "2026-12-21T09:38:44Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3745,7 +3755,7 @@
    "group": "Hosting",
    "status": "major_outage",
    "start": "2026-12-21T09:08:34Z",
-   "end": null,
+   "end": "2026-12-21T09:38:44Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -6229,5 +6239,5 @@
    "components": []
   }
  ],
- "fingerprint": "eb4a9985da94a1b8a4f9b330611104a8e53a6fec051343d523faf975ea1c4f37"
+ "fingerprint": "d9ee8a1880ef279dc02abc6b6e6ceafd5573b5b2047fc9d6d61535b3f1e637ba"
 }
