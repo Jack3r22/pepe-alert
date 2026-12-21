@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-21T10:07:48Z",
+ "generated_at": "2026-12-21T10:37:41Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 24,
   "kev_7d": 37,
   "services_down": 3,
-  "services_degraded": 3,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2271,6 +2271,49 @@
    ]
   },
   {
+   "id": "upcloud",
+   "name": "UpCloud",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.upcloud.com",
+   "status": "maintenance",
+   "description": "Afectado: Frankfurt",
+   "components": [
+    {
+     "name": "Madrid · servidores",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · red",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · almacenamiento",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · BBDD y Kubernetes",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "maintenance",
+     "detail": "1 de 10 componente(s) con incidencias"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "NFS - Security Maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/ddfjsmzllwd8"
+    }
+   ]
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2535,42 +2578,6 @@
      "name": "Área de clientes",
      "status": "operational",
      "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "upcloud",
-   "name": "UpCloud",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.upcloud.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Madrid · servidores",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · red",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · almacenamiento",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · BBDD y Kubernetes",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Frankfurt",
-     "status": "operational",
-     "detail": "10 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2998,7 +3005,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 561,
+   "latency_ms": 426,
    "since": "2026-12-21T09:37:40Z",
    "detail": "",
    "fails": 0
@@ -3010,7 +3017,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 890,
+   "latency_ms": 677,
    "since": "2026-12-21T09:37:40Z",
    "detail": "",
    "fails": 0
@@ -3022,7 +3029,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 488,
+   "latency_ms": 693,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3034,7 +3041,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 908,
+   "latency_ms": 435,
    "since": "2026-12-21T10:07:41Z",
    "detail": "",
    "fails": 0
@@ -3046,7 +3053,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 264,
+   "latency_ms": 45,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3058,7 +3065,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 590,
+   "latency_ms": 226,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3070,7 +3077,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 347,
+   "latency_ms": 229,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3082,7 +3089,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 467,
+   "latency_ms": 369,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3094,7 +3101,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1099,
+   "latency_ms": 874,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3106,7 +3113,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 674,
+   "latency_ms": 575,
    "since": "2026-12-21T09:37:40Z",
    "detail": "",
    "fails": 0
@@ -3118,7 +3125,7 @@
    "url": "https://sede.dgt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 890,
+   "latency_ms": 710,
    "since": "2026-12-19T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -3130,7 +3137,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 347,
+   "latency_ms": 159,
    "since": "2026-12-21T07:37:42Z",
    "detail": "",
    "fails": 0
@@ -3142,7 +3149,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 224,
+   "latency_ms": 163,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3154,7 +3161,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 95,
+   "latency_ms": 176,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3166,7 +3173,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 80,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3178,7 +3185,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 55,
+   "latency_ms": 73,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3190,7 +3197,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 171,
+   "latency_ms": 100,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3202,7 +3209,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 571,
+   "latency_ms": 477,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3213,8 +3220,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 202,
-   "latency_ms": 647,
+   "http_code": 200,
+   "latency_ms": 707,
    "since": "2026-12-21T09:37:41Z",
    "detail": "",
    "fails": 0
@@ -3226,7 +3233,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 747,
+   "latency_ms": 179,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3238,7 +3245,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 650,
+   "latency_ms": 453,
    "since": "2026-12-21T09:37:41Z",
    "detail": "",
    "fails": 0
@@ -3250,7 +3257,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1348,
+   "latency_ms": 1268,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3673,6 +3680,20 @@
   }
  ],
  "history": [
+  {
+   "id": "upcloud@2026-12-21T10:37:41Z",
+   "svc": "upcloud",
+   "name": "UpCloud",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-21T10:37:41Z",
+   "end": null,
+   "detail": "NFS - Security Maintenance",
+   "components": [
+    "Frankfurt"
+   ]
+  },
   {
    "id": "sepe@2026-12-21T09:38:44Z",
    "svc": "sepe",
@@ -6239,5 +6260,5 @@
    "components": []
   }
  ],
- "fingerprint": "432eade3296b30dee80e38ebeed76f30e31f82129e775d3b00a1cba8fe42b489"
+ "fingerprint": "5b6b40145b8e571aff2a93e773750d91a0c4a74f73c44adfbd46feab985f62ab"
 }
