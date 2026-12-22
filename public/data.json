@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-22T15:08:18Z",
+ "generated_at": "2026-12-22T15:38:14Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -291,7 +291,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
    "published": "2026-12-18T00:00:00Z",
    "severity": "high",
-   "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…",
    "cves": [
     "CVE-2026-152070"
    ],
@@ -640,7 +640,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
    "published": "2026-12-16T00:00:00Z",
    "severity": "high",
-   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Acción requerida: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue us…",
+   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Secu…",
    "cves": [
     "CVE-2025-29927"
    ],
@@ -2119,8 +2119,8 @@
    "components": [
     {
      "name": "Hosting web",
-     "status": "maintenance",
-     "detail": "26 de 41 componente(s) con incidencias"
+     "status": "partial_outage",
+     "detail": "25 de 41 componente(s) con incidencias"
     },
     {
      "name": "Correo",
@@ -2177,18 +2177,6 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/xn8gdsby87zk"
-    },
-    {
-     "title": "[GRA][Web Hosting] - Clusters maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/blxjc1mgc9v2"
-    },
-    {
-     "title": "[Global][Web Hosting] - Cluster024 maintenance notification",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/mqs20sjsmgbv"
     }
    ]
   },
@@ -2247,7 +2235,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://status.hetzner.com",
    "status": "degraded",
-   "description": "2 incidencia(s) abierta(s)",
+   "description": "1 incidencia(s) abierta(s)",
    "components": [],
    "incidents": [
     {
@@ -2255,12 +2243,6 @@
      "status": "act. 21/12 15:53",
      "impact": "degraded",
      "url": "https://status.hetzner.com/incident/c9e924b5-7d75-4cbb-b6cd-7f29cf5ec013"
-    },
-    {
-     "title": "Fault report on Cloud API and Hetzner Console",
-     "status": "act. 22/12 15:46",
-     "impact": "degraded",
-     "url": "https://status.hetzner.com/incident/7dacd945-ae3a-4cac-b7da-90eef43cbf27"
     }
    ]
   },
@@ -3011,7 +2993,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 527,
+   "latency_ms": 428,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3023,7 +3005,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 931,
+   "latency_ms": 658,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3035,7 +3017,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 719,
+   "latency_ms": 414,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3047,7 +3029,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 945,
+   "latency_ms": 674,
    "since": "2026-12-22T13:37:59Z",
    "detail": "",
    "fails": 0
@@ -3059,7 +3041,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 209,
+   "latency_ms": 55,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3071,7 +3053,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 606,
+   "latency_ms": 434,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3083,7 +3065,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 318,
+   "latency_ms": 242,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3095,7 +3077,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 521,
+   "latency_ms": 385,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3107,7 +3089,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1117,
+   "latency_ms": 882,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3119,7 +3101,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 737,
+   "latency_ms": 415,
    "since": "2026-12-22T13:07:38Z",
    "detail": "",
    "fails": 0
@@ -3134,7 +3116,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 54
+   "fails": 55
   },
   {
    "id": "redsys",
@@ -3143,7 +3125,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 578,
+   "latency_ms": 331,
    "since": "2026-12-22T13:07:38Z",
    "detail": "",
    "fails": 0
@@ -3155,7 +3137,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 267,
+   "latency_ms": 219,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3167,7 +3149,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 121,
+   "latency_ms": 178,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3179,7 +3161,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 73,
+   "latency_ms": 63,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3191,7 +3173,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 159,
+   "latency_ms": 86,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3203,7 +3185,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 167,
+   "latency_ms": 142,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3215,7 +3197,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 561,
+   "latency_ms": 465,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3227,7 +3209,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 916,
+   "latency_ms": 771,
    "since": "2026-12-22T14:07:48Z",
    "detail": "",
    "fails": 0
@@ -3239,7 +3221,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 685,
+   "latency_ms": 283,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3251,7 +3233,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 647,
+   "latency_ms": 455,
    "since": "2026-12-22T14:07:48Z",
    "detail": "",
    "fails": 0
@@ -3263,7 +3245,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1171,
+   "latency_ms": 916,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -6451,18 +6433,6 @@
    ]
   },
   {
-   "id": "sepe@2026-12-15T15:08:14Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-15T15:08:14Z",
-   "end": "2026-12-15T15:37:44Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "hetzner@2026-12-15T08:07:41Z",
    "svc": "hetzner",
    "name": "Hetzner",
@@ -6546,5 +6516,5 @@
    "components": []
   }
  ],
- "fingerprint": "45bada0ac69095245b698811baa5cd5007fadc068dc7d4c3026593e1a15590b2"
+ "fingerprint": "a041ea54d0bffe96bb5400bb6531f2c8ff2b57e1431aea54948e58ee7a81c2e4"
 }
