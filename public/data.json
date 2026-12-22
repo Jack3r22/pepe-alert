@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-22T22:08:48Z",
+ "generated_at": "2026-12-22T22:38:13Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 24,
   "kev_7d": 37,
   "services_down": 4,
-  "services_degraded": 3,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2295,11 +2295,18 @@
    "id": "arsys",
    "name": "Arsys",
    "group": "VPS, hosting y servidores",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
+   "url": "https://www.arsys-status.es",
+   "status": "maintenance",
+   "description": "All Systems Operational",
    "components": [],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
+     "status": "scheduled",
+     "impact": "maintenance",
+     "url": "https://stspg.io/pjtkcdzb9td5"
+    }
+   ]
   },
   {
    "id": "linode",
@@ -2944,6 +2951,23 @@
    ]
   },
   {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "group": "Colaboración y desarrollo",
+   "url": "https://status.dropbox.com",
+   "status": "degraded",
+   "description": "Partially Degraded Service",
+   "components": [],
+   "incidents": [
+    {
+     "title": "We are currently experiencing issues with OneDrive connections",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/dvpc61stlzpd"
+    }
+   ]
+  },
+  {
    "id": "atlassian",
    "name": "Atlassian (Jira/Confluence)",
    "group": "Colaboración y desarrollo",
@@ -2958,16 +2982,6 @@
    "name": "DigitalOcean",
    "group": "Colaboración y desarrollo",
    "url": "https://status.digitalocean.com",
-   "status": "operational",
-   "description": "All Systems Operational",
-   "components": [],
-   "incidents": []
-  },
-  {
-   "id": "dropbox",
-   "name": "Dropbox",
-   "group": "Colaboración y desarrollo",
-   "url": "https://status.dropbox.com",
    "status": "operational",
    "description": "All Systems Operational",
    "components": [],
@@ -3012,7 +3026,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 379,
+   "latency_ms": 417,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3024,7 +3038,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 570,
+   "latency_ms": 667,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3036,7 +3050,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 802,
+   "latency_ms": 500,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3048,7 +3062,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 449,
+   "latency_ms": 661,
    "since": "2026-12-22T19:07:41Z",
    "detail": "",
    "fails": 0
@@ -3060,7 +3074,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 49,
+   "latency_ms": 39,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3072,7 +3086,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 522,
+   "latency_ms": 133,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3084,7 +3098,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 241,
+   "latency_ms": 218,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3096,7 +3110,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 414,
+   "latency_ms": 368,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3108,7 +3122,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 851,
+   "latency_ms": 890,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3120,7 +3134,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 402,
+   "latency_ms": 583,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3135,7 +3149,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 69
+   "fails": 70
   },
   {
    "id": "redsys",
@@ -3144,7 +3158,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 684,
+   "latency_ms": 249,
    "since": "2026-12-22T19:07:42Z",
    "detail": "",
    "fails": 0
@@ -3156,7 +3170,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 372,
+   "latency_ms": 167,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3168,7 +3182,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 171,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3180,7 +3194,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 49,
+   "latency_ms": 152,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3192,7 +3206,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 39,
+   "latency_ms": 82,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3204,7 +3218,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 141,
+   "latency_ms": 96,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3216,7 +3230,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 471,
+   "latency_ms": 468,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3228,7 +3242,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 757,
+   "latency_ms": 756,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3240,7 +3254,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 249,
+   "latency_ms": 202,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3252,7 +3266,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 445,
+   "latency_ms": 529,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3264,7 +3278,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1349,
+   "latency_ms": 1283,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3409,11 +3423,11 @@
   {
    "id": "arsys",
    "name": "Estado Arsys",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arsys-status.es', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
-   "failing_since": "2026-12-22T22:08:48Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "ovhcloud",
@@ -3687,6 +3701,18 @@
   }
  ],
  "history": [
+  {
+   "id": "dropbox@2026-12-22T22:38:13Z",
+   "svc": "dropbox",
+   "name": "Dropbox",
+   "kind": "cloud",
+   "group": "Colaboración y desarrollo",
+   "status": "degraded",
+   "start": "2026-12-22T22:38:13Z",
+   "end": null,
+   "detail": "We are currently experiencing issues with OneDrive connections",
+   "components": []
+  },
   {
    "id": "boe@2026-12-22T21:40:20Z",
    "svc": "boe",
@@ -6667,5 +6693,5 @@
    "components": []
   }
  ],
- "fingerprint": "ddf2679255bd5c65520c93e7ea4938372dbbbf8a1719417e8d0ce5a42820945a"
+ "fingerprint": "eef154b67142a8c221c6d5060709d88bc37818375ee4059af85ff0784462515c"
 }
