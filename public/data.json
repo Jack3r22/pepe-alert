@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-23T18:09:02Z",
+ "generated_at": "2026-12-23T18:38:13Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
-  "alerts_total": 99,
+  "alerts_total": 103,
   "alerts_critical_24h": 5,
   "alerts_critical_7d": 14,
-  "kev_7d": 15,
+  "kev_7d": 19,
   "services_down": 3,
   "services_degraded": 3,
   "services_total": 61,
@@ -147,6 +147,25 @@
    "ransomware": false
   },
   {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -167,22 +186,79 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "id": "cisa-kev:CVE-2026-156442",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
    "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
+   "severity": "high",
+   "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (s…",
    "cves": [
-    "CVE-2026-111497"
+    "CVE-2026-156442"
    ],
    "tags": [
-    "Palo Alto"
+    "Explotada"
    ],
-   "pyme": true,
-   "kev": false,
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-156441",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "high",
+   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizin…",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-125615",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "high",
+   "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note…",
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-144980",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "high",
+   "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forens…",
+   "cves": [
+    "CVE-2026-144980"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -2179,6 +2255,12 @@
    ],
    "incidents": [
     {
+     "title": "[GRA][Web Hosting] - Cluster100 incident notification",
+     "status": "monitoring",
+     "impact": "degraded",
+     "url": "https://stspg.io/cb532wm01j23"
+    },
+    {
      "title": "[GRA][Web Hosting] - Cluster100/server2213 incident notification",
      "status": "monitoring",
      "impact": "partial_outage",
@@ -2996,7 +3078,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 433,
+   "latency_ms": 551,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3008,7 +3090,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 678,
+   "latency_ms": 959,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3020,7 +3102,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 594,
+   "latency_ms": 361,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3032,7 +3114,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 711,
+   "latency_ms": 586,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3044,7 +3126,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 514,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3056,7 +3138,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 475,
+   "latency_ms": 600,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3068,7 +3150,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 238,
+   "latency_ms": 331,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3080,7 +3162,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 415,
+   "latency_ms": 449,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3092,7 +3174,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 857,
+   "latency_ms": 1106,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3104,7 +3186,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 538,
+   "latency_ms": 824,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3119,7 +3201,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 112
+   "fails": 113
   },
   {
    "id": "redsys",
@@ -3128,7 +3210,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 243,
+   "latency_ms": 459,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3140,7 +3222,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 494,
+   "latency_ms": 172,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3152,7 +3234,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 86,
+   "latency_ms": 102,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3164,7 +3246,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 64,
+   "latency_ms": 60,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3176,7 +3258,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 111,
+   "latency_ms": 110,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3188,7 +3270,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 138,
+   "latency_ms": 162,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3200,7 +3282,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 492,
+   "latency_ms": 573,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3212,7 +3294,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 706,
+   "latency_ms": 1104,
    "since": "2026-12-23T08:35:18Z",
    "detail": "",
    "fails": 0
@@ -3224,7 +3306,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 374,
+   "latency_ms": 495,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3236,7 +3318,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 491,
+   "latency_ms": 607,
    "since": "2026-12-23T09:07:44Z",
    "detail": "",
    "fails": 0
@@ -3248,7 +3330,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 936,
+   "latency_ms": 1212,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -6472,5 +6554,5 @@
    "components": []
   }
  ],
- "fingerprint": "7bec8b9745c05fa8e5d449614fe5e986f666f76929c2d7a3d2a837213b9f28b2"
+ "fingerprint": "d4d949a4046762bb35f6a326cced7afa0de5a767d3a55f3ef5e466ec4721cdb9"
 }
