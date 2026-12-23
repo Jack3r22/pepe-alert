@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-23T10:38:14Z",
+ "generated_at": "2026-12-23T11:08:16Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,7 +90,7 @@
   "alerts_critical_24h": 5,
   "alerts_critical_7d": 15,
   "kev_7d": 15,
-  "services_down": 4,
+  "services_down": 3,
   "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
@@ -2913,23 +2913,6 @@
    ]
   },
   {
-   "id": "docker",
-   "name": "Docker Hub",
-   "group": "Colaboración y desarrollo",
-   "url": "https://www.dockerstatus.com",
-   "status": "partial_outage",
-   "description": "Partial System Outage",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://www.dockerstatus.com"
-    }
-   ]
-  },
-  {
    "id": "atlassian",
    "name": "Atlassian (Jira/Confluence)",
    "group": "Colaboración y desarrollo",
@@ -2944,6 +2927,16 @@
    "name": "DigitalOcean",
    "group": "Colaboración y desarrollo",
    "url": "https://status.digitalocean.com",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "docker",
+   "name": "Docker Hub",
+   "group": "Colaboración y desarrollo",
+   "url": "https://www.dockerstatus.com",
    "status": "operational",
    "description": "All Systems Operational",
    "components": [],
@@ -2998,7 +2991,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 497,
+   "latency_ms": 569,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3010,7 +3003,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 797,
+   "latency_ms": 933,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3022,7 +3015,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 747,
+   "latency_ms": 347,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3034,7 +3027,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 745,
+   "latency_ms": 560,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3046,7 +3039,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 472,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3058,7 +3051,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 340,
+   "latency_ms": 326,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3070,7 +3063,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 309,
+   "latency_ms": 308,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3082,7 +3075,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 386,
+   "latency_ms": 642,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3094,7 +3087,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 950,
+   "latency_ms": 1120,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3106,7 +3099,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 719,
+   "latency_ms": 706,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3121,7 +3114,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 96
+   "fails": 97
   },
   {
    "id": "redsys",
@@ -3130,7 +3123,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 580,
+   "latency_ms": 339,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3142,7 +3135,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 500,
+   "latency_ms": 464,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3154,7 +3147,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 112,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3166,7 +3159,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 97,
+   "latency_ms": 130,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3178,7 +3171,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 76,
+   "latency_ms": 57,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3190,7 +3183,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 113,
+   "latency_ms": 140,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3202,7 +3195,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 493,
+   "latency_ms": 604,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3214,7 +3207,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 998,
+   "latency_ms": 1272,
    "since": "2026-12-23T08:35:18Z",
    "detail": "",
    "fails": 0
@@ -3226,7 +3219,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 472,
+   "latency_ms": 545,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3238,7 +3231,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 528,
+   "latency_ms": 574,
    "since": "2026-12-23T09:07:44Z",
    "detail": "",
    "fails": 0
@@ -3250,7 +3243,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1323,
+   "latency_ms": 1310,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -5445,7 +5438,7 @@
    "group": "Colaboración y desarrollo",
    "status": "partial_outage",
    "start": "2026-12-19T11:38:31Z",
-   "end": null,
+   "end": "2026-12-23T11:08:16Z",
    "detail": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
    "components": []
   },
@@ -6460,18 +6453,6 @@
    "components": []
   },
   {
-   "id": "sepe@2026-12-16T10:38:09Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-16T10:38:09Z",
-   "end": "2026-12-16T11:07:40Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "eset@2026-12-16T08:37:43Z",
    "svc": "eset",
    "name": "ESET",
@@ -6584,5 +6565,5 @@
    "components": []
   }
  ],
- "fingerprint": "831c53c86a41b58229c5a84467583007370b43679150d4752830e13ebe1d9034"
+ "fingerprint": "0985935cc490f128b33e185a3f90757cacb733aa7e653fac8a781ced82670a64"
 }
