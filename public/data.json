@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-23T09:38:11Z",
+ "generated_at": "2026-12-23T10:08:11Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 15,
   "kev_7d": 15,
   "services_down": 4,
-  "services_degraded": 3,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -315,6 +315,23 @@
    "ransomware": false
   },
   {
+   "id": "incibe-cert:2f3e3aaff756c371",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "[Actualización 23/12/2026] Múltiples vulnerabilidades en productos de Broadcom",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
+   "published": "2026-12-18T09:46:24Z",
+   "severity": "critical",
+   "summary": "Afecta a: VMSA-2026-0012 VMware ESX 8.0 y VMware vCenter 8.0. VMware Workstation y VMware Fusion 26H1 y 26H1u1. VMware Remote Console 13.x sin corregir. VMware Cloud Foundation y VMware vSphere Foundation 9.0.x.x y 9.1.x.x, componentes ESX y vCenter. VMware Cloud Foundation 5.x con esos componentes. VMware Telco Cloud Platform 5.0.x y 5.1.x con ESX. Con vCenter, VMware Telco Cloud Platform 3.0, 4…",
+   "cves": [],
+   "tags": [
+    "VMware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "incibe-cert:ba5f6ab15ad4e046",
    "source_id": "incibe-cert",
    "source": "INCIBE-CERT · Avisos técnicos",
@@ -326,23 +343,6 @@
    "cves": [],
    "tags": [
     "Red Hat"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:29f42049ef58f149",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "[Actualización 23/12/2026] Múltiples vulnerabilidades en productos de Broadcom",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/https%3A//www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
-   "published": "2026-12-18T09:34:07Z",
-   "severity": "critical",
-   "summary": "Afecta a: VMSA-2026-0012: VMware ESX 8.0 y VMware vCenter 8.0. VMware Workstation y VMware Fusion 26H1 y 26H1u1. VMware Remote Console 13.x sin corregir. VMware Cloud Foundation y VMware vSphere Foundation 9.0.x.x y 9.1.x.x, componentes ESX y vCenter. VMware Cloud Foundation 5.x con esos componentes. VMware Telco Cloud Platform 5.0.x y 5.1.x con ESX. Con vCenter, VMware Telco Cloud Platform 3.0,…",
-   "cves": [],
-   "tags": [
-    "VMware"
    ],
    "pyme": true,
    "kev": false,
@@ -2271,6 +2271,49 @@
    ]
   },
   {
+   "id": "upcloud",
+   "name": "UpCloud",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.upcloud.com",
+   "status": "maintenance",
+   "description": "Afectado: Madrid · servidores, Frankfurt",
+   "components": [
+    {
+     "name": "Madrid · servidores",
+     "status": "maintenance",
+     "detail": "1 de 1 componente(s) con incidencias"
+    },
+    {
+     "name": "Madrid · red",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · almacenamiento",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Madrid · BBDD y Kubernetes",
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
+    },
+    {
+     "name": "Frankfurt",
+     "status": "maintenance",
+     "detail": "1 de 10 componente(s) con incidencias"
+    }
+   ],
+   "incidents": [
+    {
+     "title": "Infrastructure security maintenance",
+     "status": "mantenimiento",
+     "impact": "maintenance",
+     "url": "https://stspg.io/fkk78kzrcshz"
+    }
+   ]
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2528,42 +2571,6 @@
      "name": "Área de clientes",
      "status": "operational",
      "detail": "1 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "upcloud",
-   "name": "UpCloud",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.upcloud.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Madrid · servidores",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · red",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · almacenamiento",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Madrid · BBDD y Kubernetes",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Frankfurt",
-     "status": "operational",
-     "detail": "10 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2834,7 +2841,7 @@
    "group": "Acceso remoto y RMM",
    "url": "https://status.anydesk.com",
    "status": "maintenance",
-   "description": "Afectado: Red Europa, Cuenta y portal",
+   "description": "Afectado: Red Europa",
    "components": [
     {
      "name": "Red Europa",
@@ -2843,17 +2850,11 @@
     },
     {
      "name": "Cuenta y portal",
-     "status": "maintenance",
-     "detail": "2 de 2 componente(s) con incidencias"
+     "status": "operational",
+     "detail": "2 componente(s) operativo(s)"
     }
    ],
    "incidents": [
-    {
-     "title": "Scheduled customer portal maintenance",
-     "status": "mantenimiento",
-     "impact": "maintenance",
-     "url": "https://stspg.io/wcfhs6rl8ttn"
-    },
     {
      "title": "Global Network Maintenance",
      "status": "mantenimiento",
@@ -2997,7 +2998,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 424,
+   "latency_ms": 423,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3009,7 +3010,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 719,
+   "latency_ms": 817,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3021,7 +3022,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 283,
+   "latency_ms": 911,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3033,7 +3034,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 687,
+   "latency_ms": 466,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3045,7 +3046,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 70,
+   "latency_ms": 51,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3057,7 +3058,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 132,
+   "latency_ms": 534,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3069,7 +3070,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 220,
+   "latency_ms": 223,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3081,7 +3082,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 371,
+   "latency_ms": 359,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3093,7 +3094,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 962,
+   "latency_ms": 875,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3105,7 +3106,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 550,
+   "latency_ms": 431,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3120,7 +3121,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 94
+   "fails": 95
   },
   {
    "id": "redsys",
@@ -3129,7 +3130,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 354,
+   "latency_ms": 594,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3141,7 +3142,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 148,
+   "latency_ms": 522,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3153,7 +3154,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 87,
+   "latency_ms": 158,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3165,7 +3166,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 58,
+   "latency_ms": 60,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3177,7 +3178,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 26,
+   "latency_ms": 102,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3189,7 +3190,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 122,
+   "latency_ms": 123,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3201,7 +3202,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 470,
+   "latency_ms": 462,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3213,7 +3214,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 756,
+   "latency_ms": 761,
    "since": "2026-12-23T08:35:18Z",
    "detail": "",
    "fails": 0
@@ -3225,7 +3226,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 240,
+   "latency_ms": 333,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3237,7 +3238,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 427,
+   "latency_ms": 506,
    "since": "2026-12-23T09:07:44Z",
    "detail": "",
    "fails": 0
@@ -3249,7 +3250,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 809,
+   "latency_ms": 1316,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3672,6 +3673,21 @@
   }
  ],
  "history": [
+  {
+   "id": "upcloud@2026-12-23T10:08:11Z",
+   "svc": "upcloud",
+   "name": "UpCloud",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "maintenance",
+   "start": "2026-12-23T10:08:11Z",
+   "end": null,
+   "detail": "Infrastructure security maintenance",
+   "components": [
+    "Frankfurt",
+    "Madrid · servidores"
+   ]
+  },
   {
    "id": "sepe@2026-12-23T09:08:16Z",
    "svc": "sepe",
@@ -6568,5 +6584,5 @@
    "components": []
   }
  ],
- "fingerprint": "591dd9bc7e51d5d7de795b827576199b6971d6deb6ef66991b4d0765c666aecc"
+ "fingerprint": "0fe0165b01ac75000969da7c3a1067b683ba54d0dd1f8604530b7218f8b3ff8f"
 }
