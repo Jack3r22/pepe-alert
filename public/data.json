@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-23T11:08:16Z",
+ "generated_at": "2026-12-23T11:38:12Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -2991,7 +2991,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 569,
+   "latency_ms": 404,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3003,7 +3003,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 933,
+   "latency_ms": 678,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3015,7 +3015,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 347,
+   "latency_ms": 279,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3027,7 +3027,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 560,
+   "latency_ms": 675,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3039,7 +3039,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 472,
+   "latency_ms": 55,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3051,7 +3051,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 326,
+   "latency_ms": 243,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3063,7 +3063,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 308,
+   "latency_ms": 209,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3075,7 +3075,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 642,
+   "latency_ms": 405,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3087,7 +3087,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1120,
+   "latency_ms": 857,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3099,7 +3099,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 706,
+   "latency_ms": 515,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3114,7 +3114,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 97
+   "fails": 98
   },
   {
    "id": "redsys",
@@ -3123,7 +3123,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 339,
+   "latency_ms": 346,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3135,7 +3135,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 464,
+   "latency_ms": 537,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3147,7 +3147,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 112,
+   "latency_ms": 103,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3159,7 +3159,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 130,
+   "latency_ms": 54,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3171,7 +3171,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 45,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3183,7 +3183,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 140,
+   "latency_ms": 124,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3195,7 +3195,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 604,
+   "latency_ms": 507,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3206,8 +3206,8 @@
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
-   "http_code": 200,
-   "latency_ms": 1272,
+   "http_code": 202,
+   "latency_ms": 382,
    "since": "2026-12-23T08:35:18Z",
    "detail": "",
    "fails": 0
@@ -3219,7 +3219,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 545,
+   "latency_ms": 296,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3231,7 +3231,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 574,
+   "latency_ms": 419,
    "since": "2026-12-23T09:07:44Z",
    "detail": "",
    "fails": 0
@@ -3243,7 +3243,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1310,
+   "latency_ms": 982,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -6453,20 +6453,6 @@
    "components": []
   },
   {
-   "id": "eset@2026-12-16T08:37:43Z",
-   "svc": "eset",
-   "name": "ESET",
-   "kind": "cloud",
-   "group": "Perímetro, red y seguridad",
-   "status": "maintenance",
-   "start": "2026-12-16T08:37:43Z",
-   "end": "2026-12-16T11:37:46Z",
-   "detail": "[ESET PROTECT Hub] planned maintenance",
-   "components": [
-    "Business Account / Hub"
-   ]
-  },
-  {
    "id": "ionos-cloud@2026-12-15T17:07:43Z",
    "svc": "ionos-cloud",
    "name": "IONOS Cloud (IaaS)",
@@ -6565,5 +6551,5 @@
    "components": []
   }
  ],
- "fingerprint": "0985935cc490f128b33e185a3f90757cacb733aa7e653fac8a781ced82670a64"
+ "fingerprint": "994baff9abf8a9dd2318c59c9f4f72e369e6f3ed655ae967eea065f584029b05"
 }
