@@ -81,22 +81,71 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-23T09:08:16Z",
+ "generated_at": "2026-12-23T09:38:11Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
-  "alerts_total": 87,
-  "alerts_critical_24h": 2,
-  "alerts_critical_7d": 5,
+  "alerts_total": 99,
+  "alerts_critical_24h": 5,
+  "alerts_critical_7d": 15,
   "kev_7d": 15,
   "services_down": 4,
-  "services_degraded": 5,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:00a9e5c704cc9135",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Dynamo de NVIDIA",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-dynamo-de-nvidia",
+   "published": "2026-12-23T09:17:18Z",
+   "severity": "critical",
+   "summary": "Afecta a: NVIDIA Dynamo para Linux, según la tabla de actualizaciones del fabricante: CVE-2026-67470 (ModelExpress): versiones hasta la 1.5.0, incluida. CVE-2026-47474 : versiones hasta la 1.6.1, incluida. Las otras 11 vulnerabilidades, incluida CVE-2026-67467 : versiones hasta la 1.5.9, incluida. — dataisland y Faisal Thameesh han informado sobre la vulnerabilidad crítica de NVIDIA Dynamo. En to…",
+   "cves": [
+    "CVE-2026-47474",
+    "CVE-2026-67467",
+    "CVE-2026-67470"
+   ],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:b895a08fbb1f7123",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Condición de carrera en Grafana",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/condicion-de-carrera-en-grafana",
+   "published": "2026-12-23T09:11:06Z",
+   "severity": "critical",
+   "summary": "Afecta a: Grafana OSS y Grafana Enterprise con la función sqlExpressions habilitada: Ramas 12.1, 12.2 y 12.3: el registro CVE identifica las versiones 12.1.10, 12.2.8 y 12.3.6, respectivamente. Ramas 12.4 y 13.0: revisar las instalaciones sin la corrección, en particular las versiones 12.4.2 y 13.0.0 citadas en el registro CVE. Ramas 13.1 a 13.4: revisar las versiones anteriores a las correccione…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:45799dcbb1ba7975",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Gestión incorrecta de mayúsculas y minúsculas en Ops Manager de MongoDB",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/gestion-incorrecta-de-mayusculas-y-minusculas-en-ops-manager-de-mongodb",
+   "published": "2026-12-23T09:03:52Z",
+   "severity": "critical",
+   "summary": "Afecta a: MongoDB Ops Manager con registro libre de usuarios, habilitado de forma predeterminada: Rama 8.0: versiones de la 8.0.0 a la 8.0.29, ambas incluidas. Rama 9.0: versiones de la 9.0.0 a la 9.0.3, ambas incluidas. — MongoDB ha publicado 1 vulnerabilidad de severidad crítica en el restablecimiento de contraseñas de Ops Manager. Si el registro libre de usuarios está habilitado, un atacante r…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "psirt-paloalto:365366c8461e7f6a",
    "source_id": "psirt-paloalto",
@@ -133,6 +182,38 @@
     "Palo Alto"
    ],
    "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:70ac90955383d40d",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en el paquete PHP de Synology",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-paquete-php-de-synology",
+   "published": "2026-12-22T09:08:57Z",
+   "severity": "critical",
+   "summary": "Afecta a: Paquetes PHP afectados en sistemas Synology: PHP 8.2 en DSM 7.2 o posterior: versiones anteriores a la 8.2.37-0173. PHP 8.2 en DSM Enterprise 1.0 o posterior: versiones anteriores a la 8.2.37-0136. PHP 8.3: versiones anteriores a la 8.3.38-0053. PHP 8.4: versiones anteriores a la 8.4.29-0053. Glacier Backup, Hyper Backup y Mail Station no están afectados. — KentarouTakeda, Kangjun Heo y…",
+   "cves": [],
+   "tags": [
+    "Synology"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:6984080b971714f1",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Invalidación incorrecta de sesión en Nexus Repository 3 de Sonatype",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-sonatype",
+   "published": "2026-12-22T08:58:26Z",
+   "severity": "critical",
+   "summary": "Afecta a: Nexus Repository 3 Community Edition (CE) y Pro: versiones desde la 3.0.0 hasta la 3.98.x, ambas incluidas. Para que el fallo sea explotable, debe estar habilitada la autenticación mediante tokens de portador para el formato de paquete afectado. La vulnerabilidad afecta a las cuentas locales. El usuario anónimo no dispone de estos tokens . — Jiawei Guo ha informado sobre 1 vulnerabilida…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -192,6 +273,93 @@
     "nginx"
    ],
    "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:fb3521b5f5236f53",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de HPE",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-6",
+   "published": "2026-12-21T09:13:46Z",
+   "severity": "critical",
+   "summary": "Afecta a: HPE Integrated Lights-Out: iLO 5 para servidores HPE Gen10: versiones anteriores a la 3.23. iLO 6: versiones anteriores a la 1.80. iLO 7: versiones anteriores a la 1.27. Para CVE-2026-155706 , la ficha publicada por HPE identifica los intervalos 1.35 a 3.22 de iLO 5, 1.10 a 1.79 de iLO 6 y 1.19.00 a 1.25.02 de iLO 7, con ambos extremos incluidos. HPE Cray EX con una versión de HFP anter…",
+   "cves": [
+    "CVE-2026-155706"
+   ],
+   "tags": [
+    "Hardware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:4adf5abd6cfdf28f",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Uso de una semilla predecible en productos de ConnectWise",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/uso-de-una-semilla-predecible-en-productos-de-connectwise",
+   "published": "2026-12-21T09:07:17Z",
+   "severity": "critical",
+   "summary": "Afecta a: Agentes de R1Soft Server Backup Manager y Continuity Backup: Linux Server Backup Agent: versiones anteriores a la 6.18.8.275. Windows Server Backup Agent: versiones anteriores a la 6.18.8.274. — ConnectWise ha publicado 1 vulnerabilidad de severidad crítica en la autenticación de los agentes de R1Soft Server Backup y Continuity Backup. Un atacante remoto sin autenticar podría suplantar…",
+   "cves": [],
+   "tags": [
+    "Microsoft",
+    "ScreenConnect",
+    "Windows Server"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:ba5f6ab15ad4e046",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign",
+   "published": "2026-12-18T09:39:31Z",
+   "severity": "critical",
+   "summary": "Afecta a: Instalaciones que utilizan un proveedor de identidad externo como intermediario de autenticación. Keycloak 26.8.2. Las notas del proyecto no delimitan el intervalo completo de versiones afectadas. Red Hat build of Keycloak 26.4 y 26.6, sin la actualización de seguridad correspondiente. Red Hat Single Sign-On 7.6, sin el parche de seguridad. — Eldar Zeynalli, de GMO Flatt Security, y Gok…",
+   "cves": [],
+   "tags": [
+    "Red Hat"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:29f42049ef58f149",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "[Actualización 23/12/2026] Múltiples vulnerabilidades en productos de Broadcom",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/https%3A//www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
+   "published": "2026-12-18T09:34:07Z",
+   "severity": "critical",
+   "summary": "Afecta a: VMSA-2026-0012: VMware ESX 8.0 y VMware vCenter 8.0. VMware Workstation y VMware Fusion 26H1 y 26H1u1. VMware Remote Console 13.x sin corregir. VMware Cloud Foundation y VMware vSphere Foundation 9.0.x.x y 9.1.x.x, componentes ESX y vCenter. VMware Cloud Foundation 5.x con esos componentes. VMware Telco Cloud Platform 5.0.x y 5.1.x con ESX. Con vCenter, VMware Telco Cloud Platform 3.0,…",
+   "cves": [],
+   "tags": [
+    "VMware"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-cert:0c17c324a5ff459b",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en Samba",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-samba",
+   "published": "2026-12-18T09:24:46Z",
+   "severity": "critical",
+   "summary": "Afecta a: Samba 4.25.x anterior a 4.25.4, 4.24.x anterior a 4.24.11 y 4.23.x anterior a 4.23.15. Las ramas antiguas también pueden estar afectadas. El alcance de los fallos críticos depende del servicio habilitado. Servicio RPC svcctl desde Samba 3.4.0, en versiones sin corregir. Servidor LDAP de los controladores de dominio de Active Directory desde Samba 4.0.0, en versiones sin corregir. — Mila…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
    "kev": false,
    "ransomware": false
   },
@@ -1069,6 +1237,25 @@
    "ransomware": false
   },
   {
+   "id": "incibe-empresas:6149474b75774811",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Ejecución remota de código en productos de TeamViewer",
+   "url": "https://www.incibe.es/empresas/avisos/ejecucion-remota-de-codigo-en-productos-de-teamviewer",
+   "published": "2026-12-09T10:11:44Z",
+   "severity": "critical",
+   "summary": "Afecta a: Clientes de TeamViewer Remote, Tensor y ONE anteriores a la versión corregida de cada rama. TeamViewer DEX, Frontline y Engage no están afectados. Ordenadores. Full Client, Host y QuickSupport en Windows, macOS y Linux, Portable en Windows y cliente para Windows ARM, anteriores a 15.84.7 en la rama actual. Móviles. QuickSupport anterior a 15.84.325 en Android o 15.84.419 en iOS. Host an…",
+   "cves": [],
+   "tags": [
+    "Android",
+    "Apple",
+    "TeamViewer"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "psirt-fortinet:6ab77489b873deda",
    "source_id": "psirt-fortinet",
    "source": "Fortinet PSIRT",
@@ -1331,6 +1518,21 @@
    ],
    "pyme": true,
    "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:2cd7d16c48b13774",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Inyección de objetos PHP en Joomla",
+   "url": "https://www.incibe.es/empresas/avisos/inyeccion-de-objetos-php-en-joomla",
+   "published": "2026-12-02T08:32:44Z",
+   "severity": "critical",
+   "summary": "Afecta a: Joomla CMS desde 1.5.0 hasta 5.4.11 y 6.0.0 hasta 6.2.1, estas incluidas. — Nicolas Markitanis (R3D) ha informado sobre 1 vulnerabilidad de severidad crítica. Si la web utiliza la caché de archivos, un atacante con privilegios elevados podría conseguir que el servidor ejecutase instrucciones no autorizadas. Esto podría permitirle modificar la web de la empresa o acceder a información. I…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
    "ransomware": false
   },
   {
@@ -2795,7 +2997,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 544,
+   "latency_ms": 424,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -2807,7 +3009,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 904,
+   "latency_ms": 719,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +3021,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 376,
+   "latency_ms": 283,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2829,12 +3031,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-23T09:08:16Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 687,
+   "since": "2026-12-23T09:37:38Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "clave",
@@ -2843,7 +3045,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 147,
+   "latency_ms": 70,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2855,7 +3057,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 604,
+   "latency_ms": 132,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2867,7 +3069,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 267,
+   "latency_ms": 220,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2879,7 +3081,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 447,
+   "latency_ms": 371,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2891,7 +3093,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1098,
+   "latency_ms": 962,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2903,7 +3105,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 672,
+   "latency_ms": 550,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -2918,19 +3120,19 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 93
+   "fails": 94
   },
   {
    "id": "redsys",
    "name": "Redsys · TPV virtual (SIS)",
    "group": "Pagos",
    "url": "https://sis.redsys.es/sis/realizarPago",
-   "status": "degraded",
-   "http_code": 500,
-   "latency_ms": 1035,
-   "since": "2026-12-23T09:07:49Z",
-   "detail": "HTTP 500 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 354,
+   "since": "2026-12-23T09:37:38Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "m365-login",
@@ -2939,7 +3141,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 191,
+   "latency_ms": 148,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2951,7 +3153,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 107,
+   "latency_ms": 87,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2963,7 +3165,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 70,
+   "latency_ms": 58,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2975,7 +3177,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 22,
+   "latency_ms": 26,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2987,7 +3189,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 183,
+   "latency_ms": 122,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -2999,7 +3201,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 554,
+   "latency_ms": 470,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3011,7 +3213,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 826,
+   "latency_ms": 756,
    "since": "2026-12-23T08:35:18Z",
    "detail": "",
    "fails": 0
@@ -3023,7 +3225,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 655,
+   "latency_ms": 240,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3035,7 +3237,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 650,
+   "latency_ms": 427,
    "since": "2026-12-23T09:07:44Z",
    "detail": "",
    "fails": 0
@@ -3047,7 +3249,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1534,
+   "latency_ms": 809,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3478,7 +3680,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-23T09:08:16Z",
-   "end": null,
+   "end": "2026-12-23T09:38:11Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3490,7 +3692,7 @@
    "group": "Pagos",
    "status": "degraded",
    "start": "2026-12-23T09:08:16Z",
-   "end": null,
+   "end": "2026-12-23T09:38:11Z",
    "detail": "HTTP 500 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -6366,5 +6568,5 @@
    "components": []
   }
  ],
- "fingerprint": "e05383e75e7e4640cc0768824a7188d11f232c13536a8625fb8ae19f11bf6f50"
+ "fingerprint": "591dd9bc7e51d5d7de795b827576199b6971d6deb6ef66991b4d0765c666aecc"
 }
