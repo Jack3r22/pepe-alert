@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-23T06:38:19Z",
+ "generated_at": "2026-12-23T07:08:15Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,31 +91,12 @@
   "alerts_critical_7d": 14,
   "kev_7d": 15,
   "services_down": 4,
-  "services_degraded": 4,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
  },
  "alerts": [
-  {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
   {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
@@ -128,6 +109,25 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -2287,23 +2287,6 @@
    ]
   },
   {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": "https://www.arsys-status.es",
-   "status": "maintenance",
-   "description": "Service Under Maintenance",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Mantenimiento programado: migración de MySQL 8 a MariaDB 12.3",
-     "status": "in_progress",
-     "impact": "maintenance",
-     "url": "https://stspg.io/pjtkcdzb9td5"
-    }
-   ]
-  },
-  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2332,6 +2315,16 @@
      "detail": "1 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": "https://www.arsys-status.es",
+   "status": "operational",
+   "description": "All Systems Operational",
+   "components": [],
    "incidents": []
   },
   {
@@ -3020,7 +3013,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 602,
+   "latency_ms": 547,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3032,7 +3025,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1000,
+   "latency_ms": 904,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3044,7 +3037,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1150,
+   "latency_ms": 454,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3056,7 +3049,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 626,
+   "latency_ms": 904,
    "since": "2026-12-23T04:37:39Z",
    "detail": "",
    "fails": 0
@@ -3068,7 +3061,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 179,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3080,7 +3073,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 644,
+   "latency_ms": 631,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3092,7 +3085,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 357,
+   "latency_ms": 337,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3104,7 +3097,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 531,
+   "latency_ms": 587,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3116,7 +3109,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1219,
+   "latency_ms": 1081,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3128,7 +3121,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 478,
+   "latency_ms": 688,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3143,7 +3136,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 87
+   "fails": 88
   },
   {
    "id": "redsys",
@@ -3152,7 +3145,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 443,
+   "latency_ms": 576,
    "since": "2026-12-22T19:07:42Z",
    "detail": "",
    "fails": 0
@@ -3164,7 +3157,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 178,
+   "latency_ms": 133,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3176,7 +3169,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 113,
+   "latency_ms": 55,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3188,7 +3181,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 108,
+   "latency_ms": 76,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3200,7 +3193,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 61,
+   "latency_ms": 46,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3212,7 +3205,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 220,
+   "latency_ms": 143,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3224,7 +3217,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 654,
+   "latency_ms": 541,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3236,7 +3229,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1093,
+   "latency_ms": 1011,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3248,7 +3241,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 631,
+   "latency_ms": 802,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3260,7 +3253,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 650,
+   "latency_ms": 571,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3272,7 +3265,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1321,
+   "latency_ms": 1342,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -6518,7 +6511,7 @@
    "group": "VPS, hosting y servidores",
    "status": "partial_outage",
    "start": "2026-11-30T10:37:52Z",
-   "end": null,
+   "end": "2026-12-23T07:08:15Z",
    "detail": "Detenida la creación de servidores VPS y Servidores Cloud en Cloud Datacenter",
    "components": []
   },
@@ -6554,5 +6547,5 @@
    "components": []
   }
  ],
- "fingerprint": "771160eeb42e6e4f2993806692de745c838f78982b9808d19bd5307b13c54f9c"
+ "fingerprint": "dee0df92d640d1366843620a78ffc8ec1d44d64b472a2c3956020ce3a3c9efe5"
 }
