@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-23T02:09:11Z",
+ "generated_at": "2026-12-23T02:38:14Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -2265,6 +2265,16 @@
    ]
   },
   {
+   "id": "factoriadigital",
+   "name": "Factoría Digital",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "linode",
    "name": "Akamai Cloud (Linode)",
    "group": "VPS, hosting y servidores",
@@ -2327,37 +2337,6 @@
      "name": "Manage2 / SSO",
      "status": "operational",
      "detail": "2 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
-   "id": "factoriadigital",
-   "name": "Factoría Digital",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.factoriadigital.com/status/sistemas",
-   "status": "operational",
-   "description": "Todos los monitores operativos",
-   "components": [
-    {
-     "name": "Nodos Hosting Compartido",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "Nodos Hosting Elásticos",
-     "status": "operational",
-     "detail": "2 componente(s) operativo(s)"
-    },
-    {
-     "name": "Nodos VPS",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "Servidores DNS",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
     }
    ],
    "incidents": []
@@ -2981,7 +2960,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 693,
+   "latency_ms": 406,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -2993,7 +2972,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 977,
+   "latency_ms": 661,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3005,7 +2984,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 368,
+   "latency_ms": 548,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3017,7 +2996,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1116,
+   "latency_ms": 461,
    "since": "2026-12-22T19:07:41Z",
    "detail": "",
    "fails": 0
@@ -3029,7 +3008,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 144,
+   "latency_ms": 105,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3041,7 +3020,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 795,
+   "latency_ms": 287,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3053,7 +3032,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 389,
+   "latency_ms": 216,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3065,7 +3044,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 552,
+   "latency_ms": 432,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3077,7 +3056,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1323,
+   "latency_ms": 835,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3089,7 +3068,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 902,
+   "latency_ms": 399,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3104,7 +3083,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 78
+   "fails": 79
   },
   {
    "id": "redsys",
@@ -3113,7 +3092,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 342,
+   "latency_ms": 327,
    "since": "2026-12-22T19:07:42Z",
    "detail": "",
    "fails": 0
@@ -3125,7 +3104,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 656,
+   "latency_ms": 482,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3137,7 +3116,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 104,
+   "latency_ms": 69,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3149,7 +3128,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 125,
+   "latency_ms": 63,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3161,7 +3140,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 32,
+   "latency_ms": 74,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3173,7 +3152,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 112,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3185,7 +3164,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 751,
+   "latency_ms": 552,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3197,7 +3176,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1009,
+   "latency_ms": 705,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3209,7 +3188,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 375,
+   "latency_ms": 562,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3221,7 +3200,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 855,
+   "latency_ms": 462,
    "since": "2026-12-22T22:07:41Z",
    "detail": "",
    "fails": 0
@@ -3233,7 +3212,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1301,
+   "latency_ms": 1297,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3612,11 +3591,11 @@
   {
    "id": "factoriadigital",
    "name": "Estado Factoría Digital",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='status.factoriadigital.com', port=443): Max retries exceeded with url: /api/status-page/sistemas (Caused by ConnectTimeoutError(<HTTPS",
+   "fails": 1,
+   "failing_since": "2026-12-23T02:38:14Z",
+   "transient": true
   },
   {
    "id": "raiola",
@@ -6587,5 +6566,5 @@
    "components": []
   }
  ],
- "fingerprint": "5d82272a3536d78e914218128a162e7808b864554de3dda1ba22cee117ab4107"
+ "fingerprint": "9e9246536229a38c9331c9ccda99041cc96df1b65be0b4e363804c25c5306984"
 }
