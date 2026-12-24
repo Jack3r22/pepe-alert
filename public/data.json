@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-24T04:38:48Z",
+ "generated_at": "2026-12-24T05:08:18Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 14,
   "kev_7d": 16,
   "services_down": 3,
-  "services_degraded": 3,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -2291,6 +2291,42 @@
    ]
   },
   {
+   "id": "hostinger",
+   "name": "Hostinger",
+   "group": "VPS, hosting y servidores",
+   "url": "https://statuspage.hostinger.com",
+   "status": "degraded",
+   "description": "Afectado: Correo",
+   "components": [
+    {
+     "name": "Hosting compartido (UE)",
+     "status": "operational",
+     "detail": "6 componente(s) operativo(s)"
+    },
+    {
+     "name": "Cloud Hosting (UE)",
+     "status": "operational",
+     "detail": "6 componente(s) operativo(s)"
+    },
+    {
+     "name": "VPS",
+     "status": "operational",
+     "detail": "1 componente(s) operativo(s)"
+    },
+    {
+     "name": "Correo",
+     "status": "degraded",
+     "detail": "1 de 9 componente(s) con incidencias"
+    },
+    {
+     "name": "hPanel y área de cliente",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
    "id": "upcloud",
    "name": "UpCloud",
    "group": "VPS, hosting y servidores",
@@ -2449,42 +2485,6 @@
    "status": "operational",
    "description": "Sin incidencias abiertas",
    "components": [],
-   "incidents": []
-  },
-  {
-   "id": "hostinger",
-   "name": "Hostinger",
-   "group": "VPS, hosting y servidores",
-   "url": "https://statuspage.hostinger.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "Hosting compartido (UE)",
-     "status": "operational",
-     "detail": "6 componente(s) operativo(s)"
-    },
-    {
-     "name": "Cloud Hosting (UE)",
-     "status": "operational",
-     "detail": "6 componente(s) operativo(s)"
-    },
-    {
-     "name": "VPS",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "Correo",
-     "status": "operational",
-     "detail": "9 componente(s) operativo(s)"
-    },
-    {
-     "name": "hPanel y área de cliente",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
    "incidents": []
   },
   {
@@ -3021,7 +3021,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 617,
+   "latency_ms": 648,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3033,7 +3033,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1007,
+   "latency_ms": 1016,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3045,7 +3045,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 716,
+   "latency_ms": 479,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3057,7 +3057,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 649,
+   "latency_ms": 1044,
    "since": "2026-12-23T20:07:42Z",
    "detail": "",
    "fails": 0
@@ -3069,7 +3069,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 509,
+   "latency_ms": 80,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3081,7 +3081,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 636,
+   "latency_ms": 831,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3093,7 +3093,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 322,
+   "latency_ms": 431,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3105,7 +3105,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 555,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3117,7 +3117,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1253,
+   "latency_ms": 1307,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3129,7 +3129,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 935,
+   "latency_ms": 918,
    "since": "2026-12-23T19:37:42Z",
    "detail": "",
    "fails": 0
@@ -3144,7 +3144,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 135
+   "fails": 136
   },
   {
    "id": "redsys",
@@ -3153,7 +3153,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 931,
+   "latency_ms": 267,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3165,7 +3165,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 451,
+   "latency_ms": 485,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3177,7 +3177,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 156,
+   "latency_ms": 192,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3189,7 +3189,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 105,
+   "latency_ms": 144,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3201,7 +3201,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 49,
+   "latency_ms": 83,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3213,7 +3213,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 236,
+   "latency_ms": 107,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3225,7 +3225,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 946,
+   "latency_ms": 702,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3237,7 +3237,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1089,
+   "latency_ms": 1014,
    "since": "2026-12-23T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -3249,7 +3249,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 931,
+   "latency_ms": 401,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3261,7 +3261,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 803,
+   "latency_ms": 822,
    "since": "2026-12-23T19:37:42Z",
    "detail": "",
    "fails": 0
@@ -3273,7 +3273,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1661,
+   "latency_ms": 1587,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3696,6 +3696,20 @@
   }
  ],
  "history": [
+  {
+   "id": "hostinger@2026-12-24T05:08:18Z",
+   "svc": "hostinger",
+   "name": "Hostinger",
+   "kind": "cloud",
+   "group": "VPS, hosting y servidores",
+   "status": "degraded",
+   "start": "2026-12-24T05:08:18Z",
+   "end": null,
+   "detail": "Afectado: Correo",
+   "components": [
+    "Correo"
+   ]
+  },
   {
    "id": "sepe@2026-12-23T19:38:14Z",
    "svc": "sepe",
@@ -6397,5 +6411,5 @@
    "components": []
   }
  ],
- "fingerprint": "b66a9b93f59061ee97e51314220436e335ae26828205ce3a3bee5ecf0125e721"
+ "fingerprint": "02541a8905ae023900bbf305af4b0804a309fdd218129da941ecc8296d08617c"
 }
