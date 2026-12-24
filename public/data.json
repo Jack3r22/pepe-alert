@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-24T10:38:32Z",
+ "generated_at": "2026-12-24T11:09:16Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,7 +90,7 @@
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 14,
   "kev_7d": 16,
-  "services_down": 6,
+  "services_down": 3,
   "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
@@ -147,6 +147,25 @@
    "ransomware": false
   },
   {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -158,25 +177,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -2163,7 +2163,7 @@
     {
      "name": "Hosting web",
      "status": "partial_outage",
-     "detail": "23 de 41 componente(s) con incidencias"
+     "detail": "22 de 41 componente(s) con incidencias"
     },
     {
      "name": "Correo",
@@ -2198,12 +2198,6 @@
    ],
    "incidents": [
     {
-     "title": "[GRA][Web Hosting] - Cluster110 incident notification",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/8fk7z2x0f0m0"
-    },
-    {
      "title": "[Global][Web Hosting] - All Clusters incident notification",
      "status": "identified",
      "impact": "partial_outage",
@@ -2232,6 +2226,12 @@
      "status": "monitoring",
      "impact": "partial_outage",
      "url": "https://stspg.io/rsvdtvn9sw29"
+    },
+    {
+     "title": "[GRA][Web Hosting] - Cluster129/Filerz956 incident notification",
+     "status": "monitoring",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/gzkmr9hlf09t"
     }
    ]
   },
@@ -2241,12 +2241,12 @@
    "group": "VPS, hosting y servidores",
    "url": "https://status.scaleway.com",
    "status": "partial_outage",
-   "description": "Afectado: Ámsterdam (nl-ams), Dedibox",
+   "description": "Afectado: Instancias, Ámsterdam (nl-ams), Dedibox",
    "components": [
     {
      "name": "Instancias",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 1 componente(s) con incidencias"
     },
     {
      "name": "París (fr-par)",
@@ -2270,6 +2270,12 @@
     }
    ],
    "incidents": [
+    {
+     "title": "[fr-par-1] Network event affected multiple products",
+     "status": "investigating",
+     "impact": "degraded",
+     "url": "https://stspg.io/32qgyvx3fygy"
+    },
     {
      "title": "[Network infrastructure] - DC3 - Room 46 - Rack B5 - Public switch unavailable",
      "status": "investigating",
@@ -3020,7 +3026,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 813,
+   "latency_ms": 637,
    "since": "2026-12-21T15:37:44Z",
    "detail": "",
    "fails": 0
@@ -3032,7 +3038,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1397,
+   "latency_ms": 1135,
    "since": "2026-12-21T15:37:45Z",
    "detail": "",
    "fails": 0
@@ -3044,7 +3050,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 142,
+   "latency_ms": 410,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -3056,7 +3062,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 767,
+   "latency_ms": 992,
    "since": "2026-12-23T20:07:42Z",
    "detail": "",
    "fails": 0
@@ -3068,7 +3074,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 47,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -3080,7 +3086,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 820,
+   "latency_ms": 276,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3092,7 +3098,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 395,
+   "latency_ms": 422,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3104,7 +3110,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 615,
+   "latency_ms": 539,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3116,7 +3122,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1557,
+   "latency_ms": 1380,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3126,12 +3132,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "major_outage",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-24T10:38:31Z",
-   "detail": "Timeout (> 15 s)",
-   "fails": 2
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 878,
+   "since": "2026-12-24T11:07:41Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "dgt",
@@ -3143,7 +3149,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 148
+   "fails": 149
   },
   {
    "id": "redsys",
@@ -3152,7 +3158,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 785,
+   "latency_ms": 257,
    "since": "2026-12-23T09:37:38Z",
    "detail": "",
    "fails": 0
@@ -3164,7 +3170,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 485,
+   "latency_ms": 431,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3176,7 +3182,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 260,
+   "latency_ms": 70,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3188,7 +3194,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 457,
+   "latency_ms": 55,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3200,7 +3206,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 198,
+   "latency_ms": 42,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3212,7 +3218,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 259,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3224,7 +3230,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 821,
+   "latency_ms": 732,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3234,12 +3240,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "major_outage",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-24T10:38:32Z",
-   "detail": "Timeout (> 15 s)",
-   "fails": 2
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 962,
+   "since": "2026-12-24T11:07:42Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "ovh-manager",
@@ -3248,7 +3254,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 663,
+   "latency_ms": 487,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3258,12 +3264,12 @@
    "name": "Arsys · Web",
    "group": "Hosting",
    "url": "https://www.arsys.es/",
-   "status": "major_outage",
-   "http_code": 503,
-   "latency_ms": 614,
-   "since": "2026-12-24T10:38:03Z",
-   "detail": "HTTP 503",
-   "fails": 2
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 704,
+   "since": "2026-12-24T11:07:41Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "acens-web",
@@ -3272,7 +3278,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1590,
+   "latency_ms": 1336,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3282,11 +3288,11 @@
   {
    "id": "incibe-cert",
    "name": "INCIBE-CERT · Avisos técnicos",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 1,
+   "failing_since": "2026-12-24T11:09:16Z",
+   "transient": true
   },
   {
    "id": "incibe-empresas",
@@ -3703,7 +3709,7 @@
    "group": "Administración",
    "status": "major_outage",
    "start": "2026-12-24T10:09:52Z",
-   "end": null,
+   "end": "2026-12-24T11:09:16Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3715,7 +3721,7 @@
    "group": "Hosting",
    "status": "major_outage",
    "start": "2026-12-24T10:09:52Z",
-   "end": null,
+   "end": "2026-12-24T11:09:16Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3727,7 +3733,7 @@
    "group": "Hosting",
    "status": "major_outage",
    "start": "2026-12-24T10:09:52Z",
-   "end": null,
+   "end": "2026-12-24T11:09:16Z",
    "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -6338,6 +6344,7 @@
    "detail": "[DC2] Public switch down in room S101, rack K31",
    "components": [
     "Dedibox",
+    "Instancias",
     "París (fr-par)",
     "Ámsterdam (nl-ams)"
    ]
@@ -6398,5 +6405,5 @@
    "components": []
   }
  ],
- "fingerprint": "a34550c4c7dd385f50c5854e202be1cc311d3e0bb4bcb9d4d675f8268f0693df"
+ "fingerprint": "2acc8afc49e438ceebcdfdfd39236b3d17c7bf18c9553ba4199de644c8101e7b"
 }
