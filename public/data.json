@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-26T20:38:13Z",
+ "generated_at": "2026-12-26T21:09:22Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 11,
   "kev_7d": 6,
   "services_down": 3,
-  "services_degraded": 3,
+  "services_degraded": 2,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -147,25 +147,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -177,6 +158,25 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -2067,23 +2067,6 @@
    ]
   },
   {
-   "id": "hetzner",
-   "name": "Hetzner",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.hetzner.com",
-   "status": "degraded",
-   "description": "1 incidencia(s) abierta(s)",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Object Storage in location fsn1 partially degraded",
-     "status": "act. 26/12 04:50",
-     "impact": "degraded",
-     "url": "https://status.hetzner.com/incident/e39dc550-91f2-4916-8ff8-0ced95d87287"
-    }
-   ]
-  },
-  {
    "id": "upcloud",
    "name": "UpCloud",
    "group": "VPS, hosting y servidores",
@@ -2232,6 +2215,16 @@
      "detail": "4 componente(s) operativo(s)"
     }
    ],
+   "incidents": []
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "group": "VPS, hosting y servidores",
+   "url": "https://status.hetzner.com",
+   "status": "operational",
+   "description": "Sin incidencias abiertas",
+   "components": [],
    "incidents": []
   },
   {
@@ -2797,7 +2790,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 449,
+   "latency_ms": 564,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2809,7 +2802,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 644,
+   "latency_ms": 904,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2821,7 +2814,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 586,
+   "latency_ms": 1124,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2833,7 +2826,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 507,
+   "latency_ms": 574,
    "since": "2026-12-26T17:37:42Z",
    "detail": "",
    "fails": 0
@@ -2845,7 +2838,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 60,
+   "latency_ms": 195,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2857,7 +2850,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 282,
+   "latency_ms": 589,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2869,7 +2862,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 263,
+   "latency_ms": 503,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2881,7 +2874,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 426,
+   "latency_ms": 525,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2893,7 +2886,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 955,
+   "latency_ms": 1472,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2905,7 +2898,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 582,
+   "latency_ms": 672,
    "since": "2026-12-26T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -2920,7 +2913,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 274
+   "fails": 275
   },
   {
    "id": "redsys",
@@ -2929,7 +2922,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 235,
+   "latency_ms": 302,
    "since": "2026-12-25T00:07:41Z",
    "detail": "",
    "fails": 0
@@ -2941,7 +2934,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 385,
+   "latency_ms": 189,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2953,7 +2946,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 239,
+   "latency_ms": 47,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2965,7 +2958,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 338,
+   "latency_ms": 58,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2977,7 +2970,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 238,
+   "latency_ms": 59,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2989,7 +2982,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 75,
+   "latency_ms": 158,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3001,7 +2994,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 516,
+   "latency_ms": 526,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3013,7 +3006,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 851,
+   "latency_ms": 875,
    "since": "2026-12-26T19:37:44Z",
    "detail": "",
    "fails": 0
@@ -3025,7 +3018,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 356,
+   "latency_ms": 518,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3037,7 +3030,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 496,
+   "latency_ms": 624,
    "since": "2026-12-26T20:37:41Z",
    "detail": "",
    "fails": 0
@@ -3049,7 +3042,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1236,
+   "latency_ms": 1196,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3068,11 +3061,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /empresas/avisos/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
+   "fails": 1,
+   "failing_since": "2026-12-26T21:09:22Z",
+   "transient": true
   },
   {
    "id": "psirt-fortinet",
@@ -3696,7 +3689,7 @@
    "group": "VPS, hosting y servidores",
    "status": "degraded",
    "start": "2026-12-26T04:08:14Z",
-   "end": null,
+   "end": "2026-12-26T21:09:22Z",
    "detail": "Object Storage in location fsn1 partially degraded",
    "components": []
   },
@@ -6043,42 +6036,6 @@
    "components": []
   },
   {
-   "id": "sepe@2026-12-19T20:38:22Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-19T20:38:22Z",
-   "end": "2026-12-19T21:07:46Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "dinahosting-panel@2026-12-19T20:38:22Z",
-   "svc": "dinahosting-panel",
-   "name": "Dinahosting · Panel",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-19T20:38:22Z",
-   "end": "2026-12-19T21:07:46Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "arsys-web@2026-12-19T20:38:22Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-19T20:38:22Z",
-   "end": "2026-12-19T21:07:46Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "docker@2026-12-19T11:38:31Z",
    "svc": "docker",
    "name": "Docker Hub",
@@ -6180,5 +6137,5 @@
    "components": []
   }
  ],
- "fingerprint": "eae67d2c47d48c07fa8e2412b107f2f91d0133275625de0ae848a1ff3f16f40e"
+ "fingerprint": "04252bb1287bc2e6dc7c33da452881c43899e94a85671ca12cce09096c7db352"
 }
