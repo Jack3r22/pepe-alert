@@ -81,12 +81,12 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-26T23:38:16Z",
+ "generated_at": "2026-12-27T00:09:31Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
-  "alerts_total": 89,
+  "alerts_total": 85,
   "alerts_critical_24h": 0,
   "alerts_critical_7d": 11,
   "kev_7d": 6,
@@ -1706,82 +1706,6 @@
    "pyme": false,
    "kev": true,
    "ransomware": false
-  },
-  {
-   "id": "psirt-sophos:ec6b4f016432b423",
-   "source_id": "psirt-sophos",
-   "source": "Sophos · Avisos de seguridad",
-   "title": "Advisory: OpenJDK Base64 Vulnerability - Java4Shell (CVE-2026-114938)",
-   "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261118-java4shell",
-   "published": "2026-11-27T00:00:00Z",
-   "severity": "high",
-   "summary": "Severity: High CVE: CVE-2026-114938 First Published: Wed, 18 Nov 2026 09:40:00 GMT Updated: Fri, 27 Nov 2026 00:00:00 GMT Publication ID: sophos-sa-20261118-java4shell Article Version: 6",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "tags": [
-    "Sophos"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-120705",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-   "published": "2026-11-27T00:00:00Z",
-   "severity": "high",
-   "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE…",
-   "cves": [
-    "CVE-2026-120705"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-129243",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-   "published": "2026-11-27T00:00:00Z",
-   "severity": "high",
-   "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code exe…",
-   "cves": [
-    "CVE-2026-129243"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
-  },
-  {
-   "id": "cisa-kev:CVE-2026-136716",
-   "source_id": "cisa-kev",
-   "source": "CISA KEV · Explotadas activamente",
-   "title": "Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-   "published": "2026-11-27T00:00:00Z",
-   "severity": "high",
-   "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Priorit…",
-   "cves": [
-    "CVE-2026-136716"
-   ],
-   "tags": [
-    "Explotada"
-   ],
-   "pyme": false,
-   "kev": true,
-   "ransomware": false
   }
  ],
  "cloud": [
@@ -2790,7 +2714,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 670,
+   "latency_ms": 421,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2726,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1096,
+   "latency_ms": 676,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2814,7 +2738,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 2246,
+   "latency_ms": 612,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2826,7 +2750,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 655,
+   "latency_ms": 680,
    "since": "2026-12-26T17:37:42Z",
    "detail": "",
    "fails": 0
@@ -2838,7 +2762,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 55,
+   "latency_ms": 126,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2850,7 +2774,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 395,
+   "latency_ms": 341,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2862,7 +2786,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 380,
+   "latency_ms": 209,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2874,7 +2798,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 519,
+   "latency_ms": 384,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2886,7 +2810,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1269,
+   "latency_ms": 883,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2898,7 +2822,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 699,
+   "latency_ms": 411,
    "since": "2026-12-26T19:37:43Z",
    "detail": "",
    "fails": 0
@@ -2913,7 +2837,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 281
+   "fails": 282
   },
   {
    "id": "redsys",
@@ -2922,7 +2846,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 249,
+   "latency_ms": 576,
    "since": "2026-12-25T00:07:41Z",
    "detail": "",
    "fails": 0
@@ -2934,7 +2858,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 454,
+   "latency_ms": 191,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2946,7 +2870,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 99,
+   "latency_ms": 49,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2958,7 +2882,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 57,
+   "latency_ms": 85,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2970,7 +2894,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 37,
+   "latency_ms": 81,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2982,7 +2906,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 253,
+   "latency_ms": 115,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -2994,7 +2918,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 722,
+   "latency_ms": 465,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3006,7 +2930,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1462,
+   "latency_ms": 698,
    "since": "2026-12-26T19:37:44Z",
    "detail": "",
    "fails": 0
@@ -3018,7 +2942,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 416,
+   "latency_ms": 375,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3030,7 +2954,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 695,
+   "latency_ms": 418,
    "since": "2026-12-26T22:37:39Z",
    "detail": "",
    "fails": 0
@@ -3042,7 +2966,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1329,
+   "latency_ms": 1025,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3061,11 +2985,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 1,
+   "failing_since": "2026-12-27T00:09:31Z",
+   "transient": true
   },
   {
    "id": "psirt-fortinet",
@@ -5928,54 +5852,6 @@
    "components": []
   },
   {
-   "id": "sepe@2026-12-19T23:38:19Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-19T23:38:19Z",
-   "end": "2026-12-19T23:59:07Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "boe@2026-12-19T23:38:19Z",
-   "svc": "boe",
-   "name": "BOE",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-19T23:38:19Z",
-   "end": "2026-12-19T23:59:07Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "dinahosting-panel@2026-12-19T23:38:19Z",
-   "svc": "dinahosting-panel",
-   "name": "Dinahosting · Panel",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-19T23:38:19Z",
-   "end": "2026-12-19T23:59:07Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "arsys-web@2026-12-19T23:38:19Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-19T23:38:19Z",
-   "end": "2026-12-19T23:59:07Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "docker@2026-12-19T11:38:31Z",
    "svc": "docker",
    "name": "Docker Hub",
@@ -6077,5 +5953,5 @@
    "components": []
   }
  ],
- "fingerprint": "72aa69ec9bc9fa91c27c0fb361b14913e6a580ca956b4e145cc9b0997def6298"
+ "fingerprint": "26b50f8ae38265a25b26ed5eb5cb6b383ef44aec36fa092076f5968b85611807"
 }
