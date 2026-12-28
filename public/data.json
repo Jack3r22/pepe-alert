@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-28T14:09:28Z",
+ "generated_at": "2026-12-28T14:38:34Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 10,
   "kev_7d": 6,
   "services_down": 3,
-  "services_degraded": 3,
+  "services_degraded": 4,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -164,25 +164,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -194,6 +175,25 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -1773,8 +1773,8 @@
    "name": "AWS",
    "group": "Nube pública (regiones UE)",
    "url": "https://health.aws.amazon.com/health/status",
-   "status": "operational",
-   "description": "Sin avisos recientes en regiones vigiladas",
+   "status": "degraded",
+   "description": "Avisos recientes en regiones vigiladas",
    "components": [
     {
      "name": "España",
@@ -1793,11 +1793,18 @@
     },
     {
      "name": "Global",
-     "status": "operational",
-     "detail": "Sin incidencias"
+     "status": "degraded",
+     "detail": "1 incidencia(s) abierta(s)"
     }
    ],
-   "incidents": []
+   "incidents": [
+    {
+     "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+     "status": "Global",
+     "impact": "degraded",
+     "url": "https://health.aws.amazon.com/health/status"
+    }
+   ]
   },
   {
    "id": "gcp",
@@ -2362,16 +2369,6 @@
    ]
   },
   {
-   "id": "watchguard",
-   "name": "WatchGuard Cloud (EMEA)",
-   "group": "Perímetro, red y seguridad",
-   "url": null,
-   "status": "unknown",
-   "description": "No se pudo consultar la fuente",
-   "components": [],
-   "incidents": []
-  },
-  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2548,6 +2545,37 @@
    "incidents": []
   },
   {
+   "id": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "group": "Perímetro, red y seguridad",
+   "url": "https://status.watchguard.com",
+   "status": "operational",
+   "description": "Servicios vigilados operativos",
+   "components": [
+    {
+     "name": "WatchGuard Cloud",
+     "status": "operational",
+     "detail": "4 componente(s) operativo(s)"
+    },
+    {
+     "name": "Gestión de Firebox",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    },
+    {
+     "name": "AuthPoint (MFA)",
+     "status": "operational",
+     "detail": "8 componente(s) operativo(s)"
+    },
+    {
+     "name": "Endpoint Security",
+     "status": "operational",
+     "detail": "3 componente(s) operativo(s)"
+    }
+   ],
+   "incidents": []
+  },
+  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2696,7 +2724,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 533,
+   "latency_ms": 562,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2708,7 +2736,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 949,
+   "latency_ms": 899,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2720,7 +2748,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 425,
+   "latency_ms": 360,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2732,7 +2760,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 586,
+   "latency_ms": 841,
    "since": "2026-12-27T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -2744,7 +2772,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 164,
+   "latency_ms": 528,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2756,7 +2784,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 564,
+   "latency_ms": 369,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2768,7 +2796,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 312,
+   "latency_ms": 315,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2780,7 +2808,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 503,
+   "latency_ms": 481,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2792,7 +2820,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1167,
+   "latency_ms": 1112,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2804,7 +2832,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 534,
+   "latency_ms": 520,
    "since": "2026-12-28T10:07:39Z",
    "detail": "",
    "fails": 0
@@ -2819,7 +2847,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 363
+   "fails": 364
   },
   {
    "id": "redsys",
@@ -2828,7 +2856,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 251,
+   "latency_ms": 420,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2840,7 +2868,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 187,
+   "latency_ms": 162,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2852,7 +2880,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 118,
+   "latency_ms": 95,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2864,7 +2892,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 62,
+   "latency_ms": 56,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -2876,7 +2904,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 333,
+   "latency_ms": 47,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2888,7 +2916,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 137,
+   "latency_ms": 152,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -2900,7 +2928,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 554,
+   "latency_ms": 564,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2912,7 +2940,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 861,
+   "latency_ms": 868,
    "since": "2026-12-28T14:07:45Z",
    "detail": "",
    "fails": 0
@@ -2924,7 +2952,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 610,
+   "latency_ms": 625,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2936,7 +2964,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 626,
+   "latency_ms": 565,
    "since": "2026-12-28T14:07:45Z",
    "detail": "",
    "fails": 0
@@ -2948,7 +2976,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1081,
+   "latency_ms": 1522,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3192,11 +3220,11 @@
   {
    "id": "watchguard",
    "name": "Estado WatchGuard Cloud (EMEA)",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='status.watchguard.com', port=443): Read timed out. (read timeout=15)",
-   "fails": 1,
-   "failing_since": "2026-12-28T14:09:28Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "meraki",
@@ -3371,6 +3399,20 @@
   }
  ],
  "history": [
+  {
+   "id": "aws@2026-12-28T14:38:34Z",
+   "svc": "aws",
+   "name": "AWS",
+   "kind": "cloud",
+   "group": "Nube pública (regiones UE)",
+   "status": "degraded",
+   "start": "2026-12-28T14:38:34Z",
+   "end": null,
+   "detail": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+   "components": [
+    "Global"
+   ]
+  },
   {
    "id": "dinahosting-panel@2026-12-28T13:39:02Z",
    "svc": "dinahosting-panel",
@@ -5587,5 +5629,5 @@
    ]
   }
  ],
- "fingerprint": "1abdc42f762c7741c33d2f23d266c548594bc4757a211c944de6bc77237dddc2"
+ "fingerprint": "90425960f12d5728ef32b3c558e16526c67bca27a9d37471dcf487c221dee6f5"
 }
