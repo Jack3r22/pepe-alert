@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-28T19:09:07Z",
+ "generated_at": "2026-12-28T19:38:39Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
-  "alerts_total": 85,
-  "alerts_critical_24h": 1,
-  "alerts_critical_7d": 10,
-  "kev_7d": 6,
+  "alerts_total": 88,
+  "alerts_critical_24h": 2,
+  "alerts_critical_7d": 11,
+  "kev_7d": 9,
   "services_down": 3,
   "services_degraded": 4,
   "services_total": 61,
@@ -112,6 +112,64 @@
    ],
    "pyme": true,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-152654",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "published": "2026-12-28T00:00:00Z",
+   "severity": "critical",
+   "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Acción requeri…",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "tags": [
+    "Explotada",
+    "SonicWall"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-139968",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "published": "2026-12-28T00:00:00Z",
+   "severity": "high",
+   "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Fo…",
+   "cves": [
+    "CVE-2026-139968"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-155261",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "published": "2026-12-28T00:00:00Z",
+   "severity": "high",
+   "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. Acción requerida: Apply miti…",
+   "cves": [
+    "CVE-2026-155261"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -2730,7 +2788,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 696,
+   "latency_ms": 678,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2742,7 +2800,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1157,
+   "latency_ms": 998,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2754,7 +2812,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 883,
+   "latency_ms": 634,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2766,7 +2824,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 687,
+   "latency_ms": 703,
    "since": "2026-12-27T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -2778,7 +2836,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 551,
+   "latency_ms": 122,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2790,7 +2848,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 996,
+   "latency_ms": 405,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2802,7 +2860,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 424,
+   "latency_ms": 392,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2814,7 +2872,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 597,
+   "latency_ms": 593,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2826,7 +2884,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1383,
+   "latency_ms": 1381,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2838,7 +2896,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1066,
+   "latency_ms": 1082,
    "since": "2026-12-28T19:07:43Z",
    "detail": "",
    "fails": 0
@@ -2853,7 +2911,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 374
+   "fails": 375
   },
   {
    "id": "redsys",
@@ -2862,7 +2920,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1131,
+   "latency_ms": 453,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2874,7 +2932,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 346,
+   "latency_ms": 596,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2886,7 +2944,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 210,
+   "latency_ms": 144,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2898,7 +2956,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 155,
+   "latency_ms": 139,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -2910,7 +2968,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 41,
+   "latency_ms": 31,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2922,7 +2980,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 120,
+   "latency_ms": 2354,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -2934,7 +2992,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 687,
+   "latency_ms": 702,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2946,7 +3004,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1018,
+   "latency_ms": 1039,
    "since": "2026-12-28T19:07:44Z",
    "detail": "",
    "fails": 0
@@ -2958,7 +3016,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 460,
+   "latency_ms": 410,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -2970,7 +3028,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 796,
+   "latency_ms": 881,
    "since": "2026-12-28T19:07:44Z",
    "detail": "",
    "fails": 0
@@ -2982,7 +3040,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1336,
+   "latency_ms": 1402,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -5409,30 +5467,6 @@
    "components": []
   },
   {
-   "id": "sepe@2026-12-21T19:21:59Z",
-   "svc": "sepe",
-   "name": "SEPE · Sede",
-   "kind": "check",
-   "group": "Administración",
-   "status": "degraded",
-   "start": "2026-12-21T19:21:59Z",
-   "end": "2026-12-21T19:38:12Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
-   "id": "arsys-web@2026-12-21T19:21:59Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-21T19:21:59Z",
-   "end": "2026-12-21T19:38:12Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "dgt@2026-12-21T14:08:14Z",
    "svc": "dgt",
    "name": "DGT · Sede",
@@ -5549,5 +5583,5 @@
    ]
   }
  ],
- "fingerprint": "0445902c070bae7e7290a3e80c752e628e8cb4b5c17c9b8d17a604d31e81b02c"
+ "fingerprint": "a3e157dc5521dadf74a6d1b9aa6b8c6e0c8bdb918da9122837be36ca2ae87fe5"
 }
