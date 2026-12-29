@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-29T05:09:03Z",
+ "generated_at": "2026-12-29T05:38:29Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,8 +90,8 @@
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 9,
   "kev_7d": 7,
-  "services_down": 5,
-  "services_degraded": 5,
+  "services_down": 6,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 0,
   "sources_total": 46
@@ -222,25 +222,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -252,6 +233,25 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -2769,7 +2769,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 821,
+   "latency_ms": 401,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2781,7 +2781,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1206,
+   "latency_ms": 712,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2793,7 +2793,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 456,
+   "latency_ms": 854,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2803,12 +2803,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "degraded",
-   "http_code": null,
-   "latency_ms": null,
-   "since": "2026-12-29T05:08:32Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "status": "operational",
+   "http_code": 200,
+   "latency_ms": 439,
+   "since": "2026-12-29T05:37:56Z",
+   "detail": "",
+   "fails": 0
   },
   {
    "id": "clave",
@@ -2817,7 +2817,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 75,
+   "latency_ms": 37,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2829,7 +2829,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 264,
+   "latency_ms": 518,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2841,7 +2841,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 391,
+   "latency_ms": 235,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2853,7 +2853,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 606,
+   "latency_ms": 375,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2865,7 +2865,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1543,
+   "latency_ms": 873,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2875,12 +2875,12 @@
    "name": "BOE",
    "group": "Administración",
    "url": "https://www.boe.es/",
-   "status": "degraded",
+   "status": "major_outage",
    "http_code": null,
    "latency_ms": null,
-   "since": "2026-12-29T05:08:32Z",
-   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "fails": 1
+   "since": "2026-12-29T05:38:29Z",
+   "detail": "Timeout (> 15 s)",
+   "fails": 2
   },
   {
    "id": "dgt",
@@ -2892,7 +2892,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 395
+   "fails": 396
   },
   {
    "id": "redsys",
@@ -2901,7 +2901,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1215,
+   "latency_ms": 565,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2913,7 +2913,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 590,
+   "latency_ms": 248,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2925,7 +2925,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 261,
+   "latency_ms": 131,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2937,7 +2937,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 393,
+   "latency_ms": 70,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -2949,7 +2949,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 199,
+   "latency_ms": 116,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2961,7 +2961,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 119,
+   "latency_ms": 93,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -2973,7 +2973,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 784,
+   "latency_ms": 694,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2988,7 +2988,7 @@
    "latency_ms": null,
    "since": "2026-12-29T05:08:33Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 2
+   "fails": 3
   },
   {
    "id": "ovh-manager",
@@ -2997,7 +2997,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 424,
+   "latency_ms": 165,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3009,10 +3009,10 @@
    "url": "https://www.arsys.es/",
    "status": "major_outage",
    "http_code": 503,
-   "latency_ms": 617,
+   "latency_ms": 608,
    "since": "2026-12-29T05:08:04Z",
    "detail": "HTTP 503",
-   "fails": 2
+   "fails": 3
   },
   {
    "id": "acens-web",
@@ -3021,7 +3021,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1156,
+   "latency_ms": 1080,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3452,7 +3452,7 @@
    "group": "Administración",
    "status": "degraded",
    "start": "2026-12-29T05:09:03Z",
-   "end": null,
+   "end": "2026-12-29T05:38:29Z",
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
    "components": []
   },
@@ -3462,7 +3462,7 @@
    "name": "BOE",
    "kind": "check",
    "group": "Administración",
-   "status": "degraded",
+   "status": "major_outage",
    "start": "2026-12-29T05:09:03Z",
    "end": null,
    "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
@@ -5504,5 +5504,5 @@
    ]
   }
  ],
- "fingerprint": "db5dc90aadf05b1fee7426e58d97fd4b27bae49886202ade09e54a297c8bc0e6"
+ "fingerprint": "b2f8bf399bbb2445dad3784f15deadecbadf750a9edbf5a9c1d91744361c2d74"
 }
