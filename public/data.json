@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-29T17:50:04Z",
+ "generated_at": "2026-12-29T18:09:35Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
-  "alerts_total": 89,
+  "alerts_total": 93,
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 8,
-  "kev_7d": 7,
+  "kev_7d": 11,
   "services_down": 4,
   "services_degraded": 5,
   "services_total": 61,
@@ -110,6 +110,82 @@
    "tags": [],
    "pyme": false,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-161211",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "published": "2026-12-29T00:00:00Z",
+   "severity": "high",
+   "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compli…",
+   "cves": [
+    "CVE-2026-161211"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-52728",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "published": "2026-12-29T00:00:00Z",
+   "severity": "high",
+   "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achie…",
+   "cves": [
+    "CVE-2026-52728"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2020-15175",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "published": "2026-12-29T00:00:00Z",
+   "severity": "high",
+   "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials. Acción requeri…",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-149358",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "published": "2026-12-29T00:00:00Z",
+   "severity": "high",
+   "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refriger…",
+   "cves": [
+    "CVE-2026-149358"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -237,25 +313,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -267,6 +324,25 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -2485,7 +2561,7 @@
    "incidents": [
     {
      "title": "2026-12-29 - Global - Account Creation Failures",
-     "status": "investigating",
+     "status": "identified",
      "impact": "degraded",
      "url": "https://stspg.io/1c32p0rs24lr"
     }
@@ -2823,7 +2899,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 546,
+   "latency_ms": 388,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2835,7 +2911,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 913,
+   "latency_ms": 658,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2847,7 +2923,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1026,
+   "latency_ms": 829,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2859,7 +2935,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 553,
+   "latency_ms": 444,
    "since": "2026-12-29T10:07:43Z",
    "detail": "",
    "fails": 0
@@ -2871,7 +2947,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 539,
+   "latency_ms": 104,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2883,7 +2959,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 104,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2895,7 +2971,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 320,
+   "latency_ms": 208,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2907,7 +2983,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 489,
+   "latency_ms": 362,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2919,7 +2995,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1117,
+   "latency_ms": 896,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2931,7 +3007,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 761,
+   "latency_ms": 579,
    "since": "2026-12-29T17:37:40Z",
    "detail": "",
    "fails": 0
@@ -2946,7 +3022,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 422
+   "fails": 423
   },
   {
    "id": "redsys",
@@ -2955,7 +3031,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 449,
+   "latency_ms": 420,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2967,7 +3043,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 184,
+   "latency_ms": 239,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2979,7 +3055,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 115,
+   "latency_ms": 207,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2991,7 +3067,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 74,
+   "latency_ms": 61,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -3003,7 +3079,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 121,
+   "latency_ms": 76,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3015,7 +3091,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 166,
+   "latency_ms": 118,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3027,7 +3103,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 573,
+   "latency_ms": 473,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3039,7 +3115,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 903,
+   "latency_ms": 703,
    "since": "2026-12-29T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -3051,7 +3127,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 685,
+   "latency_ms": 215,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3063,7 +3139,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 652,
+   "latency_ms": 452,
    "since": "2026-12-29T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -3075,7 +3151,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1357,
+   "latency_ms": 1219,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3094,11 +3170,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
+   "fails": 1,
+   "failing_since": "2026-12-29T18:09:35Z",
+   "transient": true
   },
   {
    "id": "psirt-fortinet",
@@ -3483,7 +3559,7 @@
    "name": "Estado Contabo",
    "ok": false,
    "error": "ParseError: not well-formed (invalid token): line 13, column 37",
-   "fails": 5,
+   "fails": 6,
    "failing_since": "2026-12-29T16:09:40Z",
    "transient": false
   },
@@ -5500,5 +5576,5 @@
    ]
   }
  ],
- "fingerprint": "8b30dd309c46e7cf4a6be8bf9f84371d114a315fd9b2550d962cbe202b23f3c2"
+ "fingerprint": "f0f512fa58bfb69646ef599eae707a2754c49355f9a6e88d66b0d55899287bf5"
 }
