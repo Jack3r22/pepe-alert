@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-29T06:38:14Z",
+ "generated_at": "2026-12-29T07:08:34Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -1930,7 +1930,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Correo",
+   "description": "Afectado: Hosting web, Correo, Dedicados",
    "components": [
     {
      "name": "Hosting web",
@@ -1959,8 +1959,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "operational",
-     "detail": "48 componente(s) operativo(s)"
+     "status": "degraded",
+     "detail": "1 de 48 componente(s) con incidencias"
     },
     {
      "name": "Backbone",
@@ -1980,6 +1980,12 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/yq0j7p4tlbc4"
+    },
+    {
+     "title": "[GRA1][Dedicated Servers] - Multiple racks incident notification",
+     "status": "identified",
+     "impact": "partial_outage",
+     "url": "https://stspg.io/0hdrbmq8m3px"
     }
    ]
   },
@@ -2414,6 +2420,16 @@
    ]
   },
   {
+   "id": "watchguard",
+   "name": "WatchGuard Cloud (EMEA)",
+   "group": "Perímetro, red y seguridad",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
    "id": "bitdefender",
    "name": "Bitdefender GravityZone",
    "group": "Perímetro, red y seguridad",
@@ -2590,37 +2606,6 @@
    "incidents": []
   },
   {
-   "id": "watchguard",
-   "name": "WatchGuard Cloud (EMEA)",
-   "group": "Perímetro, red y seguridad",
-   "url": "https://status.watchguard.com",
-   "status": "operational",
-   "description": "Servicios vigilados operativos",
-   "components": [
-    {
-     "name": "WatchGuard Cloud",
-     "status": "operational",
-     "detail": "4 componente(s) operativo(s)"
-    },
-    {
-     "name": "Gestión de Firebox",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "AuthPoint (MFA)",
-     "status": "operational",
-     "detail": "8 componente(s) operativo(s)"
-    },
-    {
-     "name": "Endpoint Security",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    }
-   ],
-   "incidents": []
-  },
-  {
    "id": "anydesk",
    "name": "AnyDesk",
    "group": "Acceso remoto y RMM",
@@ -2769,7 +2754,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 388,
+   "latency_ms": 456,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2781,7 +2766,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 679,
+   "latency_ms": 789,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2793,7 +2778,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 285,
+   "latency_ms": 277,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2805,7 +2790,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 680,
+   "latency_ms": 532,
    "since": "2026-12-29T05:37:56Z",
    "detail": "",
    "fails": 0
@@ -2817,7 +2802,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 40,
+   "latency_ms": 82,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2829,7 +2814,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 402,
+   "latency_ms": 342,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2841,7 +2826,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 232,
+   "latency_ms": 328,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2853,7 +2838,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 358,
+   "latency_ms": 435,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2865,7 +2850,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 836,
+   "latency_ms": 1019,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2877,7 +2862,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 504,
+   "latency_ms": 497,
    "since": "2026-12-29T06:07:41Z",
    "detail": "",
    "fails": 0
@@ -2892,7 +2877,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 398
+   "fails": 399
   },
   {
    "id": "redsys",
@@ -2901,7 +2886,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 502,
+   "latency_ms": 310,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2913,7 +2898,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 185,
+   "latency_ms": 141,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -2925,7 +2910,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 113,
+   "latency_ms": 104,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -2937,7 +2922,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 65,
+   "latency_ms": 79,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -2949,7 +2934,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 19,
+   "latency_ms": 79,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -2961,7 +2946,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 122,
+   "latency_ms": 108,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -2973,7 +2958,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 484,
+   "latency_ms": 533,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -2985,7 +2970,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 795,
+   "latency_ms": 799,
    "since": "2026-12-29T06:07:41Z",
    "detail": "",
    "fails": 0
@@ -2997,7 +2982,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 383,
+   "latency_ms": 476,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3009,7 +2994,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 459,
+   "latency_ms": 593,
    "since": "2026-12-29T06:07:41Z",
    "detail": "",
    "fails": 0
@@ -3021,7 +3006,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1286,
+   "latency_ms": 1405,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3265,11 +3250,11 @@
   {
    "id": "watchguard",
    "name": "Estado WatchGuard Cloud (EMEA)",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.watchguard.com', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-29T07:08:34Z",
+   "transient": true
   },
   {
    "id": "meraki",
@@ -5504,5 +5489,5 @@
    ]
   }
  ],
- "fingerprint": "ff579a4ae1c309f00f528dda22eeb4e7f37fda6bb2315944d55eda3d93d67a31"
+ "fingerprint": "31dc01f28841b714dc7c9562d2b28fec0193bb093092e1b130be4798fae53f7c"
 }
