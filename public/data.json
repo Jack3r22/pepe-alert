@@ -81,15 +81,15 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-30T15:38:53Z",
+ "generated_at": "2026-12-30T16:08:14Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
-  "alerts_total": 91,
-  "alerts_critical_24h": 1,
-  "alerts_critical_7d": 4,
-  "kev_7d": 7,
+  "alerts_total": 99,
+  "alerts_critical_24h": 2,
+  "alerts_critical_7d": 5,
+  "kev_7d": 15,
   "services_down": 3,
   "services_degraded": 5,
   "services_total": 61,
@@ -112,6 +112,159 @@
    ],
    "pyme": true,
    "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-107105",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "high",
+   "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-1…",
+   "cves": [
+    "CVE-2026-107105"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-149566",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "critical",
+   "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in…",
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "tags": [
+    "Explotada",
+    "VMware"
+   ],
+   "pyme": true,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-13403",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "high",
+   "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Acción requerida: Apply mitigations in accordance…",
+   "cves": [
+    "CVE-2026-13403"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-107101",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "Trellix Trellix HX Console: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "high",
+   "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Acción requerida: Apply mitigations in accordance with vendor instr…",
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-94182",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "PaperCut PaperCut NG/MF: PaperCut NG/MF Weak Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "high",
+   "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…",
+   "cves": [
+    "CVE-2026-94182"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-160616",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "PaperCut PaperCut NG/MF: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "high",
+   "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guida…",
+   "cves": [
+    "CVE-2026-160616"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-160618",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "PaperCut NG/MF: PaperCut MF External Control of File Name or Path Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "high",
+   "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance an…",
+   "cves": [
+    "CVE-2026-160618"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "cisa-kev:CVE-2026-160619",
+   "source_id": "cisa-kev",
+   "source": "CISA KEV · Explotadas activamente",
+   "title": "PaperCut MF: PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "high",
+   "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges. Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guida…",
+   "cves": [
+    "CVE-2026-160619"
+   ],
+   "tags": [
+    "Explotada"
+   ],
+   "pyme": false,
+   "kev": true,
    "ransomware": false
   },
   {
@@ -330,25 +483,6 @@
    "ransomware": false
   },
   {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -360,6 +494,25 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -2074,7 +2227,7 @@
     {
      "title": "[Dedibox] - Email deliverability degradation due to Spamhaus SBL listings",
      "status": "investigating",
-     "impact": "major_outage",
+     "impact": "partial_outage",
      "url": "https://stspg.io/qp46ywp5dbqr"
     },
     {
@@ -2854,7 +3007,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 559,
+   "latency_ms": 641,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2866,7 +3019,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 789,
+   "latency_ms": 961,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2878,7 +3031,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 688,
+   "latency_ms": 339,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2890,7 +3043,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 905,
+   "latency_ms": 1032,
    "since": "2026-12-29T21:37:56Z",
    "detail": "",
    "fails": 0
@@ -2902,7 +3055,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 651,
+   "latency_ms": 92,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2914,7 +3067,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 544,
+   "latency_ms": 542,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2926,7 +3079,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 311,
+   "latency_ms": 417,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2938,7 +3091,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 463,
+   "latency_ms": 557,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2950,7 +3103,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1186,
+   "latency_ms": 1396,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2962,7 +3115,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 786,
+   "latency_ms": 1050,
    "since": "2026-12-30T10:37:40Z",
    "detail": "",
    "fails": 0
@@ -2977,7 +3130,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 469
+   "fails": 470
   },
   {
    "id": "redsys",
@@ -2986,7 +3139,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 283,
+   "latency_ms": 867,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2998,7 +3151,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 151,
+   "latency_ms": 499,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3022,7 +3175,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 73,
+   "latency_ms": 118,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -3034,7 +3187,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 142,
+   "latency_ms": 95,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3046,7 +3199,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 157,
+   "latency_ms": 122,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3058,7 +3211,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 548,
+   "latency_ms": 721,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3070,7 +3223,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 958,
+   "latency_ms": 1064,
    "since": "2026-12-30T12:37:43Z",
    "detail": "",
    "fails": 0
@@ -3082,7 +3235,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 529,
+   "latency_ms": 408,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3094,7 +3247,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 634,
+   "latency_ms": 741,
    "since": "2026-12-30T12:37:43Z",
    "detail": "",
    "fails": 0
@@ -3106,7 +3259,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1018,
+   "latency_ms": 1403,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3514,7 +3667,7 @@
    "name": "Estado Contabo",
    "ok": false,
    "error": "ParseError: not well-formed (invalid token): line 13, column 37",
-   "fails": 52,
+   "fails": 53,
    "failing_since": "2026-12-29T16:09:40Z",
    "transient": false
   },
@@ -5495,5 +5648,5 @@
    ]
   }
  ],
- "fingerprint": "f122306f016d1a1caa92635c0dc214501f8d9e99a99a8d8b96c1f44a20cddf05"
+ "fingerprint": "32aca9aabe3abb43d0e31dedb8859078c6471cdca4758143ca04369067e0ac1f"
 }
