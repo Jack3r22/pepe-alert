@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-30T08:38:13Z",
+ "generated_at": "2026-12-30T09:08:33Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -97,6 +97,23 @@
   "sources_total": 46
  },
  "alerts": [
+  {
+   "id": "incibe-cert:8ef3b4a03018a409",
+   "source_id": "incibe-cert",
+   "source": "INCIBE-CERT · Avisos técnicos",
+   "title": "Múltiples vulnerabilidades en productos de PaperCut",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-papercut",
+   "published": "2026-12-30T08:28:18Z",
+   "severity": "critical",
+   "summary": "Afecta a: PaperCut NG y PaperCut MF en Windows, Linux y macOS: Rama 26.x: hasta la versión 26.0.7, incluida. Rama 25.x: hasta la versión 25.0.14, incluida. Rama 24.x y anteriores: todas las versiones. PaperCut Hive, PaperCut Pocket, Mobility Print y Print Deploy quedan fuera del alcance de este aviso. — Aharon Shuvax, Ismail Kamran (Echo Secure) y el equipo de amenazas de Anthropic, asistido por…",
+   "cves": [],
+   "tags": [
+    "Apple"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
   {
    "id": "incibe-empresas:26c6d04072f8f2aa",
    "source_id": "incibe-empresas",
@@ -568,23 +585,6 @@
    "cves": [],
    "tags": [
     "VMware"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "incibe-cert:ba5f6ab15ad4e046",
-   "source_id": "incibe-cert",
-   "source": "INCIBE-CERT · Avisos técnicos",
-   "title": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign",
-   "published": "2026-12-18T09:39:31Z",
-   "severity": "critical",
-   "summary": "Afecta a: Instalaciones que utilizan un proveedor de identidad externo como intermediario de autenticación. Keycloak 26.8.2. Las notas del proyecto no delimitan el intervalo completo de versiones afectadas. Red Hat build of Keycloak 26.4 y 26.6, sin la actualización de seguridad correspondiente. Red Hat Single Sign-On 7.6, sin el parche de seguridad. — Eldar Zeynalli, de GMO Flatt Security, y Gok…",
-   "cves": [],
-   "tags": [
-    "Red Hat"
    ],
    "pyme": true,
    "kev": false,
@@ -2848,7 +2848,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 682,
+   "latency_ms": 418,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2860,7 +2860,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1116,
+   "latency_ms": 684,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2872,7 +2872,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 947,
+   "latency_ms": 246,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2884,7 +2884,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 711,
+   "latency_ms": 472,
    "since": "2026-12-29T21:37:56Z",
    "detail": "",
    "fails": 0
@@ -2896,7 +2896,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 73,
+   "latency_ms": 26,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2908,7 +2908,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1946,
+   "latency_ms": 219,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2920,7 +2920,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 414,
+   "latency_ms": 218,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2932,7 +2932,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 532,
+   "latency_ms": 359,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2944,7 +2944,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1386,
+   "latency_ms": 855,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2956,7 +2956,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 922,
+   "latency_ms": 407,
    "since": "2026-12-30T06:37:48Z",
    "detail": "",
    "fails": 0
@@ -2971,7 +2971,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 454
+   "fails": 455
   },
   {
    "id": "redsys",
@@ -2980,7 +2980,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 296,
+   "latency_ms": 168,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2992,7 +2992,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 326,
+   "latency_ms": 144,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3004,7 +3004,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 164,
+   "latency_ms": 210,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3016,7 +3016,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 133,
+   "latency_ms": 76,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -3028,7 +3028,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 183,
+   "latency_ms": 60,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3040,7 +3040,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 118,
+   "latency_ms": 112,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3052,7 +3052,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 728,
+   "latency_ms": 746,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3064,7 +3064,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1095,
+   "latency_ms": 629,
    "since": "2026-12-30T06:37:48Z",
    "detail": "",
    "fails": 0
@@ -3076,7 +3076,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 659,
+   "latency_ms": 169,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3088,7 +3088,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 804,
+   "latency_ms": 749,
    "since": "2026-12-30T06:37:48Z",
    "detail": "",
    "fails": 0
@@ -3100,7 +3100,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1703,
+   "latency_ms": 911,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3508,7 +3508,7 @@
    "name": "Estado Contabo",
    "ok": false,
    "error": "ParseError: not well-formed (invalid token): line 13, column 37",
-   "fails": 37,
+   "fails": 38,
    "failing_since": "2026-12-29T16:09:40Z",
    "transient": false
   },
@@ -5361,18 +5361,6 @@
    "components": []
   },
   {
-   "id": "arsys-web@2026-12-23T08:40:01Z",
-   "svc": "arsys-web",
-   "name": "Arsys · Web",
-   "kind": "check",
-   "group": "Hosting",
-   "status": "degraded",
-   "start": "2026-12-23T08:40:01Z",
-   "end": "2026-12-23T09:08:16Z",
-   "detail": "HTTP 503 · sin confirmar: se vuelve a comprobar en la próxima ronda",
-   "components": []
-  },
-  {
    "id": "dgt@2026-12-21T14:08:14Z",
    "svc": "dgt",
    "name": "DGT · Sede",
@@ -5477,5 +5465,5 @@
    ]
   }
  ],
- "fingerprint": "f3dec9d4dbf60f7438257558aa2ebfaef193159210fbcc2a957988fd973c7726"
+ "fingerprint": "8b08b502a4c2ccd459f4aef33f85ca838965d378fc3332b7ea973de316c32af7"
 }
