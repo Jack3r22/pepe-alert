@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-30T12:38:30Z",
+ "generated_at": "2026-12-30T13:08:19Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -90,7 +90,7 @@
   "alerts_critical_24h": 1,
   "alerts_critical_7d": 4,
   "kev_7d": 7,
-  "services_down": 4,
+  "services_down": 3,
   "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 1,
@@ -1988,7 +1988,7 @@
     {
      "name": "Hosting web",
      "status": "degraded",
-     "detail": "3 de 41 componente(s) con incidencias"
+     "detail": "2 de 41 componente(s) con incidencias"
     },
     {
      "name": "Correo",
@@ -2039,61 +2039,6 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/zkmcxljjbkdq"
-    }
-   ]
-  },
-  {
-   "id": "scaleway",
-   "name": "Scaleway",
-   "group": "VPS, hosting y servidores",
-   "url": "https://status.scaleway.com",
-   "status": "partial_outage",
-   "description": "Afectado: Dedibox, Web Hosting",
-   "components": [
-    {
-     "name": "Instancias",
-     "status": "operational",
-     "detail": "1 componente(s) operativo(s)"
-    },
-    {
-     "name": "París (fr-par)",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "Ámsterdam (nl-ams)",
-     "status": "operational",
-     "detail": "3 componente(s) operativo(s)"
-    },
-    {
-     "name": "Dedibox",
-     "status": "partial_outage",
-     "detail": "2 de 3 componente(s) con incidencias"
-    },
-    {
-     "name": "Web Hosting",
-     "status": "degraded",
-     "detail": "1 de 1 componente(s) con incidencias"
-    }
-   ],
-   "incidents": [
-    {
-     "title": "[Dedibox] - Email deliverability degradation due to Spamhaus SBL listings",
-     "status": "investigating",
-     "impact": "major_outage",
-     "url": "https://stspg.io/qp46ywp5dbqr"
-    },
-    {
-     "title": "[MAILS] Email deliverability degradation due to UCEPROTECT Level 2 and Level 3 listings",
-     "status": "investigating",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/m3f9hqjk9yzt"
-    },
-    {
-     "title": "[Dedibox VPS] - La Paz - Location down due to hardware issues",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/4l770f7c43d8"
     }
    ]
   },
@@ -2231,6 +2176,16 @@
   {
    "id": "contabo",
    "name": "Contabo",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
+  },
+  {
+   "id": "scaleway",
+   "name": "Scaleway",
    "group": "VPS, hosting y servidores",
    "url": null,
    "status": "unknown",
@@ -2867,7 +2822,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 405,
+   "latency_ms": 657,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2879,7 +2834,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 633,
+   "latency_ms": 925,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2891,7 +2846,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 606,
+   "latency_ms": 441,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2903,7 +2858,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 427,
+   "latency_ms": 670,
    "since": "2026-12-29T21:37:56Z",
    "detail": "",
    "fails": 0
@@ -2915,7 +2870,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 43,
+   "latency_ms": 39,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2927,7 +2882,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 442,
+   "latency_ms": 644,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2939,7 +2894,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 212,
+   "latency_ms": 340,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2951,7 +2906,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 377,
+   "latency_ms": 537,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2963,7 +2918,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 825,
+   "latency_ms": 1341,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2975,7 +2930,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 602,
+   "latency_ms": 676,
    "since": "2026-12-30T10:37:40Z",
    "detail": "",
    "fails": 0
@@ -2990,7 +2945,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 463
+   "fails": 464
   },
   {
    "id": "redsys",
@@ -2999,7 +2954,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 452,
+   "latency_ms": 212,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -3011,7 +2966,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 149,
+   "latency_ms": 668,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3023,7 +2978,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1061,
+   "latency_ms": 73,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3035,7 +2990,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 55,
+   "latency_ms": 64,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -3047,7 +3002,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 95,
+   "latency_ms": 87,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3059,7 +3014,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 129,
+   "latency_ms": 243,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3071,7 +3026,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 459,
+   "latency_ms": 707,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3083,7 +3038,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 789,
+   "latency_ms": 1005,
    "since": "2026-12-30T12:37:43Z",
    "detail": "",
    "fails": 0
@@ -3095,7 +3050,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 289,
+   "latency_ms": 462,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3107,7 +3062,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 490,
+   "latency_ms": 687,
    "since": "2026-12-30T12:37:43Z",
    "detail": "",
    "fails": 0
@@ -3119,7 +3074,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1101,
+   "latency_ms": 1393,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3318,11 +3273,11 @@
   {
    "id": "scaleway",
    "name": "Estado Scaleway",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='status.scaleway.com', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-30T13:08:19Z",
+   "transient": true
   },
   {
    "id": "sered",
@@ -3527,7 +3482,7 @@
    "name": "Estado Contabo",
    "ok": false,
    "error": "ParseError: not well-formed (invalid token): line 13, column 37",
-   "fails": 46,
+   "fails": 47,
    "failing_since": "2026-12-29T16:09:40Z",
    "transient": false
   },
@@ -5520,5 +5475,5 @@
    ]
   }
  ],
- "fingerprint": "7ffd8c5d4a59180049f3ac8386f20c7a0e812390cf3639d20fb23ebbcadc2860"
+ "fingerprint": "331ca23538ed288e9cdfec3283034ad0f305f03ca7dfc27ae0155c903778ffb9"
 }
