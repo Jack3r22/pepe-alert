@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2026-12-30T07:39:38Z",
+ "generated_at": "2026-12-30T08:08:16Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 6,
   "kev_7d": 7,
   "services_down": 4,
-  "services_degraded": 4,
+  "services_degraded": 3,
   "services_total": 61,
   "sources_failed": 1,
   "sources_total": 46
@@ -2086,47 +2086,6 @@
    ]
   },
   {
-   "id": "arsys",
-   "name": "Arsys",
-   "group": "VPS, hosting y servidores",
-   "url": "https://www.arsys-status.es",
-   "status": "maintenance",
-   "description": "Service Under Maintenance",
-   "components": [],
-   "incidents": [
-    {
-     "title": "Mantenimiento programado: correo compartido POP/IMAP/Webmail",
-     "status": "scheduled",
-     "impact": "maintenance",
-     "url": "https://stspg.io/21ms18212sgr"
-    },
-    {
-     "title": "Mantenimiento programado: correo compartido POP/IMAP/Webmail",
-     "status": "scheduled",
-     "impact": "maintenance",
-     "url": "https://stspg.io/hm30cs28blhk"
-    },
-    {
-     "title": "Mantenimiento programado: correo compartido POP/IMAP/Webmail",
-     "status": "scheduled",
-     "impact": "maintenance",
-     "url": "https://stspg.io/0p4c7b37z4k4"
-    },
-    {
-     "title": "Mantenimiento programado: correo compartido POP/IMAP/Webmail",
-     "status": "scheduled",
-     "impact": "maintenance",
-     "url": "https://stspg.io/j98ynxnrtqc4"
-    },
-    {
-     "title": "Mantenimiento programado: correo compartido POP/IMAP/Webmail",
-     "status": "in_progress",
-     "impact": "maintenance",
-     "url": "https://stspg.io/q71ds73cfjlj"
-    }
-   ]
-  },
-  {
    "id": "ionos",
    "name": "IONOS (hosting, VPS y correo)",
    "group": "VPS, hosting y servidores",
@@ -2221,6 +2180,16 @@
      "url": "https://stspg.io/fkk78kzrcshz"
     }
    ]
+  },
+  {
+   "id": "arsys",
+   "name": "Arsys",
+   "group": "VPS, hosting y servidores",
+   "url": null,
+   "status": "unknown",
+   "description": "No se pudo consultar la fuente",
+   "components": [],
+   "incidents": []
   },
   {
    "id": "contabo",
@@ -2854,7 +2823,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 383,
+   "latency_ms": 536,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2866,7 +2835,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 725,
+   "latency_ms": 926,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2878,7 +2847,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 342,
+   "latency_ms": 411,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2890,7 +2859,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 685,
+   "latency_ms": 588,
    "since": "2026-12-29T21:37:56Z",
    "detail": "",
    "fails": 0
@@ -2902,7 +2871,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 78,
+   "latency_ms": 477,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2914,7 +2883,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 240,
+   "latency_ms": 626,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2926,7 +2895,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 329,
+   "latency_ms": 307,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2938,7 +2907,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 384,
+   "latency_ms": 478,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -2950,7 +2919,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 858,
+   "latency_ms": 1153,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -2962,7 +2931,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 544,
+   "latency_ms": 898,
    "since": "2026-12-30T06:37:48Z",
    "detail": "",
    "fails": 0
@@ -2977,7 +2946,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 452
+   "fails": 453
   },
   {
    "id": "redsys",
@@ -2986,7 +2955,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 422,
+   "latency_ms": 464,
    "since": "2026-12-27T01:37:42Z",
    "detail": "",
    "fails": 0
@@ -2998,7 +2967,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 446,
+   "latency_ms": 228,
    "since": "2026-12-20T05:37:40Z",
    "detail": "",
    "fails": 0
@@ -3010,7 +2979,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 142,
+   "latency_ms": 101,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3022,7 +2991,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 96,
+   "latency_ms": 79,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -3034,7 +3003,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 118,
+   "latency_ms": 169,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3046,7 +3015,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 93,
+   "latency_ms": 180,
    "since": "2026-12-18T21:37:41Z",
    "detail": "",
    "fails": 0
@@ -3058,7 +3027,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 481,
+   "latency_ms": 580,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3070,7 +3039,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 727,
+   "latency_ms": 875,
    "since": "2026-12-30T06:37:48Z",
    "detail": "",
    "fails": 0
@@ -3082,7 +3051,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 317,
+   "latency_ms": 555,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3094,7 +3063,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 456,
+   "latency_ms": 686,
    "since": "2026-12-30T06:37:48Z",
    "detail": "",
    "fails": 0
@@ -3106,7 +3075,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 971,
+   "latency_ms": 1416,
    "since": "2026-12-15T18:37:39Z",
    "detail": "",
    "fails": 0
@@ -3125,11 +3094,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out.",
-   "fails": 1,
-   "failing_since": "2026-12-30T07:39:38Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3251,11 +3220,11 @@
   {
    "id": "arsys",
    "name": "Estado Arsys",
-   "ok": true,
-   "error": null,
-   "fails": 0,
-   "failing_since": null,
-   "transient": false
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.arsys-status.es', port=443): Read timed out. (read timeout=15)",
+   "fails": 1,
+   "failing_since": "2026-12-30T08:08:16Z",
+   "transient": true
   },
   {
    "id": "ovhcloud",
@@ -3514,7 +3483,7 @@
    "name": "Estado Contabo",
    "ok": false,
    "error": "ParseError: not well-formed (invalid token): line 13, column 37",
-   "fails": 35,
+   "fails": 36,
    "failing_since": "2026-12-29T16:09:40Z",
    "transient": false
   },
@@ -5507,5 +5476,5 @@
    ]
   }
  ],
- "fingerprint": "0132003a44ac52573636c264d3dec651638726852084fb5310ce526ba0201460"
+ "fingerprint": "4d9f8cba34e5682b59d0122b45ab1063c05ed173d97781dd4de1600d67b69895"
 }
