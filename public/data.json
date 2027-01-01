@@ -81,17 +81,17 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2027-01-01T15:08:38Z",
+ "generated_at": "2027-01-01T15:38:26Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
   "overall": "major_outage",
-  "alerts_total": 94,
+  "alerts_total": 96,
   "alerts_critical_24h": 0,
-  "alerts_critical_7d": 4,
+  "alerts_critical_7d": 5,
   "kev_7d": 16,
   "services_down": 3,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 1,
   "sources_total": 46
@@ -284,6 +284,21 @@
    ],
    "pyme": false,
    "kev": true,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:26c6d04072f8f2aa",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Múltiples vulnerabilidades en HaloPSA de Halo Service Solutions",
+   "url": "https://www.incibe.es/empresas/avisos/multiples-vulnerabilidades-en-halopsa-de-halo-service-solutions",
+   "published": "2026-12-29T08:50:49Z",
+   "severity": "critical",
+   "summary": "Afecta a: HaloPSA de Halo Service Solutions: Rama estable: versiones anteriores a la 2.250.115. Rama beta: desde la versión 2.251.0, incluida, hasta la 2.264.9, excluida. Si un proveedor gestiona el servidor de tu empresa, pídele que confirme quién lo aloja, qué versión utiliza y cuándo instaló la actualización. — Sean Bales ha informado sobre la primera de las 2 vulnerabilidades de severidad crí…",
+   "cves": [],
+   "tags": [],
+   "pyme": false,
+   "kev": false,
    "ransomware": false
   },
   {
@@ -487,6 +502,25 @@
    "ransomware": false
   },
   {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -498,25 +532,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -1615,6 +1630,25 @@
    "cves": [],
    "tags": [
     "Chrome"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
+   "id": "incibe-empresas:6149474b75774811",
+   "source_id": "incibe-empresas",
+   "source": "INCIBE · Avisos para empresas",
+   "title": "Ejecución remota de código en productos de TeamViewer",
+   "url": "https://www.incibe.es/empresas/avisos/ejecucion-remota-de-codigo-en-productos-de-teamviewer",
+   "published": "2026-12-09T10:11:44Z",
+   "severity": "critical",
+   "summary": "Afecta a: Clientes de TeamViewer Remote, Tensor y ONE anteriores a la versión corregida de cada rama. TeamViewer DEX, Frontline y Engage no están afectados. Ordenadores. Full Client, Host y QuickSupport en Windows, macOS y Linux, Portable en Windows y cliente para Windows ARM, anteriores a 15.84.7 en la rama actual. Móviles. QuickSupport anterior a 15.84.325 en Android o 15.84.419 en iOS. Host an…",
+   "cves": [],
+   "tags": [
+    "Android",
+    "Apple",
+    "TeamViewer"
    ],
    "pyme": true,
    "kev": false,
@@ -2912,7 +2946,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 608,
+   "latency_ms": 792,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2924,7 +2958,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1122,
+   "latency_ms": 1349,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2936,7 +2970,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1215,
+   "latency_ms": 545,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2948,7 +2982,7 @@
    "url": "https://sede.sepe.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 642,
+   "latency_ms": 1171,
    "since": "2027-01-01T09:37:37Z",
    "detail": "",
    "fails": 0
@@ -2960,7 +2994,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 140,
+   "latency_ms": 59,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2972,7 +3006,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 629,
+   "latency_ms": 796,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -2984,7 +3018,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 336,
+   "latency_ms": 482,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -2996,7 +3030,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 513,
+   "latency_ms": 1139,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3008,7 +3042,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1277,
+   "latency_ms": 1505,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3020,7 +3054,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 808,
+   "latency_ms": 830,
    "since": "2027-01-01T15:07:39Z",
    "detail": "",
    "fails": 0
@@ -3035,7 +3069,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 569
+   "fails": 570
   },
   {
    "id": "redsys",
@@ -3044,7 +3078,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 370,
+   "latency_ms": 977,
    "since": "2027-01-01T15:07:39Z",
    "detail": "",
    "fails": 0
@@ -3056,7 +3090,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 532,
+   "latency_ms": 777,
    "since": "2026-12-31T01:07:41Z",
    "detail": "",
    "fails": 0
@@ -3068,7 +3102,7 @@
    "url": "https://outlook.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 132,
+   "latency_ms": 281,
    "since": "2026-12-14T14:37:36Z",
    "detail": "",
    "fails": 0
@@ -3080,7 +3114,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 116,
+   "latency_ms": 408,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -3092,7 +3126,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 140,
+   "latency_ms": 141,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3104,7 +3138,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 268,
+   "latency_ms": 102,
    "since": "2026-12-30T19:16:40Z",
    "detail": "",
    "fails": 0
@@ -3116,7 +3150,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 612,
+   "latency_ms": 805,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3126,12 +3160,12 @@
    "name": "Dinahosting · Panel",
    "group": "Hosting",
    "url": "https://panel.dinahosting.com/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 1082,
-   "since": "2027-01-01T15:07:40Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2027-01-01T15:38:26Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "ovh-manager",
@@ -3140,7 +3174,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 815,
+   "latency_ms": 503,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3164,7 +3198,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1595,
+   "latency_ms": 1417,
    "since": "2027-01-01T01:07:39Z",
    "detail": "",
    "fails": 0
@@ -3183,11 +3217,11 @@
   {
    "id": "incibe-empresas",
    "name": "INCIBE · Avisos para empresas",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out. (read timeout=35)",
-   "fails": 1,
-   "failing_since": "2027-01-01T15:08:38Z",
-   "transient": true
+   "ok": true,
+   "error": null,
+   "fails": 0,
+   "failing_since": null,
+   "transient": false
   },
   {
    "id": "psirt-fortinet",
@@ -3572,7 +3606,7 @@
    "name": "Estado Contabo",
    "ok": false,
    "error": "ParseError: not well-formed (invalid token): line 13, column 37",
-   "fails": 152,
+   "fails": 153,
    "failing_since": "2026-12-29T16:09:40Z",
    "transient": false
   },
@@ -3587,6 +3621,18 @@
   }
  ],
  "history": [
+  {
+   "id": "dinahosting-panel@2027-01-01T15:38:26Z",
+   "svc": "dinahosting-panel",
+   "name": "Dinahosting · Panel",
+   "kind": "check",
+   "group": "Hosting",
+   "status": "degraded",
+   "start": "2027-01-01T15:38:26Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
   {
    "id": "redsys@2027-01-01T14:38:33Z",
    "svc": "redsys",
@@ -5658,5 +5704,5 @@
    ]
   }
  ],
- "fingerprint": "2c684086418b664354632daf129354f3d5fd5756c710dd5945807530079818c3"
+ "fingerprint": "ae524b4e1316895a3361e1c5696929b71f8a862e17c4be3b1321cab9712451cd"
 }
