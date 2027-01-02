@@ -81,7 +81,7 @@
  ],
  "history_since": "2026-11-28T10:08:44Z",
  "history_days": 7,
- "generated_at": "2027-01-02T13:08:12Z",
+ "generated_at": "2027-01-02T13:22:21Z",
  "heartbeat_hours": 6,
  "is_sample": false,
  "summary": {
@@ -91,7 +91,7 @@
   "alerts_critical_7d": 5,
   "kev_7d": 16,
   "services_down": 3,
-  "services_degraded": 4,
+  "services_degraded": 5,
   "services_total": 61,
   "sources_failed": 1,
   "sources_total": 46
@@ -502,6 +502,25 @@
    "ransomware": false
   },
   {
+   "id": "psirt-paloalto:365366c8461e7f6a",
+   "source_id": "psirt-paloalto",
+   "source": "Palo Alto Networks PSIRT",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00Z",
+   "severity": "critical",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "tags": [
+    "Palo Alto"
+   ],
+   "pyme": true,
+   "kev": false,
+   "ransomware": false
+  },
+  {
    "id": "psirt-paloalto:2afe7336fd78c429",
    "source_id": "psirt-paloalto",
    "source": "Palo Alto Networks PSIRT",
@@ -513,25 +532,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "tags": [
-    "Palo Alto"
-   ],
-   "pyme": true,
-   "kev": false,
-   "ransomware": false
-  },
-  {
-   "id": "psirt-paloalto:365366c8461e7f6a",
-   "source_id": "psirt-paloalto",
-   "source": "Palo Alto Networks PSIRT",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-12-23T00:00:00Z",
-   "severity": "critical",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "tags": [
     "Palo Alto"
@@ -2061,7 +2061,7 @@
    "group": "VPS, hosting y servidores",
    "url": "https://web-cloud.status-ovhcloud.com",
    "status": "partial_outage",
-   "description": "Afectado: Hosting web, Correo, Dedicados",
+   "description": "Afectado: Hosting web, Correo",
    "components": [
     {
      "name": "Hosting web",
@@ -2090,8 +2090,8 @@
     },
     {
      "name": "Dedicados",
-     "status": "degraded",
-     "detail": "1 de 48 componente(s) con incidencias"
+     "status": "operational",
+     "detail": "48 componente(s) operativo(s)"
     },
     {
      "name": "Backbone",
@@ -2111,12 +2111,6 @@
      "status": "identified",
      "impact": "partial_outage",
      "url": "https://stspg.io/zkmcxljjbkdq"
-    },
-    {
-     "title": "[RBX2][Dedicated Servers] - Rack 24A13 incident notification",
-     "status": "identified",
-     "impact": "partial_outage",
-     "url": "https://stspg.io/1kv75j1s2p0t"
     }
    ]
   },
@@ -2931,7 +2925,7 @@
    "url": "https://sede.agenciatributaria.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 641,
+   "latency_ms": 675,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2943,7 +2937,7 @@
    "url": "https://www1.agenciatributaria.gob.es/wlpl/TIKE-CONT/ws/SistemaFacturacion/VerifactuSOAP",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 1131,
+   "latency_ms": 1139,
    "since": "2026-12-25T17:37:41Z",
    "detail": "",
    "fails": 0
@@ -2955,7 +2949,7 @@
    "url": "https://sede.seg-social.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 677,
+   "latency_ms": 327,
    "since": "2026-12-19T17:08:01Z",
    "detail": "",
    "fails": 0
@@ -2965,12 +2959,12 @@
    "name": "SEPE · Sede",
    "group": "Administración",
    "url": "https://sede.sepe.gob.es/",
-   "status": "operational",
-   "http_code": 200,
-   "latency_ms": 677,
-   "since": "2027-01-02T06:07:35Z",
-   "detail": "",
-   "fails": 0
+   "status": "degraded",
+   "http_code": null,
+   "latency_ms": null,
+   "since": "2027-01-02T13:22:20Z",
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "fails": 1
   },
   {
    "id": "clave",
@@ -2979,7 +2973,7 @@
    "url": "https://clave.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 75,
+   "latency_ms": 93,
    "since": "2026-12-20T09:07:42Z",
    "detail": "",
    "fails": 0
@@ -2991,7 +2985,7 @@
    "url": "https://www.sede.fnmt.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 845,
+   "latency_ms": 715,
    "since": "2026-12-01T05:07:45Z",
    "detail": "",
    "fails": 0
@@ -3003,7 +2997,7 @@
    "url": "http://ocspfnmtrcmca.cert.fnmt.es/ocspfnmtrcmca/OcspResponder",
    "status": "operational",
    "http_code": 302,
-   "latency_ms": 417,
+   "latency_ms": 390,
    "since": "2026-11-28T09:11:08Z",
    "detail": "",
    "fails": 0
@@ -3015,7 +3009,7 @@
    "url": "https://dehu.redsara.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 614,
+   "latency_ms": 567,
    "since": "2026-12-17T16:08:00Z",
    "detail": "",
    "fails": 0
@@ -3027,7 +3021,7 @@
    "url": "https://face.gob.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1428,
+   "latency_ms": 1380,
    "since": "2026-12-16T08:37:38Z",
    "detail": "",
    "fails": 0
@@ -3039,7 +3033,7 @@
    "url": "https://www.boe.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 722,
+   "latency_ms": 1055,
    "since": "2027-01-02T12:37:36Z",
    "detail": "",
    "fails": 0
@@ -3054,7 +3048,7 @@
    "latency_ms": null,
    "since": "2026-12-21T14:38:37Z",
    "detail": "Timeout (> 15 s)",
-   "fails": 616
+   "fails": 617
   },
   {
    "id": "redsys",
@@ -3063,7 +3057,7 @@
    "url": "https://sis.redsys.es/sis/realizarPago",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 273,
+   "latency_ms": 929,
    "since": "2027-01-01T15:07:39Z",
    "detail": "",
    "fails": 0
@@ -3075,7 +3069,7 @@
    "url": "https://login.microsoftonline.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 429,
+   "latency_ms": 541,
    "since": "2026-12-31T01:07:41Z",
    "detail": "",
    "fails": 0
@@ -3099,7 +3093,7 @@
    "url": "https://teams.microsoft.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 131,
+   "latency_ms": 170,
    "since": "2026-12-27T17:38:01Z",
    "detail": "",
    "fails": 0
@@ -3111,7 +3105,7 @@
    "url": "https://www.office.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 42,
+   "latency_ms": 98,
    "since": "2026-12-18T10:07:42Z",
    "detail": "",
    "fails": 0
@@ -3123,7 +3117,7 @@
    "url": "https://accounts.google.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 91,
+   "latency_ms": 133,
    "since": "2026-12-30T19:16:40Z",
    "detail": "",
    "fails": 0
@@ -3135,7 +3129,7 @@
    "url": "https://login.ionos.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 773,
+   "latency_ms": 719,
    "since": "2026-12-11T19:37:39Z",
    "detail": "",
    "fails": 0
@@ -3147,7 +3141,7 @@
    "url": "https://panel.dinahosting.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1053,
+   "latency_ms": 1008,
    "since": "2027-01-02T12:37:36Z",
    "detail": "",
    "fails": 0
@@ -3159,7 +3153,7 @@
    "url": "https://www.ovh.com/manager/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 648,
+   "latency_ms": 394,
    "since": "2026-11-28T09:11:09Z",
    "detail": "",
    "fails": 0
@@ -3171,7 +3165,7 @@
    "url": "https://www.arsys.es/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 855,
+   "latency_ms": 827,
    "since": "2027-01-02T12:37:36Z",
    "detail": "",
    "fails": 0
@@ -3183,7 +3177,7 @@
    "url": "https://www.acens.com/",
    "status": "operational",
    "http_code": 200,
-   "latency_ms": 1606,
+   "latency_ms": 1548,
    "since": "2027-01-01T01:07:39Z",
    "detail": "",
    "fails": 0
@@ -3591,7 +3585,7 @@
    "name": "Estado Contabo",
    "ok": false,
    "error": "ParseError: not well-formed (invalid token): line 13, column 37",
-   "fails": 199,
+   "fails": 200,
    "failing_since": "2026-12-29T16:09:40Z",
    "transient": false
   },
@@ -3606,6 +3600,18 @@
   }
  ],
  "history": [
+  {
+   "id": "sepe@2027-01-02T13:22:21Z",
+   "svc": "sepe",
+   "name": "SEPE · Sede",
+   "kind": "check",
+   "group": "Administración",
+   "status": "degraded",
+   "start": "2027-01-02T13:22:21Z",
+   "end": null,
+   "detail": "Timeout (> 15 s) · sin confirmar: se vuelve a comprobar en la próxima ronda",
+   "components": []
+  },
   {
    "id": "boe@2027-01-02T12:08:33Z",
    "svc": "boe",
@@ -5593,5 +5599,5 @@
    ]
   }
  ],
- "fingerprint": "c15c997312dc9b35366a5e02d9773b72513e428dd3004d296d8f94bf6dd22d14"
+ "fingerprint": "d9807e39b8cdb6636eb84a1fb05305f3b23e5377b05843fa684612d4d38bc3c2"
 }
